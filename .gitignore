@@ -1,20 +1,5 @@
-# Generated PDFs and previews
-pdf/*.pdf
-pdf/*.png
-
-# Generated Typst files
-generated/*.typ
-
-# Python cache
 __pycache__/
 *.pyc
-
-# Temp files
-*.tmp
-
-# IDE specific
-.vscode/
-.idea/
-
-# Environment
-.env
+generated/
+typst/generated/
+.pytest_cache/

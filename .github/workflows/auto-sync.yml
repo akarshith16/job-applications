@@ -1,0 +1,42 @@
+name: Auto-Sync Startup Role Radar
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  push:
+    branches: [main, master]
+    paths:
+      - 'sources.json'
+      - 'profile.json'
+      - 'matcher.py'
+      - 'sync_startups.py'
+      - 'updater.py'
+      - 'link_checker.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync Startups, Match Roles & Run Tests
+        run: |
+          python updater.py --check-links
+          python -m unittest discover -s tests -v
+
+      - name: Commit & Push Updated Radar Data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add Startups_Directory.csv Startup_Jobs.csv data/startups_hub.json data/link_health.json assets/feed.xml README.md
+          git diff --cached --quiet || (git commit -m "chore: auto-sync experience-matched startup roles" && git push)
