@@ -9,11 +9,11 @@ Unlike generic job boards or raw scrapers, this radar scans **YC 2023–2027 sta
 ## Live Snapshot
 
 <!-- RADAR_STATS:START -->
-- **Last Auto-Sync:** `2026-11-30T10:48:25Z`
-- **Raw Startup Roles Scanned:** `3638` roles across `865` startups
-- **Experience-Matched Roles (0–3 Yrs Fit):** `435` roles (**301** High-Fit ≥75% • **167** EU / India / Worldwide)
-- **Matched Tracks:** BizOps, Strategy & Ops (`194`), Solutions & Deployment (`91`), Data, Growth & Analytics (`57`), Climate, EV & Industrial (`48`), Product & AI Ops (`39`), Founder's Assoc & CoS (`6`)
-- **Geo Fit Breakdown:** Other / US Location (`256`), Worldwide / Anywhere (`52`), Europe / UK / EMEA (`50`), Europe Target (ES/NL/DE/IE) (`45`), India / APAC (`20`)
+- **Last Auto-Sync:** `2026-11-30T10:49:35Z`
+- **Raw Startup Roles Scanned:** `3667` roles across `866` startups
+- **Experience-Matched Roles (0–3 Yrs Fit):** `440` roles (**305** High-Fit ≥75% • **170** EU / India / Worldwide)
+- **Matched Tracks:** BizOps, Strategy & Ops (`197`), Solutions & Deployment (`91`), Data, Growth & Analytics (`57`), Climate, EV & Industrial (`50`), Product & AI Ops (`39`), Founder's Assoc & CoS (`6`)
+- **Geo Fit Breakdown:** Other / US Location (`257`), Europe / UK / EMEA (`53`), Worldwide / Anywhere (`52`), Europe Target (ES/NL/DE/IE) (`45`), India / APAC (`20`)
 <!-- RADAR_STATS:END -->
 
 ---
@@ -87,5 +87,5 @@ python -m unittest discover -s tests -v
 | **99%** | **N26** | Compliance and Prevention Associate (Complaints Management) | `BizOps, Strategy & Ops` | Entry / 0–2 Yrs Match | Europe Target (ES/NL/DE/IE) (Berlin) | 95 | [Apply](https://n26.com/en-eu/careers/positions/8161390?gh_jid=8161390) |
 | **99%** | **N26** | Data Analyst - Investments | `Data, Growth & Analytics` | Entry / 0–2 Yrs Match | Europe Target (ES/NL/DE/IE) (Barcelona) | 95 | [Apply](https://n26.com/en-eu/careers/positions/8203962?gh_jid=8203962) |
 
-*Showing top 30 of 435 experience-matched startup roles. Open `index.html` or [`Startup_Jobs.csv`](Startup_Jobs.csv) for all matches.*
+*Showing top 30 of 440 experience-matched startup roles. Open `index.html` or [`Startup_Jobs.csv`](Startup_Jobs.csv) for all matches.*
 <!-- RADAR_TABLE:END -->
