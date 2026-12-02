@@ -87,7 +87,38 @@ class TestStartupRoleRadar(unittest.TestCase):
         self.assertTrue(intel["layoffco"]["has_layoff_risk"])
         self.assertEqual(intel["layoffco"]["can_sponsor"], "Caution")
 
-        # 5. Hard domain blockers & irrelevant roles rejected
+        # 5. Language Requirement Intelligence (JD written in DE/IT, explicit fluency, & Role+Country decision)
+        ev_de_jd = matcher.evaluate_role_for_candidate(
+            {"Company": "Enpal", "Role/Title": "Founder's Associate (w/m/d)", "Team Size": "180", "Location": "Berlin", "Geo Scope": "EMEA / Europe"},
+            desc_plain="Unser Ziel ist eine Solaranlage auf jedem Dach, mit dir für Aufgaben im Profil und Erfahrung.",
+            profile=profile,
+        )
+        self.assertFalse(ev_de_jd["is_matched"])
+        self.assertIn("German Required", ev_de_jd["Language Verdict"])
+
+        ev_es_req = matcher.evaluate_role_for_candidate(
+            {"Company": "Cabify", "Role/Title": "Business Operations Associate", "Team Size": "100", "Location": "Madrid, Spain", "Geo Scope": "EMEA / Europe"},
+            desc_plain="Requirements: Fluent Spanish and English required. SQL, Excel, operations.",
+            profile=profile,
+        )
+        self.assertFalse(ev_es_req["is_matched"])
+        self.assertIn("Spanish Fluency Required", ev_es_req["Language Verdict"])
+
+        ev_munich_gtm = matcher.evaluate_role_for_candidate(
+            {"Company": "Legora", "Role/Title": "GTM Associate - Munich", "Team Size": "75", "Location": "Munich", "Geo Scope": "EMEA / Europe"},
+            desc_plain="0-2 years experience. GTM strategy, client demos, pricing, AI workflows.",
+            profile=profile,
+        )
+        self.assertEqual(ev_munich_gtm["Local Lang Needed"], "Likely Yes (Check JD)")
+
+        ev_nl_internal = matcher.evaluate_role_for_candidate(
+            {"Company": "DataSnipper", "Role/Title": "Revenue Operations Manager", "Team Size": "350", "Location": "Amsterdam", "Geo Scope": "EMEA / Europe"},
+            desc_plain="1-2 years experience. Revenue operations, CRM, SQL dashboards, analytics.",
+            profile=profile,
+        )
+        self.assertEqual(ev_nl_internal["Local Lang Needed"], "No (English OK)")
+
+        # 6. Hard domain blockers & irrelevant roles rejected
         for title, loc, geo, desc in (
             ("Associate Commercial Counsel", "Berlin, Germany", "EMEA / Europe", "Law degree."),
             ("GRC Analyst", "Remote", "Worldwide / Anywhere", "SOC2 compliance."),

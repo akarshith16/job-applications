@@ -77,7 +77,7 @@
 
   .controls {
     background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px;
-    display: grid; grid-template-columns: 1.6fr repeat(6, minmax(110px, 1fr)); gap: 9px; margin-bottom: 12px;
+    display: grid; grid-template-columns: 1.6fr repeat(7, minmax(105px, 1fr)); gap: 9px; margin-bottom: 12px;
   }
   @media (max-width: 1180px) { .controls { grid-template-columns: repeat(3, 1fr); } .controls input { grid-column: 1 / -1; } }
   @media (max-width: 640px) { .controls { grid-template-columns: 1fr 1fr; } }
@@ -173,6 +173,7 @@
       <button class="chip" data-chip="startups">Startups Layer Only</button>
       <button class="chip" data-chip="sponsors">Proven Visa Sponsors Layer</button>
       <button class="chip" data-chip="verified_visa">Confirmed Sponsor (IND / UK / JD)</button>
+      <button class="chip" data-chip="english_ok">English OK (No Local Lang)</button>
       <button class="chip" data-chip="apply_now">Apply Immediately (≥4.5/5)</button>
       <button class="chip" data-chip="cos">Founder's Assoc &amp; CoS</button>
       <button class="chip" data-chip="bizops">BizOps &amp; Strategy</button>
@@ -203,6 +204,11 @@
         <option value="Europe / UK / EMEA">Europe / UK / EMEA</option>
         <option value="Worldwide / Anywhere">Worldwide / Anywhere</option>
         <option value="India / APAC">India / APAC</option>
+      </select>
+      <select id="f-lang">
+        <option value="">Any Language Fit</option>
+        <option value="No (English OK)">English OK (Local Lang Not Needed)</option>
+        <option value="Likely Yes">Local Lang Likely Needed (Role+Country)</option>
       </select>
       <select id="f-minsanti">
         <option value="3.5">Santi Score ≥ 3.5</option>
@@ -480,6 +486,7 @@ window.openTailor = (k) => {
     `<span class="pill ${j["Santi Score"] >= 4.5 ? "p-green" : "p-ai"}">${Number(j["Santi Score"]).toFixed(2)} / 5.0 • ${esc(j.Verdict)}</span> ` +
     `<span class="pill p-found">${esc(j["Company Layer"] || "Startup")}</span> ` +
     `<span class="pill p-green">Visa: ${esc(j["Visa Verdict"] || "Unchecked")}</span> ` +
+    `<span class="pill ${(j["Local Lang Needed"] || "").includes("No") ? "p-ai" : "p-amber"}">Lang: ${esc(j["Local Lang Needed"] || "English OK")}</span> ` +
     `<span class="pill p-amber">${esc(j["Geo Fit"])} • ${esc(j.Location)}</span>`;
 
   document.getElementById("tm-scoregrid").innerHTML = [
@@ -488,11 +495,13 @@ window.openTailor = (k) => {
     ["Culture & Geo (25%)", `${j["Culture Geo"]}/5`],
     ["Comp Signal (15%)", `${j["Comp Score"]}/5`],
     ["Can Sponsor?", esc(j["Can Sponsor"] || "Unchecked")],
+    ["Local Lang Needed?", esc(j["Local Lang Needed"] || "No (English OK)")],
     ["Red Flags", esc(j["Red Flags"] || "None")],
   ].map(([lbl, val]) => `<div class="score-box"><div class="kpi-label">${lbl}</div><div style="font-weight:700;margin-top:2px;font-size:0.86rem">${val}</div></div>`).join("");
 
   document.getElementById("tm-evidence").innerHTML =
-    `<div><strong>Visa &amp; News Analysis:</strong> ${esc(j["Visa Evidence"] || j["Visa Verdict"] || "No registry/news flags")}</div>` +
+    `<div><strong>Language Check (Role + Country):</strong> ${esc(j["Language Verdict"] || "")} — ${esc(j["Language Reason"] || "")}</div>` +
+    `<div style="margin-top:4px"><strong>Visa &amp; News Analysis:</strong> ${esc(j["Visa Evidence"] || j["Visa Verdict"] || "No registry/news flags")}</div>` +
     `<div style="margin-top:6px"><strong>Block B — CV Proof Points Matched:</strong></div>` +
     (evList.length ? evList.map(e => `<div>• ${esc(e)}</div>`).join("") : `<div>• ${esc(j["Matched Skills"])}</div>`) +
     `<div style="margin-top:6px;color:#fde68a"><strong>Gaps &amp; Mitigation:</strong> ${esc(j["Gaps Mitigation"] || "None")}</div>` +
@@ -523,7 +532,7 @@ window.openTailor = (k) => {
 function syncUrl() {
   const p = new URLSearchParams();
   if (activeChip !== "actionable") p.set("chip", activeChip);
-  const map = { q:"f-search", layer:"f-layer", track:"f-track", visa:"f-visa", geo:"f-geo", min:"f-minsanti", sort:"f-sort" };
+  const map = { q:"f-search", layer:"f-layer", track:"f-track", visa:"f-visa", geo:"f-geo", lang:"f-lang", min:"f-minsanti", sort:"f-sort" };
   Object.entries(map).forEach(([k, id]) => { const v = document.getElementById(id).value.trim(); if (v && v !== "3.5" && v !== "santi") p.set(k, v); });
   history.replaceState(null, "", p.toString() ? `?${p}` : location.pathname);
 }
@@ -533,7 +542,7 @@ function loadUrl() {
     activeChip = p.get("chip");
     document.querySelectorAll("#quick-chips .chip").forEach(c => c.classList.toggle("active", c.dataset.chip === activeChip));
   }
-  const map = { q:"f-search", layer:"f-layer", track:"f-track", visa:"f-visa", geo:"f-geo", min:"f-minsanti", sort:"f-sort" };
+  const map = { q:"f-search", layer:"f-layer", track:"f-track", visa:"f-visa", geo:"f-geo", lang:"f-lang", min:"f-minsanti", sort:"f-sort" };
   Object.entries(map).forEach(([k, id]) => { if (p.get(k)) document.getElementById(id).value = p.get(k); });
 }
 
@@ -543,6 +552,7 @@ function applyJobFilters() {
   const track = document.getElementById("f-track").value;
   const visa = document.getElementById("f-visa").value;
   const geo = document.getElementById("f-geo").value;
+  const lang = document.getElementById("f-lang").value;
   const minSanti = Number(document.getElementById("f-minsanti").value || 0);
   const sort = document.getElementById("f-sort").value;
 
@@ -552,11 +562,13 @@ function applyJobFilters() {
     const ptrack = j["Personal Track"] || "";
     const clayer = j["Company Layer"] || "Startup";
     const cansp = j["Can Sponsor"] || "";
+    const lneed = j["Local Lang Needed"] || "";
 
     if (activeChip === "actionable" && ["US Auth Required", "US / Non-Target Region", "Other / US Location"].includes(gfit)) return false;
     if (activeChip === "startups" && clayer !== "Startup") return false;
     if (activeChip === "sponsors" && !clayer.includes("Visa Sponsor")) return false;
     if (activeChip === "verified_visa" && !cansp.includes("Yes")) return false;
+    if (activeChip === "english_ok" && !lneed.includes("No (English OK)")) return false;
     if (activeChip === "apply_now" && santi < 4.5) return false;
     if (activeChip === "cos" && ptrack !== "Founder's Assoc & CoS") return false;
     if (activeChip === "bizops" && ptrack !== "BizOps, Strategy & Ops") return false;
@@ -570,6 +582,7 @@ function applyJobFilters() {
     if (track && ptrack !== track) return false;
     if (visa && !cansp.includes(visa)) return false;
     if (geo && gfit !== geo) return false;
+    if (lang && !lneed.includes(lang)) return false;
     if (minSanti > 0 && santi < minSanti) return false;
     if (q && !`${j.Company} ${clayer} ${j["Role/Title"]} ${ptrack} ${j["Visa Verdict"]} ${j["Visa Evidence"]} ${j["Matched Skills"]} ${j.Location}`.toLowerCase().includes(q)) return false;
     return true;
@@ -628,6 +641,8 @@ function renderJobs() {
         <td>
           <span class="pill ${geoCls}">${esc(j["Geo Fit"])}</span>
           <span class="small-sub">${esc(j["Work Mode"])} • ${esc(j.Location)}</span>
+          <span class="pill ${(j["Local Lang Needed"] || "").includes("No") ? "p-green" : "p-amber"}" style="margin-top:3px">Lang: ${esc(j["Local Lang Needed"] || "English OK")}</span>
+          <span class="small-sub">${esc(j["Language Verdict"] || "")}</span>
           ${j["Salary / Equity"] ? `<span class="small-sub" style="color:#4ade80">${esc(j["Salary / Equity"])}</span>` : ""}
         </td>
         <td style="white-space:nowrap">
@@ -762,7 +777,7 @@ document.querySelectorAll("#quick-chips .chip").forEach(c => c.onclick = () => {
   document.querySelectorAll("#quick-chips .chip").forEach(x => x.classList.remove("active"));
   c.classList.add("active"); activeChip = c.dataset.chip; applyJobFilters();
 });
-["f-search","f-layer","f-track","f-visa","f-geo","f-minsanti","f-sort"].forEach(id => document.getElementById(id).oninput = applyJobFilters);
+["f-search","f-layer","f-track","f-visa","f-geo","f-lang","f-minsanti","f-sort"].forEach(id => document.getElementById(id).oninput = applyJobFilters);
 ["s-search","s-layer","s-visa","s-open"].forEach(id => document.getElementById(id).oninput = applyStartupFilters);
 ["eq-country","eq-stage","eq-team","eq-pct","eq-ex","eq-accel","eq-cliff","eq-sal"].forEach(id => document.getElementById(id).oninput = runEquityAudit);
 ["out-startup","out-me","out-proof"].forEach(id => document.getElementById(id).oninput = updateOutreach);
@@ -786,7 +801,7 @@ document.getElementById("btn-clear-cmp").onclick = () => { cmpIds = []; document
 document.getElementById("btn-share-link").onclick = () => { navigator.clipboard.writeText(location.href); document.getElementById("btn-share-link").textContent = "Copied Link ✓"; setTimeout(() => document.getElementById("btn-share-link").textContent = "Share Filter Link", 1400); };
 document.getElementById("btn-reset").onclick = () => {
   activeChip = "actionable"; document.querySelectorAll("#quick-chips .chip").forEach((c, i) => c.classList.toggle("active", i === 0));
-  ["f-search","f-layer","f-track","f-visa","f-geo"].forEach(id => document.getElementById(id).value = "");
+  ["f-search","f-layer","f-track","f-visa","f-geo","f-lang"].forEach(id => document.getElementById(id).value = "");
   document.getElementById("f-minsanti").value = "3.5"; document.getElementById("f-sort").value = "santi";
   applyJobFilters();
 };

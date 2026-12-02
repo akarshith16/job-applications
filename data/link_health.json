@@ -92,7 +92,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/attio": {
+    "https://jobs.ashbyhq.com/chestnut": {
       "status": "ok",
       "code": 200
     },
@@ -136,7 +136,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/casco": {
+    "https://jobs.ashbyhq.com/cardboard": {
       "status": "ok",
       "code": 200
     },
@@ -144,7 +144,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/composio": {
+    "https://jobs.ashbyhq.com/diligencesquared": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/dispatch": {
       "status": "ok",
       "code": 200
     },
@@ -217,6 +221,10 @@
       "code": 200
     },
     "https://jobs.ashbyhq.com/humanarchive": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/hedge": {
       "status": "ok",
       "code": 200
     },
@@ -416,7 +424,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.lever.co/blue": {
+    "https://jobs.ashbyhq.com/synthesia": {
       "status": "ok",
       "code": 200
     },
@@ -437,6 +445,14 @@
       "code": 200
     },
     "https://jobs.ashbyhq.com/wayflyer": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.lever.co/blablacar": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.lever.co/blue": {
       "status": "ok",
       "code": 200
     }

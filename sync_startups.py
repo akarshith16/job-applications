@@ -45,7 +45,9 @@ def _fetch_json(url: str, timeout: int = DEFAULT_TIMEOUT) -> Any:
 
 
 def _strip_html(raw: str) -> str:
-    return html.unescape(re.sub(r"<[^>]+>", " ", raw or "")).strip()
+    txt = html.unescape(raw or "")
+    txt = re.sub(r"<[^>]+>", " ", txt)
+    return " ".join(html.unescape(txt).split()).strip()
 
 
 def classify_size_tier(team_size: int | None) -> str:
@@ -160,7 +162,7 @@ def infer_work_mode_geo(location: str, description: str = "", *, is_remote: bool
         re.search(r"\b(india|bengaluru|bangalore|mumbai|delhi|hyderabad|pune|chennai|kochi|cochin)\b", loc_low)
     )
 
-    if any(p in desc_low for p in us_auth_phrases) or (mode == "Remote" and is_us_loc and "anywhere" not in loc_low and not is_eu_loc):
+    if any(p in desc_low for p in us_auth_phrases) or (mode == "Remote" and is_us_loc and "anywhere" not in loc_low and not is_eu_loc) or (mode == "Remote" and re.search(r"location:\s*remote\s*\(?\s*us\b", desc_low[:350])):
         geo = "US Work Auth Only"
     elif is_non_target_intl and not is_eu_loc and not is_india_loc:
         geo = "Non-Target Region"

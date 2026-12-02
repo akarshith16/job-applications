@@ -26,6 +26,7 @@ def filter_jobs(
     geo: str = "",
     layer: str = "",
     can_sponsor: bool = False,
+    english_only: bool = False,
     min_santi: float = 3.5,
     max_team: int = 0,
     exclude_us_auth: bool = False,
@@ -47,6 +48,8 @@ def filter_jobs(
         out = [r for r in out if ly in str(r.get("Company Layer", "")).lower()]
     if can_sponsor:
         out = [r for r in out if "yes" in str(r.get("Can Sponsor", "")).lower() or "likely" in str(r.get("Can Sponsor", "")).lower()]
+    if english_only:
+        out = [r for r in out if "no (english ok)" in str(r.get("Local Lang Needed", "")).lower()]
     if exclude_us_auth:
         out = [
             r
@@ -66,6 +69,7 @@ def main() -> int:
     p.add_argument("--geo", default="", help="Geo filter e.g. Europe, Spain, Germany, India, Worldwide")
     p.add_argument("--layer", default="", help="Company Layer: Startup or Sponsor")
     p.add_argument("--can-sponsor", action="store_true", help="Only roles where company can sponsor / is verified sponsor")
+    p.add_argument("--english-only", action="store_true", help="Only roles where local language is not needed")
     p.add_argument("--min-santi", type=float, default=3.5, help="Minimum Career Santi score (1.0-5.0)")
     p.add_argument("--max-team", type=int, default=0, help="Max team size (e.g. 30)")
     p.add_argument("--no-us-auth", action="store_true", help="Exclude US Work Auth / Non-target regions")
@@ -80,6 +84,7 @@ def main() -> int:
         geo=args.geo,
         layer=args.layer,
         can_sponsor=args.can_sponsor,
+        english_only=args.english_only,
         min_santi=args.min_santi,
         max_team=args.max_team,
         exclude_us_auth=args.no_us_auth,

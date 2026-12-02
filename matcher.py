@@ -80,6 +80,171 @@ _FOREIGN_LANG_REQ_RE = re.compile(
     re.I,
 )
 
+_NON_ENGLISH_STOPWORDS: dict[str, tuple[str, re.Pattern[str]]] = {
+    "German": ("German", re.compile(r"\b(und|für|mit|wir|deine|ihre|aufgaben|profil|erfahrung|kenntnisse|unser|ziel|suchen)\b", re.I)),
+    "Italian": ("Italian", re.compile(r"\b(per|con|esperienza|ricerchiamo|siamo|vuole|costruire|nostro|requisiti|attività|competenze)\b", re.I)),
+    "French": ("French", re.compile(r"\b(nous|avec|pour|vous|missions|profil|expérience|recherchons|équipe|compétences|entreprise)\b", re.I)),
+    "Spanish": ("Spanish", re.compile(r"\b(para|con|experiencia|buscamos|requisitos|equipo|empresa|puesto|habilidades|conocimientos)\b", re.I)),
+    "Dutch": ("Dutch", re.compile(r"\b(wij|voor|met|jouw|ervaring|zoeken|binnen|onze|werkzaamheden|vereisten)\b", re.I)),
+}
+
+_EXPLICIT_JD_LANG_REQ_RE = re.compile(
+    r"\b(fluent|native|business\s+fluent|proficient|bilingual|c1|c2|verhandlungssicher|muttersprachlich|"
+    r"courant|bilingue|imprescindible|nativo)\s+(?:in\s+|level\s+in\s+|knowledge\s+of\s+)?"
+    r"(german|deutsch|french|français|spanish|español|castellano|dutch|nederlands|italian|italiano|portuguese|japanese|korean|mandarin)\b|"
+    r"\b(german|deutsch|french|français|spanish|español|dutch|nederlands|italian|italiano)\s+(?:is\s+)?(?:required|mandatory|essential|fluent|native|a\s+must)\b",
+    re.I,
+)
+_ENGLISH_ONLY_OK_RE = re.compile(
+    r"\b(english\s+is\s+(?:our\s+)?(?:working|main|primary|company)\s+language|english[\s-]speaking\s+(?:environment|team|workplace)|"
+    r"no\s+(?:german|dutch|french|spanish|local\s+language)\s+(?:required|needed)|"
+    r"(?:german|dutch|french|spanish)\s+(?:is\s+)?(?:a\s+plus|nice\s+to\s+have|not\s+required|optional))\b",
+    re.I,
+)
+
+_CLIENT_FACING_ROLE_RE = re.compile(
+    r"\b(gtm|go[\s-]to[\s-]market|sales|solutions?\s+(?:engineer|consultant)|pre-?sales|forward\s+deployed|"
+    r"deployment\s+strategist|implementation|customer|client|consulting|venture\s+development|partnerships|"
+    r"account|market\s+expansion)\b",
+    re.I,
+)
+_GLOBAL_SCOPE_ROLE_RE = re.compile(
+    r"\b(emea|global|international|europe|uk|united\s+kingdom|english|mena|apac|remote)\b",
+    re.I,
+)
+
+
+def assess_language_fit(
+    title: str,
+    desc_plain: str,
+    location: str,
+    geo_fit: str,
+    personal_track: str,
+) -> dict[str, Any]:
+    """Decide whether a local language is necessary based on JD text, role function, and country."""
+    title_loc = f"{title or ''} {location or ''}"
+    plain = desc_plain or ""
+
+    # 1. Explicit title / local-marker blocker
+    if _FOREIGN_LANG_REQ_RE.search(title_loc):
+        return {
+            "Language Verdict": "Local Language Required (Title/Location)",
+            "Local Lang Needed": "Yes (Blocked)",
+            "Language Reason": "Title/location specifies non-spoken local language or region",
+            "lang_blocked": True,
+            "lang_score_delta": -1.5,
+        }
+
+    # 2. Check if the JD itself is written in German/Italian/French/Spanish/Dutch
+    sample = plain[:2500]
+    if sample:
+        for lang_name, pat in _NON_ENGLISH_STOPWORDS.values():
+            hits = pat.findall(sample)
+            if len({h.lower() for h in hits}) >= 4:
+                return {
+                    "Language Verdict": f"{lang_name} Required (JD Written in {lang_name})",
+                    "Local Lang Needed": "Yes (Blocked)",
+                    "Language Reason": f"Job description is written in {lang_name}",
+                    "lang_blocked": True,
+                    "lang_score_delta": -1.6,
+                }
+
+    # 3. Explicit English-working-language confirmation in JD
+    if _ENGLISH_ONLY_OK_RE.search(plain):
+        return {
+            "Language Verdict": "English Confirmed (Local Lang Not Needed)",
+            "Local Lang Needed": "No (English OK)",
+            "Language Reason": "JD confirms English working language / local language optional",
+            "lang_blocked": False,
+            "lang_score_delta": 0.15,
+        }
+
+    # 4. Explicit fluency requirement in JD text (including fluent/native Spanish since candidate has Basic Spanish)
+    m_req = _EXPLICIT_JD_LANG_REQ_RE.search(plain)
+    if m_req:
+        lang_tok = (m_req.group(2) or m_req.group(3) or "Local language").title()
+        return {
+            "Language Verdict": f"{lang_tok} Fluency Required in JD",
+            "Local Lang Needed": "Yes (Blocked)",
+            "Language Reason": f"JD explicitly requires fluent/native {lang_tok}",
+            "lang_blocked": True,
+            "lang_score_delta": -1.5,
+        }
+
+    # 5. Role + Country Decision Matrix when JD is in English & silent on language
+    loc_low = (location or "").lower()
+    is_english_country = bool(
+        re.search(r"\b(uk|united kingdom|london|ireland|dublin|cork|india|bengaluru|bangalore|mumbai|delhi|remote|anywhere|global)\b", loc_low)
+        or geo_fit in ("India / APAC", "Worldwide / Anywhere")
+    )
+    if is_english_country and not re.search(r"\b(germany|berlin|munich|france|paris|spain|madrid|barcelona|italy|milan|netherlands|amsterdam)\b", loc_low):
+        return {
+            "Language Verdict": "English Only (Country + Role)",
+            "Local Lang Needed": "No (English OK)",
+            "Language Reason": "English-speaking market / global remote role",
+            "lang_blocked": False,
+            "lang_score_delta": 0.1,
+        }
+
+    # Check country bucket in Continental Europe
+    country_lang = ""
+    if re.search(r"\b(germany|berlin|munich|frankfurt|hamburg|austria|vienna|zurich)\b", loc_low):
+        country_lang = "German"
+    elif re.search(r"\b(spain|madrid|barcelona|valencia)\b", loc_low):
+        country_lang = "Spanish"
+    elif re.search(r"\b(france|paris|lyon)\b", loc_low):
+        country_lang = "French"
+    elif re.search(r"\b(italy|milan|rome)\b", loc_low):
+        country_lang = "Italian"
+    elif re.search(r"\b(netherlands|amsterdam|rotterdam|utrecht|sweden|stockholm|denmark|copenhagen)\b", loc_low):
+        country_lang = "Dutch/Nordic"
+
+    is_client_facing = bool(_CLIENT_FACING_ROLE_RE.search(title or "")) or personal_track == "Solutions & Deployment"
+    is_global_scope = bool(_GLOBAL_SCOPE_ROLE_RE.search(title or ""))
+
+    if country_lang in ("German", "Spanish", "French", "Italian"):
+        if is_client_facing and not is_global_scope:
+            return {
+                "Language Verdict": f"{country_lang} Likely Needed (Client Role in {country_lang[:2].upper()})",
+                "Local Lang Needed": "Likely Yes (Check JD)",
+                "Language Reason": f"Client-facing / GTM role in {location or country_lang} typically expects local fluency",
+                "lang_blocked": False,
+                "lang_score_delta": -0.6,
+            }
+        return {
+            "Language Verdict": "English Sufficient (Internal / EMEA Role)",
+            "Local Lang Needed": "No (English OK)",
+            "Language Reason": f"English-posted internal/EMEA/tech role in {location or country_lang}",
+            "lang_blocked": False,
+            "lang_score_delta": 0.05,
+        }
+
+    if country_lang == "Dutch/Nordic":
+        if is_client_facing and not is_global_scope and re.search(r"\b(benelux|netherlands|nordics|dutch|swedish)\b", (title or "").lower()):
+            return {
+                "Language Verdict": "Local Lang Possible (Regional Market)",
+                "Local Lang Needed": "Likely Yes (Check JD)",
+                "Language Reason": f"Regional market-facing role in {location}",
+                "lang_blocked": False,
+                "lang_score_delta": -0.4,
+            }
+        return {
+            "Language Verdict": "English Hub (NL/Nordics Tech)",
+            "Local Lang Needed": "No (English OK)",
+            "Language Reason": f"Tech/startup role in English-first hub ({location})",
+            "lang_blocked": False,
+            "lang_score_delta": 0.1,
+        }
+
+    return {
+        "Language Verdict": "English Sufficient",
+        "Local Lang Needed": "No (English OK)",
+        "Language Reason": "English posting with no local language blocker detected",
+        "lang_blocked": False,
+        "lang_score_delta": 0.05,
+    }
+
+
 _YEARS_PATTERNS = [
     re.compile(
         r"(?:minimum|min\.?|at\s+least|require[ds]?|with)?\s*(\d{1,2})\s*(?:\+|to|-|–)?\s*(\d{1,2})?\s*\+?\s*"
@@ -381,11 +546,11 @@ def evaluate_role_for_candidate(
     is_hybrid_biz_tech = bool(_HYBRID_TECH_BIZ_TITLE_RE.search(title))
     has_hard_blocker = bool(_HARD_BLOCKER_TITLE_RE.search(title)) and not is_hybrid_biz_tech
     is_admin_low_upside = bool(_ADMIN_NO_STRATEGY_RE.search(title))
-    requires_other_lang = bool(_FOREIGN_LANG_REQ_RE.search(title + " " + loc))
 
     personal_track = classify_personal_track(title, desc_plain)
     exp_flag, exp_score, over_leveled = assess_experience_fit(title, desc_plain, tsize)
     geo_fit, geo_base, geo_blocked = classify_geo_fit(loc, geo_scope, title)
+    lang_info = assess_language_fit(title, desc_plain, loc, geo_fit, personal_track)
 
     # --- Dimension 1: CV & Proof-Point Match (1.0 - 5.0) ---
     matched_evidence: list[str] = []
@@ -473,9 +638,12 @@ def evaluate_role_for_candidate(
     if over_leveled:
         red_flags.append(exp_flag)
         penalty -= 1.2
-    if requires_other_lang:
-        red_flags.append("Requires non-spoken local language (DE/FR/IT/JP/NL)")
-        penalty -= 1.3
+    if lang_info["lang_blocked"]:
+        red_flags.append(lang_info["Language Verdict"])
+        penalty -= 1.5
+    elif lang_info["lang_score_delta"] < 0:
+        red_flags.append(lang_info["Language Verdict"])
+        penalty += float(lang_info["lang_score_delta"])
     if geo_blocked:
         red_flags.append(f"Geo/Work Auth barrier ({geo_fit})")
         penalty -= 1.1
@@ -542,13 +710,13 @@ def evaluate_role_for_candidate(
     )
     top_projects = [p["name"] for p in ranked_projects[:3]]
 
-    # Only surface full-time, visa-viable roles meeting Career Santi >= 3.50 without hard blockers
+    # Only surface full-time, visa-viable, language-viable roles meeting Career Santi >= 3.50 without hard blockers
     is_matched = (
         not is_internship
         and not vinfo.get("visa_blocked")
+        and not lang_info["lang_blocked"]
         and not has_hard_blocker
         and not over_leveled
-        and not requires_other_lang
         and not is_admin_low_upside
         and personal_track != "Other / General"
         and global_score >= 3.50
@@ -568,6 +736,9 @@ def evaluate_role_for_candidate(
         "Legitimacy": legitimacy,
         "Experience Fit": exp_flag,
         "Geo Fit": geo_fit,
+        "Language Verdict": lang_info["Language Verdict"],
+        "Local Lang Needed": lang_info["Local Lang Needed"],
+        "Language Reason": lang_info["Language Reason"],
         "Visa Verdict": str(vinfo.get("Visa Verdict") or "Unchecked"),
         "Can Sponsor": str(vinfo.get("Can Sponsor") or "Unchecked"),
         "Visa Evidence": str(vinfo.get("Visa Evidence") or ""),
