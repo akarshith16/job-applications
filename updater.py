@@ -26,6 +26,10 @@ README_PATH = REPO_ROOT / "README.md"
 
 STARTUP_FIELDS = [
     "Company",
+    "Company Layer",
+    "Visa Verdict",
+    "Can Sponsor",
+    "Visa Evidence",
     "Batch / Round",
     "Stage",
     "VC Backers",
@@ -43,6 +47,7 @@ STARTUP_FIELDS = [
 
 JOB_FIELDS = [
     "Company",
+    "Company Layer",
     "Role/Title",
     "Personal Track",
     "Santi Score",
@@ -53,6 +58,9 @@ JOB_FIELDS = [
     "Culture Geo",
     "Red Flags",
     "Legitimacy",
+    "Visa Verdict",
+    "Can Sponsor",
+    "Visa Evidence",
     "Match Score",
     "Experience Fit",
     "Geo Fit",
@@ -205,6 +213,8 @@ def run_update(*, sync_network: bool = True, check_links: bool = False) -> dict[
         raw_scanned = synced["raw_jobs_scanned"]
         hn_threads = synced["hn_threads"]
         funding_news = synced["funding_news"]
+        sponsor_news = synced.get("sponsor_news", [])
+        registry_stats = synced.get("registry_stats", {})
         warnings = synced["warnings"]
     else:
         startups = load_csv(STARTUPS_CSV)
@@ -218,6 +228,8 @@ def run_update(*, sync_network: bool = True, check_links: bool = False) -> dict[
         raw_scanned = int(prev.get("raw_jobs_scanned") or len(jobs))
         hn_threads = prev.get("hn_threads", [])
         funding_news = prev.get("funding_news", [])
+        sponsor_news = prev.get("sponsor_news", [])
+        registry_stats = prev.get("registry_stats", {})
         warnings = []
 
     role_counts = Counter(str(j["Company"]).strip().lower() for j in jobs)
@@ -274,17 +286,22 @@ def run_update(*, sync_network: bool = True, check_links: bool = False) -> dict[
         "apply_now_count": sum(1 for j in enriched_jobs if j["Santi Score"] >= 4.5),
         "good_fit_count": sum(1 for j in enriched_jobs if j["Santi Score"] >= 4.0),
         "high_fit_count": sum(1 for j in enriched_jobs if j["Santi Score"] >= 4.0),
+        "confirmed_sponsor_jobs": sum(1 for j in enriched_jobs if "Yes" in str(j.get("Can Sponsor", ""))),
+        "startup_layer_jobs": sum(1 for j in enriched_jobs if str(j.get("Company Layer", "")) == "Startup"),
+        "sponsor_layer_jobs": sum(1 for j in enriched_jobs if "Visa Sponsor" in str(j.get("Company Layer", ""))),
         "eu_india_remote_count": eu_india_remote,
         "early_team_jobs": sum(1 for j in enriched_jobs if "True Founding" in str(j.get("Size Tier", "")) or "Early Seed" in str(j.get("Size Tier", ""))),
         "disclosed_comp_count": sum(1 for j in enriched_jobs if j["salary_min_k"] > 0),
         "track_counts": dict(Counter(str(j.get("Personal Track", "")) for j in enriched_jobs)),
         "geo_fit_counts": dict(Counter(str(j.get("Geo Fit", "")) for j in enriched_jobs)),
         "size_tier_counts": dict(Counter(str(j.get("Size Tier", "")) for j in enriched_jobs)),
+        "registry_stats": registry_stats,
         "link_health": {"checked_at": lh.get("checked_at", ""), "total_urls": lh.get("total_urls", 0), "summary": lh.get("summary", {})},
         "startups": startups,
         "jobs": enriched_jobs,
         "hn_threads": hn_threads,
         "funding_news": funding_news,
+        "sponsor_news": sponsor_news,
     }
     JSON_PATH.parent.mkdir(parents=True, exist_ok=True)
     JSON_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

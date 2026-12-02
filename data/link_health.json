@@ -84,7 +84,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/complir": {
+    "https://jobs.ashbyhq.com/claylabs": {
       "status": "ok",
       "code": 200
     },
@@ -116,7 +116,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/diligencesquared": {
+    "https://jobs.ashbyhq.com/elevenlabs": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/granola": {
       "status": "ok",
       "code": 200
     },
@@ -148,11 +152,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/guild": {
+    "https://jobs.ashbyhq.com/firecrawl": {
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/granola": {
+    "https://jobs.ashbyhq.com/guild": {
       "status": "ok",
       "code": 200
     },
@@ -185,6 +189,10 @@
       "code": 200
     },
     "https://jobs.ashbyhq.com/incident": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/invopop": {
       "status": "ok",
       "code": 200
     },
@@ -236,7 +244,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/modal": {
+    "https://jobs.ashbyhq.com/multiverse": {
       "status": "ok",
       "code": 200
     },

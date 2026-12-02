@@ -15,6 +15,12 @@ from pathlib import Path
 from typing import Any
 
 from matcher import evaluate_role_for_candidate, load_profile
+from visa_intel import (
+    analyze_companies_visa_outlook,
+    evaluate_job_visa_fit,
+    fetch_recent_sponsor_news,
+    load_or_refresh_registries,
+)
 
 USER_AGENT = "Startup-Role-Radar-Bot/1.0 (+https://github.com/akarshith16)"
 DEFAULT_TIMEOUT = 8
@@ -203,6 +209,7 @@ def _build_scored_job(
 
     row: dict[str, Any] = {
         "Company": str(meta["organization"]),
+        "Company Layer": str(meta.get("company_layer") or "Startup"),
         "Role/Title": title,
         "Stage": str(meta.get("stage") or "Seed"),
         "Batch / Round": str(meta.get("batch") or meta.get("stage") or "Seed"),
@@ -221,8 +228,10 @@ def _build_scored_job(
     }
     scored = evaluate_role_for_candidate(row, desc_plain=plain, profile=profile)
     row.update(scored)
-    # Keep a short plain-text snippet for UI tailoring modal
+    # Keep a short plain-text snippet for UI tailoring modal and full plain text only if pre-matched
     row["jd_snippet"] = " ".join(plain.split())[:420]
+    if row.get("is_matched"):
+        row["_desc_plain"] = plain
     return row
 
 
@@ -433,6 +442,7 @@ def fetch_yc_oss_startups(cfg: dict[str, Any], fetch_json: Any = _fetch_json, pr
         directory_entries.append(
             {
                 "Company": str(c.get("name") or slug),
+                "Company Layer": "Startup",
                 "Batch / Round": str(c.get("batch") or "YC"),
                 "Stage": str(c.get("stage") or "Early"),
                 "VC Backers": "Y Combinator",
@@ -541,6 +551,8 @@ def sync_all_startups(
     fetch_json: Any = _fetch_json,
     fetch_text: Any = _fetch_text,
     profile: dict[str, Any] | None = None,
+    registries: dict[str, set[str]] | None = None,
+    fetch_visa_news: bool = True,
 ) -> dict[str, Any]:
     prof = profile or load_profile()
     cfg = json.loads(sources_path.read_text(encoding="utf-8"))
@@ -572,6 +584,7 @@ def sync_all_startups(
         curated_dir.append(
             {
                 "Company": b["organization"],
+                "Company Layer": b.get("company_layer") or "Startup",
                 "Batch / Round": b.get("batch") or b.get("stage") or "Seed",
                 "Stage": b.get("stage") or "Seed",
                 "VC Backers": b.get("vc_backers") or "Top Tier VC",
@@ -643,6 +656,7 @@ def sync_all_startups(
                 curated_dir.append(
                     {
                         "Company": cname,
+                        "Company Layer": "Startup",
                         "Batch / Round": round_label,
                         "Stage": art.get("round_stage") or "Freshly Funded",
                         "VC Backers": art["source"],
@@ -667,12 +681,6 @@ def sync_all_startups(
         seen_jobs.add(lk)
         dedup_raw.append(j)
 
-    matched_jobs = [j for j in dedup_raw if j.get("is_matched")]
-    matched_jobs.sort(
-        key=lambda x: (float(x.get("Santi Score") or 0), float(x.get("CV Match") or 0), x.get("Posted Date", "")),
-        reverse=True,
-    )
-
     seen_orgs: set[str] = set()
     merged_dir: list[dict[str, Any]] = []
     for d in [*curated_dir, *yc_dir]:
@@ -682,11 +690,57 @@ def sync_all_startups(
         seen_orgs.add(key)
         merged_dir.append(d)
 
+    # Layer 2 & 3: Official Visa Sponsor Registries + Live Company News Analysis
+    reg = registries if registries is not None else load_or_refresh_registries(refresh=True, fetch_text_fn=fetch_text)
+    pre_matched = [j for j in dedup_raw if j.get("is_matched")]
+    active_org_keys = {str(j["Company"]).strip().lower() for j in pre_matched}
+    active_company_metas = [d for d in merged_dir if d["Company"].strip().lower() in active_org_keys]
+    company_visa_map = analyze_companies_visa_outlook(
+        active_company_metas,
+        reg,
+        fetch_news=fetch_visa_news,
+        fetch_text_fn=fetch_text,
+    )
+
+    # Enrich directory entries with visa intelligence
+    for d in merged_dir:
+        intel = company_visa_map.get(d["Company"].strip().lower())
+        if not intel:
+            # Quick registry-only check for non-active directory companies
+            from visa_intel import check_registry_match
+            rh = check_registry_match(d["Company"], reg)
+            d["Visa Verdict"] = f"Confirmed Past Sponsor ({' & '.join(rh)})" if rh else ("Likely Can Sponsor" if "Visa Sponsor" in d.get("Company Layer", "") else "Uncertain (Seed)")
+            d["Can Sponsor"] = "Yes (Verified)" if rh else ("Likely" if "Visa Sponsor" in d.get("Company Layer", "") else "Uncertain")
+            d["Visa Evidence"] = "Registry: " + ", ".join(rh) if rh else f"Stage: {d.get('Stage', '')}"
+        else:
+            d["Visa Verdict"] = intel["company_visa_verdict"]
+            d["Can Sponsor"] = intel["can_sponsor"]
+            d["Visa Evidence"] = intel["visa_evidence"]
+
+    # Re-evaluate each pre-matched role with JD + Company Visa Intelligence
+    matched_jobs: list[dict[str, Any]] = []
+    for j in pre_matched:
+        plain = j.pop("_desc_plain", "")
+        intel = company_visa_map.get(str(j["Company"]).strip().lower())
+        vinfo = evaluate_job_visa_fit(plain, str(j.get("Geo Fit") or ""), intel)
+        rescored = evaluate_role_for_candidate(j, desc_plain=plain, profile=prof, visa_info=vinfo)
+        j.update(rescored)
+        if j.get("is_matched"):
+            matched_jobs.append(j)
+
+    matched_jobs.sort(
+        key=lambda x: (float(x.get("Santi Score") or 0), float(x.get("CV Match") or 0), x.get("Posted Date", "")),
+        reverse=True,
+    )
+    sponsor_news = fetch_recent_sponsor_news(fetch_text_fn=fetch_text) if fetch_visa_news else []
+
     return {
         "startups": merged_dir,
         "jobs": matched_jobs,
         "raw_jobs_scanned": len(dedup_raw),
         "hn_threads": hn_posts,
         "funding_news": funding_news,
+        "sponsor_news": sponsor_news,
+        "registry_stats": {"nl_ind_count": len(reg.get("nl_ind", set())), "uk_gov_count": len(reg.get("uk_gov", set()))},
         "warnings": warnings,
     }

@@ -9,6 +9,7 @@ on:
       - 'sources.json'
       - 'profile.json'
       - 'matcher.py'
+      - 'visa_intel.py'
       - 'sync_startups.py'
       - 'updater.py'
       - 'link_checker.py'

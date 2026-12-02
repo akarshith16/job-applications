@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Akarshith's Startup Role Radar — Career Santi Scored</title>
+<title>Akarshith's Career Santi Radar — Full-Time Startups &amp; Visa Sponsors</title>
 <style>
   :root {
     --bg: #070c19;
@@ -25,14 +25,14 @@
     background: radial-gradient(circle at top left, #151c47 0%, var(--bg) 55%);
     color: var(--text); line-height: 1.5; min-height: 100vh;
   }
-  .container { max-width: 1440px; margin: 0 auto; padding: 24px 20px 88px; }
+  .container { max-width: 1460px; margin: 0 auto; padding: 24px 20px 88px; }
   header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px; }
   h1 {
-    margin: 0 0 6px; font-size: clamp(1.55rem, 3vw, 2.15rem); letter-spacing: -0.02em;
+    margin: 0 0 6px; font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -0.02em;
     background: linear-gradient(90deg, #38bdf8, #ffffff, #4ade80, #a855f7);
     -webkit-background-clip: text; -webkit-text-fill-color: transparent;
   }
-  .subtitle { margin: 0; color: var(--muted); font-size: 0.92rem; max-width: 850px; }
+  .subtitle { margin: 0; color: var(--muted); font-size: 0.91rem; max-width: 870px; }
   .header-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
   .btn {
@@ -49,7 +49,7 @@
 
   .profile-banner {
     margin: 0 0 16px; padding: 12px 16px; border: 1px solid rgba(56,189,248,.35);
-    border-radius: 12px; background: rgba(56,189,248,.08); color: #bae6fd; font-size: 0.84rem;
+    border-radius: 12px; background: rgba(56,189,248,.08); color: #bae6fd; font-size: 0.83rem;
     display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
   }
 
@@ -77,7 +77,7 @@
 
   .controls {
     background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px;
-    display: grid; grid-template-columns: 1.7fr repeat(6, minmax(110px, 1fr)); gap: 9px; margin-bottom: 12px;
+    display: grid; grid-template-columns: 1.6fr repeat(6, minmax(110px, 1fr)); gap: 9px; margin-bottom: 12px;
   }
   @media (max-width: 1180px) { .controls { grid-template-columns: repeat(3, 1fr); } .controls input { grid-column: 1 / -1; } }
   @media (max-width: 640px) { .controls { grid-template-columns: 1fr 1fr; } }
@@ -92,7 +92,7 @@
   .meta-actions { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
 
   .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
-  table { width: 100%; border-collapse: collapse; font-size: 0.81rem; min-width: 1200px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.81rem; min-width: 1240px; }
   th, td { padding: 10px 11px; border-bottom: 1px solid rgba(37,52,89,.7); text-align: left; vertical-align: middle; }
   th { font-size: 0.71rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: var(--surface-2); }
   tr:hover td { background: rgba(255,255,255,.025); }
@@ -128,81 +128,81 @@
 <div class="container">
   <header>
     <div>
-      <h1>Akarshith's Startup Role Radar — Career Santi Scored</h1>
-      <p class="subtitle">Live startup roles evaluated with the <strong>Career Santi (career-ops) 1.0–5.0 rubric</strong>: CV Proof-Point Match (35%), North Star Alignment (25%), Culture/Stage/Geo (25%), Comp (15%) &amp; Red-Flag Penalties. Roles below <strong>3.5/5</strong>, legal/compliance/pure-SWE/field-sales, and 4+ yr senior roles are dropped automatically.</p>
+      <h1>Akarshith's Career Santi Radar — Full-Time Startups &amp; Visa Sponsors</h1>
+      <p class="subtitle">Two-layer live job intelligence scored with the <strong>Career Santi (1.0–5.0)</strong> rubric: <strong>Layer 1 (Startups Seed–Series B)</strong> + <strong>Layer 2 (Proven Visa Sponsors checked against NL IND &amp; UK Gov Registries + Live Company News)</strong>. Guardrails: <strong>Zero Internships</strong>, <strong>No JD "No-Sponsorship" roles</strong>, and <strong>≥3.5/5 match</strong> only.</p>
     </div>
     <div class="header-actions">
       <button class="btn" id="btn-share-link">Share Filter Link</button>
       <a class="btn" href="assets/feed.xml" target="_blank">RSS Alerts</a>
       <a class="btn" href="Startup_Jobs.csv" download>Qualified Jobs CSV</a>
-      <a class="btn" href="Startups_Directory.csv" download>Startups CSV</a>
+      <a class="btn" href="Startups_Directory.csv" download>Companies CSV</a>
     </div>
   </header>
 
   <div class="profile-banner">
     <div>
-      <strong>Career Santi North Star:</strong> Strategy &amp; Tech Intersection (Founder's Assoc, BizOps, AI Solutions/Deployment, Associate PM, Analytics, Climate/EV Supply Chain) • <strong>0–3 Yrs</strong> • <strong>ES / NL / DE / IE / UK / India / Worldwide</strong>
+      <strong>Active Guardrails:</strong> Full-Time Only (0 Internships) • 0–3 Yrs Fit • Official NL IND &amp; UK Gov Visa Registries + Live News Health Check • No-Sponsorship JDs Blocked
     </div>
-    <span class="pill p-green" id="scan-ratio-pill">Loading signal ratio...</span>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <span class="pill p-green" id="scan-ratio-pill">Loading signal...</span>
+      <span class="pill p-ai" id="reg-pill">Loading registries...</span>
+    </div>
   </div>
 
   <section class="kpi-grid">
-    <div class="kpi-card"><div class="kpi-label">Raw Startup Roles Scanned</div><div class="kpi-value" id="kpi-raw">—</div></div>
-    <div class="kpi-card"><div class="kpi-label">Qualified (≥3.5 / 5.0)</div><div class="kpi-value" style="color:var(--accent)" id="kpi-jobs">—</div></div>
-    <div class="kpi-card"><div class="kpi-label">Apply Immediately (≥4.5 / 5)</div><div class="kpi-value" style="color:var(--green)" id="kpi-apply">—</div></div>
-    <div class="kpi-card"><div class="kpi-label">Good Match (≥4.0 / 5)</div><div class="kpi-value" style="color:var(--purple)" id="kpi-good">—</div></div>
-    <div class="kpi-card"><div class="kpi-label">EU / India / Anywhere</div><div class="kpi-value" id="kpi-geo">—</div></div>
+    <div class="kpi-card"><div class="kpi-label">Raw Roles Scanned</div><div class="kpi-value" id="kpi-raw">—</div></div>
+    <div class="kpi-card"><div class="kpi-label">Full-Time Qualified (≥3.5/5)</div><div class="kpi-value" style="color:var(--accent)" id="kpi-jobs">—</div></div>
+    <div class="kpi-card"><div class="kpi-label">Apply Immediately (≥4.5/5)</div><div class="kpi-value" style="color:var(--green)" id="kpi-apply">—</div></div>
+    <div class="kpi-card"><div class="kpi-label">Verified / Explicit Visa Sponsors</div><div class="kpi-value" style="color:var(--green)" id="kpi-sponsor">—</div></div>
+    <div class="kpi-card"><div class="kpi-label">Startups vs Sponsor Layer</div><div class="kpi-value" style="color:var(--purple)" id="kpi-layers">—</div></div>
     <div class="kpi-card"><div class="kpi-label">My Pipeline (Saved / Active)</div><div class="kpi-value" id="kpi-tracker">0 / 0</div></div>
   </section>
 
   <nav class="tabs">
-    <button class="tab-btn active" data-tab="jobs">Career Santi Scored Roles</button>
-    <button class="tab-btn" data-tab="startups">Startups Directory</button>
-    <button class="tab-btn" data-tab="news">Fresh Funding RSS &amp; HN Founders</button>
-    <button class="tab-btn" data-tab="equity">Visa, Salary &amp; Equity Audit</button>
+    <button class="tab-btn active" data-tab="jobs">Full-Time Qualified Roles</button>
+    <button class="tab-btn" data-tab="startups">Companies &amp; Visa Sponsors</button>
+    <button class="tab-btn" data-tab="news">Sponsor News, Funding RSS &amp; HN</button>
+    <button class="tab-btn" data-tab="equity">Visa Threshold &amp; Equity Audit</button>
     <button class="tab-btn" data-tab="outreach">Pitch Studio &amp; My Pipeline</button>
   </nav>
 
-  <!-- TAB 1: QUALIFIED STARTUP ROLES -->
+  <!-- TAB 1: QUALIFIED ROLES -->
   <section id="tab-jobs" class="panel active">
     <div class="chips" id="quick-chips">
-      <button class="chip active" data-chip="actionable">Actionable (EU / India / Anywhere)</button>
+      <button class="chip active" data-chip="actionable">Actionable Full-Time (EU / India / Anywhere)</button>
+      <button class="chip" data-chip="startups">Startups Layer Only</button>
+      <button class="chip" data-chip="sponsors">Proven Visa Sponsors Layer</button>
+      <button class="chip" data-chip="verified_visa">Confirmed Sponsor (IND / UK / JD)</button>
       <button class="chip" data-chip="apply_now">Apply Immediately (≥4.5/5)</button>
-      <button class="chip" data-chip="good">Good Match (≥4.0/5)</button>
-      <button class="chip" data-chip="all">All Qualified (≥3.5/5)</button>
       <button class="chip" data-chip="cos">Founder's Assoc &amp; CoS</button>
       <button class="chip" data-chip="bizops">BizOps &amp; Strategy</button>
       <button class="chip" data-chip="solutions">Solutions &amp; Deployment</button>
       <button class="chip" data-chip="product">Product &amp; AI Ops</button>
       <button class="chip" data-chip="data">Data &amp; Analytics</button>
       <button class="chip" data-chip="climate">Climate, EV &amp; Supply Chain</button>
-      <button class="chip" data-chip="t30">Lean Startups (≤30)</button>
       <button class="chip" data-chip="eu_target">ES / NL / DE / IE</button>
     </div>
 
     <div class="controls">
-      <input type="search" id="f-search" placeholder="Search company, role, SQL, Python, ROI, Madrid, Amsterdam, Berlin, Dublin, climate..." />
+      <input type="search" id="f-search" placeholder="Search company, role, NL IND, UK Gov, SQL, Python, Madrid, Amsterdam, Dublin..." />
+      <select id="f-layer">
+        <option value="">All Company Layers</option>
+        <option value="Startup">Startup Layer</option>
+        <option value="Proven Visa Sponsor">Proven Visa Sponsor Layer</option>
+      </select>
       <select id="f-track"><option value="">All North Star Tracks</option></select>
+      <select id="f-visa">
+        <option value="">Any Visa Confidence</option>
+        <option value="Yes">Confirmed Sponsor (Registry / JD)</option>
+        <option value="Likely">Likely Can Sponsor (Funded / EOR)</option>
+        <option value="N/A">India (No Visa Needed)</option>
+      </select>
       <select id="f-geo">
         <option value="">All Geo Fit</option>
         <option value="Europe Target (ES/NL/DE/IE)">Europe Target (ES/NL/DE/IE)</option>
         <option value="Europe / UK / EMEA">Europe / UK / EMEA</option>
         <option value="Worldwide / Anywhere">Worldwide / Anywhere</option>
         <option value="India / APAC">India / APAC</option>
-        <option value="Remote (Check Region)">Remote (Check Region)</option>
-        <option value="US Auth Required">US Auth Required</option>
-      </select>
-      <select id="f-team">
-        <option value="0">Any Team Size</option>
-        <option value="15">≤15 People (True Founding)</option>
-        <option value="30">≤30 People (Early Seed)</option>
-        <option value="100">≤100 People (Series A/B)</option>
-      </select>
-      <select id="f-mode">
-        <option value="">Any Work Mode</option>
-        <option value="Remote">Remote</option>
-        <option value="Hybrid">Hybrid</option>
-        <option value="Onsite">Onsite</option>
       </select>
       <select id="f-minsanti">
         <option value="3.5">Santi Score ≥ 3.5</option>
@@ -218,7 +218,7 @@
     </div>
 
     <div class="meta-bar">
-      <span id="result-count">Loading Career-Santi scored startup roles...</span>
+      <span id="result-count">Loading Career-Santi scored roles...</span>
       <div class="meta-actions">
         <span id="lh-pill" class="pill p-green" style="display:none"></span>
         <span id="last-updated"></span>
@@ -232,11 +232,12 @@
         <thead>
           <tr>
             <th>Career Santi Score</th>
-            <th>Startup</th>
-            <th>Role / Title &amp; Legitimacy</th>
-            <th>North Star Track &amp; Fit</th>
+            <th>Company &amp; Layer</th>
+            <th>Full-Time Role</th>
+            <th>Visa Sponsor &amp; News Intel</th>
+            <th>North Star Track</th>
             <th>Best CV Projects</th>
-            <th>Geo Fit &amp; Comp</th>
+            <th>Geo &amp; Mode</th>
             <th>Actions / Audit</th>
           </tr>
         </thead>
@@ -246,26 +247,30 @@
     </div>
   </section>
 
-  <!-- TAB 2: STARTUPS DIRECTORY -->
+  <!-- TAB 2: COMPANIES & VISA SPONSORS DIRECTORY -->
   <section id="tab-startups" class="panel">
-    <div class="controls" style="grid-template-columns:2fr 1fr 1fr">
-      <input type="search" id="s-search" placeholder="Search startups, region, industry, one-liner..." />
-      <select id="s-team">
-        <option value="0">Any Team Size</option>
-        <option value="15">≤15 People</option>
-        <option value="30">≤30 People</option>
-        <option value="100">≤100 People</option>
+    <div class="controls" style="grid-template-columns:2fr 1fr 1fr 1fr">
+      <input type="search" id="s-search" placeholder="Search startups or proven visa sponsors, region, NL IND, UK Gov..." />
+      <select id="s-layer">
+        <option value="">All Layers</option>
+        <option value="Startup">Startups Only</option>
+        <option value="Proven Visa Sponsor">Proven Visa Sponsors</option>
+      </select>
+      <select id="s-visa">
+        <option value="">All Visa Statuses</option>
+        <option value="Yes">Confirmed Past Sponsor</option>
+        <option value="Likely">Likely Can Sponsor</option>
       </select>
       <select id="s-open">
-        <option value="matched">With Santi-Qualified Roles (≥3.5)</option>
-        <option value="">All Tracked Startups</option>
+        <option value="matched">With Full-Time Qualified Roles</option>
+        <option value="">All Tracked Companies</option>
       </select>
     </div>
-    <div class="meta-bar"><span id="s-count">Loading directory...</span></div>
+    <div class="meta-bar"><span id="s-count">Loading companies...</span></div>
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>Startup</th><th>Batch / Stage</th><th>VC Backers</th><th>Team &amp; Region</th><th>What They Build</th><th>Qualified Roles</th><th>Links</th></tr>
+          <tr><th>Company &amp; Layer</th><th>Visa Sponsorship Analysis</th><th>Batch / Stage</th><th>Team &amp; Region</th><th>What They Build</th><th>Qualified Roles</th><th>Links</th></tr>
         </thead>
         <tbody id="startups-tbody"></tbody>
       </table>
@@ -273,17 +278,22 @@
     </div>
   </section>
 
-  <!-- TAB 3: FRESH FUNDING NEWS & HN FOUNDERS -->
+  <!-- TAB 3: SPONSOR NEWS, FUNDING RSS & HN -->
   <section id="tab-news" class="panel">
     <div class="cards-grid">
       <div class="card">
-        <h2 style="margin-top:0">Latest Funding Announcements (EU / India / Global)</h2>
-        <span class="small-sub" style="margin-bottom:10px">Day-0 funding signals from Sifted EU, EU-Startups, TechFundingNews, Inc42 &amp; TechCrunch.</span>
+        <h2 style="margin-top:0">Recent Visa Sponsorship &amp; EU Expansion News</h2>
+        <span class="small-sub" style="margin-bottom:10px">Companies in news for European expansion, relocation, and international hiring.</span>
+        <div id="sponsor-news-list"></div>
+      </div>
+      <div class="card">
+        <h2 style="margin-top:0">Fresh Funding Announcements (RSS)</h2>
+        <span class="small-sub" style="margin-bottom:10px">Day-0 funding rounds from Sifted EU, EU-Startups, TechFundingNews, Inc42 &amp; TechCrunch.</span>
         <div id="news-list"></div>
       </div>
       <div class="card">
-        <h2 style="margin-top:0">HN "Who Is Hiring" — Relevant Startup Posts</h2>
-        <span class="small-sub" style="margin-bottom:10px">Filtered for early-stage Ops, Solutions, Product, Data, Climate, Europe, India &amp; Remote roles with founder emails.</span>
+        <h2 style="margin-top:0">HN "Who Is Hiring" — Relevant Posts</h2>
+        <span class="small-sub" style="margin-bottom:10px">Direct founder/CTO hiring threads &amp; emails.</span>
         <div id="hn-list"></div>
       </div>
     </div>
@@ -330,7 +340,7 @@
       <div class="card">
         <h2 style="margin-top:0">Personalized Founder Outreach Builder</h2>
         <div style="display:grid;gap:8px">
-          <select id="out-startup"><option value="">Quick Load Tracked Startup...</option></select>
+          <select id="out-startup"><option value="">Quick Load Tracked Company...</option></select>
           <input id="out-me" value="Akarshith Reddy — IE Business School MiM (Digital Strategy, 3.73 GPA) + B.E. Mechanical Eng" />
           <input id="out-proof" value="Automated 20+ client pipelines & built ROI models (+15% conversion) at Xo Pack; +20% OTD at Indo-MIM; shipped AI Clinical Simulator (AstraZeneca Spain)" />
           <textarea id="out-body" rows="10"></textarea>
@@ -402,7 +412,7 @@
 
 <script>
 const TRACKER_KEY = "akarshith_startup_pipeline_v1";
-let hub = { startups: [], jobs: [], hn_threads: [], funding_news: [] };
+let hub = { startups: [], jobs: [], hn_threads: [], funding_news: [], sponsor_news: [] };
 let filteredJobs = [];
 let filteredStartups = [];
 let activeChip = "actionable";
@@ -468,20 +478,22 @@ window.openTailor = (k) => {
   document.getElementById("tm-title").textContent = `${j.Company} — ${j["Role/Title"]}`;
   document.getElementById("tm-meta").innerHTML =
     `<span class="pill ${j["Santi Score"] >= 4.5 ? "p-green" : "p-ai"}">${Number(j["Santi Score"]).toFixed(2)} / 5.0 • ${esc(j.Verdict)}</span> ` +
-    `<span class="pill p-found">${esc(j["Personal Track"])}</span> ` +
-    `<span class="pill p-amber">${esc(j["Geo Fit"])} • ${esc(j.Location)}</span> ` +
-    `<span class="pill p-gray">Legitimacy: ${esc(j.Legitimacy || "High Confidence")}</span>`;
+    `<span class="pill p-found">${esc(j["Company Layer"] || "Startup")}</span> ` +
+    `<span class="pill p-green">Visa: ${esc(j["Visa Verdict"] || "Unchecked")}</span> ` +
+    `<span class="pill p-amber">${esc(j["Geo Fit"])} • ${esc(j.Location)}</span>`;
 
   document.getElementById("tm-scoregrid").innerHTML = [
     ["CV Match (35%)", `${j["CV Match"]}/5`],
     ["North Star (25%)", `${j["North Star"]}/5`],
     ["Culture & Geo (25%)", `${j["Culture Geo"]}/5`],
     ["Comp Signal (15%)", `${j["Comp Score"]}/5`],
+    ["Can Sponsor?", esc(j["Can Sponsor"] || "Unchecked")],
     ["Red Flags", esc(j["Red Flags"] || "None")],
-  ].map(([lbl, val]) => `<div class="score-box"><div class="kpi-label">${lbl}</div><div style="font-weight:700;margin-top:2px;font-size:0.9rem">${val}</div></div>`).join("");
+  ].map(([lbl, val]) => `<div class="score-box"><div class="kpi-label">${lbl}</div><div style="font-weight:700;margin-top:2px;font-size:0.86rem">${val}</div></div>`).join("");
 
   document.getElementById("tm-evidence").innerHTML =
-    `<div><strong>Block B — CV Proof Points Matched:</strong></div>` +
+    `<div><strong>Visa &amp; News Analysis:</strong> ${esc(j["Visa Evidence"] || j["Visa Verdict"] || "No registry/news flags")}</div>` +
+    `<div style="margin-top:6px"><strong>Block B — CV Proof Points Matched:</strong></div>` +
     (evList.length ? evList.map(e => `<div>• ${esc(e)}</div>`).join("") : `<div>• ${esc(j["Matched Skills"])}</div>`) +
     `<div style="margin-top:6px;color:#fde68a"><strong>Gaps &amp; Mitigation:</strong> ${esc(j["Gaps Mitigation"] || "None")}</div>` +
     (j.jd_snippet ? `<div style="margin-top:6px;color:var(--muted)"><strong>JD Excerpt:</strong> ${esc(j.jd_snippet)}...</div>` : "");
@@ -489,7 +501,7 @@ window.openTailor = (k) => {
   document.getElementById("tm-pitch").value =
     `Subject: Akarshith Reddy (IE MiM + Mech Eng) x ${j.Company} — ${j["Role/Title"]}\n\n` +
     `Hi ${j.Company} team,\n\n` +
-    `Following your ${j["Batch / Round"]} growth${liner}. I'm completing my Master in Management (Digital Strategy & Transformation, 3.73 GPA) at IE Business School in Madrid, building on a B.E. in Mechanical Engineering and ~1.5 yrs across commercial ops, solutions, and manufacturing engineering.\n\n` +
+    `Following your ${j["Batch / Round"]} momentum${liner}. I'm completing my Master in Management (Digital Strategy & Transformation, 3.73 GPA) at IE Business School in Madrid, building on a B.E. in Mechanical Engineering and ~1.5 yrs across commercial ops, solutions, and manufacturing engineering.\n\n` +
     `Relevant proof of work:\n` +
     `- Automated reporting pipelines across 20+ clients and built ROI models at Xo Pack (+15% pitch conversion)\n` +
     `- Raised on-time delivery 20% across 4 production units at Indo-MIM\n` +
@@ -511,8 +523,8 @@ window.openTailor = (k) => {
 function syncUrl() {
   const p = new URLSearchParams();
   if (activeChip !== "actionable") p.set("chip", activeChip);
-  const map = { q:"f-search", track:"f-track", geo:"f-geo", team:"f-team", mode:"f-mode", min:"f-minsanti", sort:"f-sort" };
-  Object.entries(map).forEach(([k, id]) => { const v = document.getElementById(id).value.trim(); if (v && v !== "0" && v !== "3.5" && v !== "santi") p.set(k, v); });
+  const map = { q:"f-search", layer:"f-layer", track:"f-track", visa:"f-visa", geo:"f-geo", min:"f-minsanti", sort:"f-sort" };
+  Object.entries(map).forEach(([k, id]) => { const v = document.getElementById(id).value.trim(); if (v && v !== "3.5" && v !== "santi") p.set(k, v); });
   history.replaceState(null, "", p.toString() ? `?${p}` : location.pathname);
 }
 function loadUrl() {
@@ -521,43 +533,45 @@ function loadUrl() {
     activeChip = p.get("chip");
     document.querySelectorAll("#quick-chips .chip").forEach(c => c.classList.toggle("active", c.dataset.chip === activeChip));
   }
-  const map = { q:"f-search", track:"f-track", geo:"f-geo", team:"f-team", mode:"f-mode", min:"f-minsanti", sort:"f-sort" };
+  const map = { q:"f-search", layer:"f-layer", track:"f-track", visa:"f-visa", geo:"f-geo", min:"f-minsanti", sort:"f-sort" };
   Object.entries(map).forEach(([k, id]) => { if (p.get(k)) document.getElementById(id).value = p.get(k); });
 }
 
 function applyJobFilters() {
   const q = document.getElementById("f-search").value.trim().toLowerCase();
+  const layer = document.getElementById("f-layer").value;
   const track = document.getElementById("f-track").value;
+  const visa = document.getElementById("f-visa").value;
   const geo = document.getElementById("f-geo").value;
-  const maxTeam = Number(document.getElementById("f-team").value || 0);
-  const mode = document.getElementById("f-mode").value;
   const minSanti = Number(document.getElementById("f-minsanti").value || 0);
   const sort = document.getElementById("f-sort").value;
 
   filteredJobs = (hub.jobs || []).filter(j => {
-    const tnum = Number(j["Team Size"]) || 999;
     const santi = Number(j["Santi Score"]) || 0;
     const gfit = j["Geo Fit"] || "";
     const ptrack = j["Personal Track"] || "";
+    const clayer = j["Company Layer"] || "Startup";
+    const cansp = j["Can Sponsor"] || "";
 
     if (activeChip === "actionable" && ["US Auth Required", "US / Non-Target Region", "Other / US Location"].includes(gfit)) return false;
+    if (activeChip === "startups" && clayer !== "Startup") return false;
+    if (activeChip === "sponsors" && !clayer.includes("Visa Sponsor")) return false;
+    if (activeChip === "verified_visa" && !cansp.includes("Yes")) return false;
     if (activeChip === "apply_now" && santi < 4.5) return false;
-    if (activeChip === "good" && santi < 4.0) return false;
     if (activeChip === "cos" && ptrack !== "Founder's Assoc & CoS") return false;
     if (activeChip === "bizops" && ptrack !== "BizOps, Strategy & Ops") return false;
     if (activeChip === "solutions" && ptrack !== "Solutions & Deployment") return false;
     if (activeChip === "product" && ptrack !== "Product & AI Ops") return false;
     if (activeChip === "data" && ptrack !== "Data, Growth & Analytics") return false;
     if (activeChip === "climate" && ptrack !== "Climate, EV & Industrial") return false;
-    if (activeChip === "t30" && tnum > 30) return false;
     if (activeChip === "eu_target" && gfit !== "Europe Target (ES/NL/DE/IE)") return false;
 
+    if (layer && clayer !== layer) return false;
     if (track && ptrack !== track) return false;
+    if (visa && !cansp.includes(visa)) return false;
     if (geo && gfit !== geo) return false;
-    if (maxTeam > 0 && tnum > maxTeam) return false;
-    if (mode && j["Work Mode"] !== mode) return false;
     if (minSanti > 0 && santi < minSanti) return false;
-    if (q && !`${j.Company} ${j["Role/Title"]} ${ptrack} ${j["Matched Skills"]} ${j["Matched Projects"]} ${j.Location} ${j["One-Liner"]}`.toLowerCase().includes(q)) return false;
+    if (q && !`${j.Company} ${clayer} ${j["Role/Title"]} ${ptrack} ${j["Visa Verdict"]} ${j["Visa Evidence"]} ${j["Matched Skills"]} ${j.Location}`.toLowerCase().includes(q)) return false;
     return true;
   });
 
@@ -573,7 +587,7 @@ function applyJobFilters() {
 
 function renderJobs() {
   const trMap = getTrack();
-  document.getElementById("result-count").textContent = `Showing ${filteredJobs.length} of ${(hub.jobs || []).length} Career-Santi qualified roles (≥3.5/5)`;
+  document.getElementById("result-count").textContent = `Showing ${filteredJobs.length} of ${(hub.jobs || []).length} full-time Career-Santi qualified roles`;
   const totalP = Math.max(1, Math.ceil(filteredJobs.length / PAGE_SIZE));
   if (jPage > totalP) jPage = totalP;
   const rows = filteredJobs.slice((jPage - 1) * PAGE_SIZE, jPage * PAGE_SIZE);
@@ -582,9 +596,10 @@ function renderJobs() {
     const k = roleKey(j), st = trMap[k] || {}, isC = cmpIds.includes(k);
     const sc = Number(j["Santi Score"]) || 0;
     const scCls = sc >= 4.5 ? "p-green" : (sc >= 4.0 ? "p-ai" : "p-amber");
-    const geoCls = (j["Geo Fit"] || "").startsWith("Europe") ? "p-green" : ((j["Geo Fit"] || "").includes("US") ? "p-red" : "p-ai");
+    const layerCls = (j["Company Layer"] || "").includes("Visa Sponsor") ? "p-green" : "p-found";
+    const visaCls = (j["Can Sponsor"] || "").includes("Yes") ? "p-green" : ((j["Can Sponsor"] || "").includes("Caution") ? "p-red" : "p-ai");
+    const geoCls = (j["Geo Fit"] || "").startsWith("Europe") ? "p-green" : "p-ai";
     const projs = (j["Matched Projects"] || "").split("|").map(s => s.trim().split("–")[0].trim()).filter(Boolean).slice(0, 3);
-    const hnSearch = `https://hn.algolia.com/?q=${encodeURIComponent(j.Company)}`;
     return `
       <tr>
         <td>
@@ -594,17 +609,22 @@ function renderJobs() {
         </td>
         <td>
           <strong>${esc(j.Company)}</strong>
+          <div style="margin-top:2px"><span class="pill ${layerCls}">${esc(j["Company Layer"] || "Startup")}</span></div>
           <span class="small-sub">${esc(j["Batch / Round"])} • Team ${esc(j["Team Size"])}</span>
         </td>
         <td>
           <strong>${esc(j["Role/Title"])}</strong>
-          <span class="small-sub">${esc(j["Experience Fit"])} • ${esc(j.Legitimacy || "High Confidence")} • <a href="${hnSearch}" target="_blank" style="color:var(--accent)">HN ↗</a></span>
+          <span class="small-sub">${esc(j["Experience Fit"])} • ${esc(j.Legitimacy || "High Confidence")}</span>
+        </td>
+        <td style="max-width:250px">
+          <span class="pill ${visaCls}">${esc(j["Visa Verdict"] || "Unchecked")}</span>
+          <span class="small-sub">${esc((j["Visa Evidence"] || "").slice(0, 110))}</span>
         </td>
         <td>
           <span class="pill p-found">${esc(j["Personal Track"])}</span>
           <span class="small-sub">${esc(j["Matched Skills"])}</span>
         </td>
-        <td style="max-width:230px;font-size:0.74rem;color:#cbd5e1">${projs.map(p => `• ${esc(p)}`).join("<br>")}</td>
+        <td style="max-width:210px;font-size:0.73rem;color:#cbd5e1">${projs.map(p => `• ${esc(p)}`).join("<br>")}</td>
         <td>
           <span class="pill ${geoCls}">${esc(j["Geo Fit"])}</span>
           <span class="small-sub">${esc(j["Work Mode"])} • ${esc(j.Location)}</span>
@@ -618,7 +638,7 @@ function renderJobs() {
           <a class="btn btn-primary btn-sm" href="${esc(j["Application Link"])}" target="_blank">Apply</a>
         </td>
       </tr>`;
-  }).join("") || `<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:26px">No matching startup roles for these filters. Try clicking "All Qualified (≥3.5/5)".</td></tr>`;
+  }).join("") || `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:26px">No matching full-time roles for these filters.</td></tr>`;
 
   document.getElementById("jobs-pag").innerHTML = `
     <button class="btn btn-sm" ${jPage <= 1 ? "disabled" : ""} onclick="jPage=${jPage - 1};renderJobs()">Prev</button>
@@ -628,13 +648,14 @@ function renderJobs() {
 
 function applyStartupFilters() {
   const q = document.getElementById("s-search").value.trim().toLowerCase();
-  const maxT = Number(document.getElementById("s-team").value || 0);
+  const layer = document.getElementById("s-layer").value;
+  const visa = document.getElementById("s-visa").value;
   const openF = document.getElementById("s-open").value;
   filteredStartups = (hub.startups || []).filter(s => {
-    const tnum = Number(s["Team Size"]) || 999;
-    if (maxT > 0 && tnum > maxT) return false;
+    if (layer && (s["Company Layer"] || "Startup") !== layer) return false;
+    if (visa && !String(s["Can Sponsor"] || "").includes(visa)) return false;
     if (openF === "matched" && Number(s["Matched Roles"] || 0) <= 0) return false;
-    if (q && !`${s.Company} ${s["Batch / Round"]} ${s["VC Backers"]} ${s.Region} ${s.Industry} ${s["One-Liner"]}`.toLowerCase().includes(q)) return false;
+    if (q && !`${s.Company} ${s["Company Layer"]} ${s["Visa Verdict"]} ${s["Visa Evidence"]} ${s["Batch / Round"]} ${s.Region} ${s["One-Liner"]}`.toLowerCase().includes(q)) return false;
     return true;
   });
   sPage = 1;
@@ -642,21 +663,23 @@ function applyStartupFilters() {
 }
 
 function renderStartups() {
-  document.getElementById("s-count").textContent = `Showing ${filteredStartups.length} startups`;
+  document.getElementById("s-count").textContent = `Showing ${filteredStartups.length} companies`;
   const totalP = Math.max(1, Math.ceil(filteredStartups.length / PAGE_SIZE));
   if (sPage > totalP) sPage = totalP;
   const rows = filteredStartups.slice((sPage - 1) * PAGE_SIZE, sPage * PAGE_SIZE);
 
   document.getElementById("startups-tbody").innerHTML = rows.map(s => {
     const cnt = Number(s["Matched Roles"] || 0);
+    const layerCls = (s["Company Layer"] || "").includes("Visa Sponsor") ? "p-green" : "p-found";
+    const visaCls = (s["Can Sponsor"] || "").includes("Yes") ? "p-green" : ((s["Can Sponsor"] || "").includes("Caution") ? "p-red" : "p-ai");
     return `
       <tr>
-        <td><strong>${esc(s.Company)}</strong><span class="small-sub">${esc(s.Industry)}</span></td>
+        <td><strong>${esc(s.Company)}</strong><div><span class="pill ${layerCls}">${esc(s["Company Layer"] || "Startup")}</span></div><span class="small-sub">${esc(s.Industry)}</span></td>
+        <td style="max-width:270px"><span class="pill ${visaCls}">${esc(s["Visa Verdict"] || "Unchecked")}</span><span class="small-sub">${esc((s["Visa Evidence"] || "").slice(0, 120))}</span></td>
         <td><strong>${esc(s["Batch / Round"])}</strong><span class="small-sub">${esc(s.Stage)}</span></td>
-        <td>${esc(s["VC Backers"])}</td>
         <td><strong>Team ${esc(s["Team Size"])}</strong><span class="small-sub">${esc(s.Region || s["Size Tier"])}</span></td>
-        <td style="max-width:290px;font-size:0.78rem">${esc(s["One-Liner"])}</td>
-        <td>${cnt > 0 ? `<button class="btn btn-sm btn-stage" onclick="jumpStartup('${esc(s.Company)}')">${cnt} Qualified Roles</button>` : `<span class="small-sub">${esc(s["ATS Source"])}</span>`}</td>
+        <td style="max-width:250px;font-size:0.78rem">${esc(s["One-Liner"])}</td>
+        <td>${cnt > 0 ? `<button class="btn btn-sm btn-stage" onclick="jumpStartup('${esc(s.Company)}')">${cnt} Full-Time Roles</button>` : `<span class="small-sub">${esc(s["ATS Source"])}</span>`}</td>
         <td style="white-space:nowrap">
           <a class="btn btn-sm" href="${esc(s.Website)}" target="_blank">Site</a>
           <a class="btn btn-primary btn-sm" href="${esc(s["Career Link"])}" target="_blank">Careers</a>
@@ -670,8 +693,8 @@ function renderStartups() {
     <button class="btn btn-sm" ${sPage >= totalP ? "disabled" : ""} onclick="sPage=${sPage + 1};renderStartups()">Next</button>`;
 }
 window.jumpStartup = (name) => {
-  activeChip = "all";
-  document.querySelectorAll("#quick-chips .chip").forEach(c => c.classList.toggle("active", c.dataset.chip === "all"));
+  activeChip = "actionable";
+  document.querySelectorAll("#quick-chips .chip").forEach((c, i) => c.classList.toggle("active", i === 0));
   document.getElementById("f-search").value = name;
   document.querySelector('[data-tab="jobs"]').click();
   applyJobFilters();
@@ -688,15 +711,10 @@ function runEquityAudit() {
   const sal = Number(document.getElementById("eq-sal").value || 0);
 
   const flags = [];
-  if (country === "DE") {
-    flags.push(sal >= 45.3 ? ["p-green", `Germany EU Blue Card STEM (€45.3k threshold): €${sal}k qualifies.`] : ["p-red", `Germany Blue Card Alert: €${sal}k is below €45.3k STEM shortage threshold.`]);
-  } else if (country === "IE") {
-    flags.push(sal >= 38 ? ["p-green", `Ireland Critical Skills Permit (€38k+ threshold): €${sal}k qualifies.`] : ["p-red", `Ireland CSEP Alert: €${sal}k is below €38k Critical Skills minimum.`]);
-  } else if (country === "NL") {
-    flags.push(["p-ai", `Netherlands: Confirm employer is an IND Recognized Sponsor (or leverage 1-Yr Zoekjaar permit).`]);
-  } else if (country === "ES") {
-    flags.push(["p-green", `Spain: IE Business School Master's enables Modificación de Estancia a Cuenta Ajena (exempt from labor market test).`]);
-  }
+  if (country === "DE") flags.push(sal >= 45.3 ? ["p-green", `Germany EU Blue Card STEM (€45.3k threshold): €${sal}k qualifies.`] : ["p-red", `Germany Blue Card Alert: €${sal}k is below €45.3k STEM shortage threshold.`]);
+  else if (country === "IE") flags.push(sal >= 38 ? ["p-green", `Ireland Critical Skills Permit (€38k+ threshold): €${sal}k qualifies.`] : ["p-red", `Ireland CSEP Alert: €${sal}k is below €38k Critical Skills minimum.`]);
+  else if (country === "NL") flags.push(["p-ai", `Netherlands: Confirm employer is in IND Recognized Sponsor Register (or use 1-Yr Zoekjaar permit).`]);
+  else if (country === "ES") flags.push(["p-green", `Spain: IE Business School Master's enables Modificación de Estancia a Cuenta Ajena (exempt from labor market test).`]);
 
   if (ex <= 90) flags.push(["p-red", `90-Day Exercise Trap: Standard 90-day ISO window forces out-of-pocket cash on departure.`]);
   else flags.push(["p-green", `Extended Exercise Window (${Math.round(ex/365)} yrs): Protects vested equity.`]);
@@ -716,7 +734,7 @@ function runEquityAudit() {
 
 function updateOutreach() {
   const s = (hub.startups || [])[Number(document.getElementById("out-startup").value)];
-  const comp = s ? s.Company : "Your Startup";
+  const comp = s ? s.Company : "Your Team";
   const round = s ? `${s["Batch / Round"]} (${s["VC Backers"]})` : "recent growth";
   const liner = s && s["One-Liner"] ? ` — especially "${s["One-Liner"]}"` : "";
   const me = document.getElementById("out-me").value.trim();
@@ -744,8 +762,8 @@ document.querySelectorAll("#quick-chips .chip").forEach(c => c.onclick = () => {
   document.querySelectorAll("#quick-chips .chip").forEach(x => x.classList.remove("active"));
   c.classList.add("active"); activeChip = c.dataset.chip; applyJobFilters();
 });
-["f-search","f-track","f-geo","f-team","f-mode","f-minsanti","f-sort"].forEach(id => document.getElementById(id).oninput = applyJobFilters);
-["s-search","s-team","s-open"].forEach(id => document.getElementById(id).oninput = applyStartupFilters);
+["f-search","f-layer","f-track","f-visa","f-geo","f-minsanti","f-sort"].forEach(id => document.getElementById(id).oninput = applyJobFilters);
+["s-search","s-layer","s-visa","s-open"].forEach(id => document.getElementById(id).oninput = applyStartupFilters);
 ["eq-country","eq-stage","eq-team","eq-pct","eq-ex","eq-accel","eq-cliff","eq-sal"].forEach(id => document.getElementById(id).oninput = runEquityAudit);
 ["out-startup","out-me","out-proof"].forEach(id => document.getElementById(id).oninput = updateOutreach);
 
@@ -753,12 +771,11 @@ document.getElementById("btn-open-cmp").onclick = () => {
   const items = cmpIds.map(id => hub.jobs.find(x => roleKey(x) === id)).filter(Boolean);
   const rows = [
     ["Santi Score", j => `<strong>${Number(j["Santi Score"]).toFixed(2)} / 5.0</strong> (${esc(j.Verdict)})`],
-    ["CV / NS / Geo", j => `CV ${j["CV Match"]} • NS ${j["North Star"]} • Geo ${j["Culture Geo"]}`],
+    ["Company Layer", j => esc(j["Company Layer"] || "Startup")],
+    ["Visa Verdict", j => `${esc(j["Visa Verdict"])} (${esc(j["Can Sponsor"])})`],
     ["Role", j => `<strong>${esc(j["Role/Title"])}</strong>`],
     ["Personal Track", j => esc(j["Personal Track"])],
     ["Best CV Projects", j => esc(j["Matched Projects"])],
-    ["Batch / Backers", j => `${esc(j["Batch / Round"])} • ${esc(j["VC Backers"])}`],
-    ["Team Size", j => `${esc(j["Team Size"])} (${esc(j["Size Tier"])})`],
     ["Geo Fit & Mode", j => `${esc(j["Geo Fit"])} • ${esc(j["Work Mode"])} (${esc(j.Location)})`],
     ["Apply", j => `<a class="btn btn-primary btn-sm" href="${esc(j["Application Link"])}" target="_blank">Apply -></a>`],
   ];
@@ -769,14 +786,14 @@ document.getElementById("btn-clear-cmp").onclick = () => { cmpIds = []; document
 document.getElementById("btn-share-link").onclick = () => { navigator.clipboard.writeText(location.href); document.getElementById("btn-share-link").textContent = "Copied Link ✓"; setTimeout(() => document.getElementById("btn-share-link").textContent = "Share Filter Link", 1400); };
 document.getElementById("btn-reset").onclick = () => {
   activeChip = "actionable"; document.querySelectorAll("#quick-chips .chip").forEach((c, i) => c.classList.toggle("active", i === 0));
-  ["f-search","f-track","f-geo","f-mode"].forEach(id => document.getElementById(id).value = "");
-  document.getElementById("f-team").value = "0"; document.getElementById("f-minsanti").value = "3.5"; document.getElementById("f-sort").value = "santi";
+  ["f-search","f-layer","f-track","f-visa","f-geo"].forEach(id => document.getElementById(id).value = "");
+  document.getElementById("f-minsanti").value = "3.5"; document.getElementById("f-sort").value = "santi";
   applyJobFilters();
 };
 document.getElementById("btn-export-csv").onclick = () => {
-  const cols = ["Santi Score","Verdict","CV Match","North Star","Company","Role/Title","Personal Track","Experience Fit","Geo Fit","Location","Team Size","Matched Projects","Application Link"];
+  const cols = ["Santi Score","Verdict","Company","Company Layer","Visa Verdict","Can Sponsor","Role/Title","Personal Track","Experience Fit","Geo Fit","Location","Matched Projects","Application Link"];
   const lines = [cols.join(","), ...filteredJobs.map(j => cols.map(k => `"${String(j[k]??"").replace(/"/g,'""')}"`).join(","))];
-  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" })); a.download = "akarshith_career_santi_jobs.csv"; a.click();
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" })); a.download = "akarshith_fulltime_visa_jobs.csv"; a.click();
 };
 document.getElementById("btn-copy-outreach").onclick = () => { navigator.clipboard.writeText(document.getElementById("out-body").value); document.getElementById("btn-copy-outreach").textContent = "Copied!"; setTimeout(() => document.getElementById("btn-copy-outreach").textContent = "Copy Founder Pitch", 1200); };
 document.getElementById("btn-backup-json").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(getTrack(), null, 2)], { type: "application/json" })); a.download = "akarshith_pipeline_backup.json"; a.click(); };
@@ -789,12 +806,15 @@ fetch("data/startups_hub.json")
     document.getElementById("kpi-raw").textContent = d.raw_jobs_scanned || 0;
     document.getElementById("kpi-jobs").textContent = d.total_jobs || 0;
     document.getElementById("kpi-apply").textContent = d.apply_now_count || 0;
-    document.getElementById("kpi-good").textContent = d.good_fit_count || 0;
-    document.getElementById("kpi-geo").textContent = d.eu_india_remote_count || 0;
+    document.getElementById("kpi-sponsor").textContent = d.confirmed_sponsor_jobs || 0;
+    document.getElementById("kpi-layers").textContent = `${d.startup_layer_jobs || 0} / ${d.sponsor_layer_jobs || 0}`;
     document.getElementById("last-updated").textContent = `Synced ${(d.generated_at || "").slice(0, 10)}`;
     if (d.raw_jobs_scanned) {
       const keptPct = Math.round(((d.total_jobs || 0) / d.raw_jobs_scanned) * 100);
-      document.getElementById("scan-ratio-pill").textContent = `Career Santi Filter: ${d.raw_jobs_scanned} scanned -> ${d.total_jobs} qualified (${keptPct}% kept)`;
+      document.getElementById("scan-ratio-pill").textContent = `Full-Time Filter: ${d.raw_jobs_scanned} -> ${d.total_jobs} qualified (${keptPct}%)`;
+    }
+    if (d.registry_stats) {
+      document.getElementById("reg-pill").textContent = `Registries: ${(d.registry_stats.nl_ind_count || 0).toLocaleString()} NL IND • ${(d.registry_stats.uk_gov_count || 0).toLocaleString()} UK Gov`;
     }
     if (d.link_health?.total_urls) {
       const ok = (d.link_health.summary?.ok || 0) + (d.link_health.summary?.protected || 0);
@@ -803,7 +823,14 @@ fetch("data/startups_hub.json")
     const trkSel = document.getElementById("f-track");
     Object.keys(d.track_counts || {}).sort().forEach(t => { const o = document.createElement("option"); o.value = t; o.textContent = `${t} (${d.track_counts[t]})`; trkSel.appendChild(o); });
     const outSel = document.getElementById("out-startup");
-    (d.startups || []).slice(0, 60).forEach((s, idx) => { const o = document.createElement("option"); o.value = idx; o.textContent = `${s.Company} (${s["Batch / Round"]} • Team ${s["Team Size"]})`; outSel.appendChild(o); });
+    (d.startups || []).slice(0, 60).forEach((s, idx) => { const o = document.createElement("option"); o.value = idx; o.textContent = `${s.Company} (${s["Company Layer"] || "Startup"} • ${s["Can Sponsor"] || ""})`; outSel.appendChild(o); });
+
+    document.getElementById("sponsor-news-list").innerHTML = (d.sponsor_news || []).map(n => `
+      <div style="padding:10px;background:var(--bg);border:1px solid var(--border);border-radius:10px;margin-bottom:8px">
+        <span class="pill p-green">${esc(n.source)}</span>
+        <div style="margin-top:5px"><a href="${esc(n.link)}" target="_blank" style="color:var(--text);font-weight:600;text-decoration:none">${esc(n.title)} ↗</a></div>
+        <span class="small-sub">${esc(n.published)}</span>
+      </div>`).join("") || `<p class="small-sub">No recent sponsor news cached.</p>`;
 
     document.getElementById("news-list").innerHTML = (d.funding_news || []).map(n => `
       <div style="padding:10px;background:var(--bg);border:1px solid var(--border);border-radius:10px;margin-bottom:8px">

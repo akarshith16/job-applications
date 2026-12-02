@@ -9,6 +9,13 @@ from typing import Any
 
 PROFILE_PATH = Path(__file__).resolve().parent / "profile.json"
 
+# 0. Strict Full-Time Only Guardrail (NO Internships / Working Students / Co-ops)
+_INTERNSHIP_RE = re.compile(
+    r"\b(intern|internship|internships|working\s+student|werkstudent|"
+    r"pr[aá]cticas|becario|stagiaire|stage|co-op|summer\s+analyst|winter\s+analyst)\b",
+    re.I,
+)
+
 # 1. Seniority & Over-leveling checks
 _SENIOR_TITLE_RE = re.compile(
     r"\b(senior|sr\.?|staff|principal|distinguished|director|vp|vice\s+president|"
@@ -355,8 +362,9 @@ def evaluate_role_for_candidate(
     job: dict[str, Any],
     desc_plain: str = "",
     profile: dict[str, Any] | None = None,
+    visa_info: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Evaluate a startup role using Career Santi (career-ops) 5-dimension 1.0-5.0 rubric."""
+    """Evaluate a role using Career Santi (career-ops) 5-dimension 1.0-5.0 rubric + Full-Time & Visa guardrails."""
     prof = profile or load_profile()
     title = str(job.get("Role/Title") or "")
     one_liner = str(job.get("One-Liner") or "")
@@ -364,10 +372,12 @@ def evaluate_role_for_candidate(
     loc = str(job.get("Location") or "")
     geo_scope = str(job.get("Geo Scope") or "")
     comp_text = str(job.get("Salary / Equity") or "")
+    company_layer = str(job.get("Company Layer") or "Startup")
     tsize_raw = str(job.get("Team Size") or "")
     tsize = int(tsize_raw) if tsize_raw.isdigit() else 0
 
     combined = f"{title} {one_liner} {industry} {desc_plain}".lower()
+    is_internship = bool(_INTERNSHIP_RE.search(title))
     is_hybrid_biz_tech = bool(_HYBRID_TECH_BIZ_TITLE_RE.search(title))
     has_hard_blocker = bool(_HARD_BLOCKER_TITLE_RE.search(title)) and not is_hybrid_biz_tech
     is_admin_low_upside = bool(_ADMIN_NO_STRATEGY_RE.search(title))
@@ -440,12 +450,23 @@ def evaluate_role_for_candidate(
         comp_score = 3.1
 
     # --- Dimension 4: Cultural, Stage & Geo Signals (1.0 - 5.0) ---
-    stage_bonus = 0.25 if (1 <= tsize <= 30) else (0.1 if 31 <= tsize <= 80 else -0.15)
-    culture_geo = round(max(1.0, min(5.0, geo_base + stage_bonus)), 2)
+    stage_bonus = 0.25 if (1 <= tsize <= 30) else (0.1 if 31 <= tsize <= 150 else 0.05)
+    vinfo = visa_info or {}
+    visa_delta = float(vinfo.get("visa_score_delta") or 0.0)
+    culture_geo = round(max(1.0, min(5.0, geo_base + stage_bonus + max(-0.4, min(0.35, visa_delta)))), 2)
 
     # --- Dimension 5: Red Flags Penalty (0.0 down to -2.5) ---
     red_flags: list[str] = []
     penalty = 0.0
+    if is_internship:
+        red_flags.append("Internship / Working Student (Full-Time Only Guardrail)")
+        penalty -= 2.0
+    if vinfo.get("visa_blocked"):
+        red_flags.append("No Visa Sponsorship stated in JD")
+        penalty -= 1.6
+    elif visa_delta <= -0.4:
+        red_flags.append(str(vinfo.get("Visa Verdict") or "Sponsorship Risk"))
+        penalty -= 0.5
     if has_hard_blocker:
         red_flags.append("Domain/Function mismatch (Legal/Compliance/Pure-SWE/Field-Sales/HR/Design)")
         penalty -= 1.5
@@ -521,9 +542,11 @@ def evaluate_role_for_candidate(
     )
     top_projects = [p["name"] for p in ranked_projects[:3]]
 
-    # Only surface roles meeting Career Santi >= 3.50 threshold without hard blockers/language barriers
+    # Only surface full-time, visa-viable roles meeting Career Santi >= 3.50 without hard blockers
     is_matched = (
-        not has_hard_blocker
+        not is_internship
+        and not vinfo.get("visa_blocked")
+        and not has_hard_blocker
         and not over_leveled
         and not requires_other_lang
         and not is_admin_low_upside
@@ -532,6 +555,7 @@ def evaluate_role_for_candidate(
     )
 
     return {
+        "Company Layer": company_layer,
         "Personal Track": personal_track,
         "Santi Score": global_score,
         "Match Score": match_pct,
@@ -544,6 +568,9 @@ def evaluate_role_for_candidate(
         "Legitimacy": legitimacy,
         "Experience Fit": exp_flag,
         "Geo Fit": geo_fit,
+        "Visa Verdict": str(vinfo.get("Visa Verdict") or "Unchecked"),
+        "Can Sponsor": str(vinfo.get("Can Sponsor") or "Unchecked"),
+        "Visa Evidence": str(vinfo.get("Visa Evidence") or ""),
         "Matched Skills": ", ".join(matched_pillars[:3]) if matched_pillars else personal_track,
         "Matched Evidence": " | ".join(matched_evidence[:4]),
         "Gaps Mitigation": " | ".join(gaps) if gaps else "No major gaps detected",
