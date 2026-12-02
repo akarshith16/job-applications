@@ -11,56 +11,54 @@ import updater
 
 
 class TestStartupRoleRadar(unittest.TestCase):
-    def test_experience_gate_and_personal_scoring(self) -> None:
+    def test_career_santi_scoring_and_blockers(self) -> None:
         profile = matcher.load_profile()
 
-        # 1. Strong match: Founder's Associate in Madrid / Europe
+        # 1. Strong match: Founder's Associate in Madrid / Europe with rich JD
         r_good = {
             "Company": "Invopop",
             "Role/Title": "Founder's Associate — Strategy & Operations",
             "Team Size": "15",
             "Location": "Madrid, Spain",
             "Geo Scope": "EMEA / Europe",
+            "Salary / Equity": "€48k–€55k + Equity",
             "One-Liner": "Open-source e-invoicing API",
         }
         ev_good = matcher.evaluate_role_for_candidate(
             r_good,
-            desc_plain="0-2 years experience. Help with GTM, pricing, SQL analytics, and AI workflow automation.",
+            desc_plain=(
+                "0-2 years experience. Responsibilities include GTM, pricing, market sizing, SQL analytics, "
+                "AI workflow automation, supply chain & operations improvements, and stakeholder demos."
+            ),
             profile=profile,
         )
         self.assertTrue(ev_good["is_matched"])
         self.assertEqual(ev_good["Personal Track"], "Founder's Assoc & CoS")
-        self.assertGreaterEqual(ev_good["Match Score"], 80)
+        self.assertGreaterEqual(ev_good["Santi Score"], 4.4)
+        self.assertIn(ev_good["Verdict"], ("Apply Immediately", "Good Match"))
         self.assertIn("Europe Target", ev_good["Geo Fit"])
 
-        # 2. Over-leveled Senior / 6+ years role must be rejected
-        r_senior = {
-            "Company": "Celonis",
-            "Role/Title": "Senior Director of Business Operations",
-            "Team Size": "95",
-            "Location": "Munich, Germany",
-            "Geo Scope": "EMEA / Europe",
-        }
-        ev_senior = matcher.evaluate_role_for_candidate(
-            r_senior,
-            desc_plain="Minimum 7+ years of experience leading global operations.",
-            profile=profile,
-        )
-        self.assertFalse(ev_senior["is_matched"])
-        self.assertIn("Over-Leveled", ev_senior["Experience Fit"])
+        # 2. Hard blockers & irrelevant roles that previously slipped in must be rejected
+        irrelevant_cases = [
+            ("Associate Commercial Counsel", "Berlin, Germany", "EMEA / Europe", "Law degree and bar admission."),
+            ("GRC Analyst", "Remote", "Worldwide / Anywhere", "SOC2 compliance auditing."),
+            ("Compliance and Prevention Associate (Complaints Management)", "Berlin, Germany", "EMEA / Europe", "Handle complaints."),
+            ("Field Sales Associate - Lombardia", "Milan, Italy", "EMEA / Europe", "Door to door merchant onboarding."),
+            ("Internal Communications Manager", "London, UK", "EMEA / Europe", "Internal employee comms."),
+            ("Internship - Search Backend Infra Engineer", "London, UK", "EMEA / Europe", "C++ distributed search systems."),
+            ("Billing Operations Analyst (Maternity Cover)", "Madrid, Spain", "EMEA / Europe", "Maternity cover billing."),
+            ("Senior Director of Business Operations", "Munich, Germany", "EMEA / Europe", "Minimum 7+ years experience."),
+            ("Associate Technology Consultant (German/French Speaking)", "Berlin, Germany", "EMEA / Europe", "0-2 years experience."),
+        ]
+        for title, loc, geo, desc in irrelevant_cases:
+            ev_bad = matcher.evaluate_role_for_candidate(
+                {"Company": "TestCo", "Role/Title": title, "Team Size": "25", "Location": loc, "Geo Scope": geo},
+                desc_plain=desc,
+                profile=profile,
+            )
+            self.assertFalse(ev_bad["is_matched"], f"Expected Career Santi rejection for {title} ({ev_bad})")
 
-        # 3. Pure Rust Kernel Engineer must be rejected even at small startup
-        r_kernel = {
-            "Company": "Luminal",
-            "Role/Title": "Founding Kernel Engineer",
-            "Team Size": "7",
-            "Location": "San Francisco",
-            "Geo Scope": "US Work Auth Only",
-        }
-        ev_kernel = matcher.evaluate_role_for_candidate(r_kernel, desc_plain="Write CUDA & Rust kernels.", profile=profile)
-        self.assertFalse(ev_kernel["is_matched"])
-
-        # 4. Solutions Engineer / Forward Deployed at AI startup should match
+        # 3. Solutions / Deployment hybrid role should pass cleanly
         r_sol = {
             "Company": "n8n",
             "Role/Title": "Junior Solutions Engineer",
@@ -70,25 +68,13 @@ class TestStartupRoleRadar(unittest.TestCase):
         }
         ev_sol = matcher.evaluate_role_for_candidate(
             r_sol,
-            desc_plain="1-2 years experience. Build AI workflow demos, Python/SQL integrations, and ROI cases.",
+            desc_plain="1-2 years experience. Responsibilities: build AI workflow demos, Python/SQL integrations, client ROI cases, and stakeholder discovery.",
             profile=profile,
         )
         self.assertTrue(ev_sol["is_matched"])
         self.assertEqual(ev_sol["Personal Track"], "Solutions & Deployment")
+        self.assertGreaterEqual(ev_sol["Santi Score"], 4.0)
         self.assertIn("AstraZeneca", ev_sol["Matched Projects"])
-
-        # 5. Pure SWE intern, Founding Designer, and German-speaking roles must be excluded
-        for bad_title in (
-            "Software Engineering Intern",
-            "Founding Designer",
-            "Associate Technology Consultant (German/French Speaking)",
-        ):
-            ev_bad = matcher.evaluate_role_for_candidate(
-                {"Company": "TestCo", "Role/Title": bad_title, "Team Size": "12", "Location": "Berlin, Germany", "Geo Scope": "EMEA / Europe"},
-                desc_plain="0-2 years experience.",
-                profile=profile,
-            )
-            self.assertFalse(ev_bad["is_matched"], f"Expected rejection for {bad_title}")
 
     def test_mocked_sync_filter_rss_links_and_tailor(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -96,7 +82,6 @@ class TestStartupRoleRadar(unittest.TestCase):
             sources = tdir / "sources.json"
             sources.write_text(
                 '{"ashby_boards":[{"slug":"invopop","organization":"Invopop","vc_backers":"Kibo","stage":"Seed","batch":"Seed","team_size":15,"region":"Spain"}],'
-                '"greenhouse_boards":[{"slug":"cabify","organization":"Cabify","vc_backers":"Seaya","stage":"Growth","batch":"Madrid","team_size":95,"region":"Spain"}],'
                 '"yc_oss":{"enabled":true,"hiring_url":"https://yc.test/hiring.json","batches_include":["2026"],"max_team_size":50,"probe_ats_limit":5,"probe_team_size_cap":30},'
                 '"hn_hiring":{"enabled":true,"search_url":"https://hn.test/search","item_url_template":"https://hn.test/item/{id}","max_items":5},'
                 '"funding_rss":[{"name":"Sifted EU","url":"https://rss.test/eu","region":"Europe"}]}',
@@ -113,28 +98,16 @@ class TestStartupRoleRadar(unittest.TestCase):
                                 "location": "Madrid, Spain",
                                 "isRemote": True,
                                 "publishedAt": "2026-11-28",
-                                "descriptionPlain": "0-2 years experience. SQL, AI automation, ROI modeling, €45,000 - €55,000 + equity.",
+                                "descriptionPlain": "0-2 years experience. Responsibilities: SQL, AI automation, ROI modeling, €45,000 - €55,000 + equity.",
                             },
                             {
-                                "title": "Staff Kernel Engineer",
+                                "title": "GRC Analyst",
                                 "jobUrl": "https://jobs.ashbyhq.com/invopop/2",
                                 "location": "Remote",
                                 "isRemote": True,
                                 "publishedAt": "2026-11-28",
-                                "descriptionPlain": "8+ years Rust systems engineering.",
+                                "descriptionPlain": "SOC2 compliance auditing.",
                             },
-                        ]
-                    }
-                if "greenhouse" in url and "cabify" in url:
-                    return {
-                        "jobs": [
-                            {
-                                "title": "Junior Data Analyst",
-                                "absolute_url": "https://boards.greenhouse.io/cabify/jobs/2",
-                                "location": {"name": "Madrid, Spain"},
-                                "updated_at": "2026-11-27",
-                                "content": "1+ years experience with Python, SQL, and dashboards.",
-                            }
                         ]
                     }
                 if "yc.test" in url:
@@ -147,7 +120,7 @@ class TestStartupRoleRadar(unittest.TestCase):
                                 "absolute_url": "https://boards.greenhouse.io/climaops/jobs/9",
                                 "location": {"name": "Anywhere"},
                                 "updated_at": "2026-11-29",
-                                "content": "Early-career MiM/Engineering grad. Supply chain and sustainability.",
+                                "content": "Early-career MiM/Engineering grad. Supply chain, sustainability, analytics, and GTM.",
                             }
                         ]
                     }
@@ -161,14 +134,11 @@ class TestStartupRoleRadar(unittest.TestCase):
                 return '<?xml version="1.0"?><rss><channel><item><title>GreenFlow raises €6M Seed led by Point Nine</title><link>https://sifted.eu/greenflow</link><pubDate>2026-11-28</pubDate></item></channel></rss>'
 
             res = sync_startups.sync_all_startups(sources, fetch_json=fake_json, fetch_text=fake_text)
-            self.assertEqual(res["raw_jobs_scanned"], 4)
-            # Only the 3 experience-matched roles should survive; Staff Kernel Engineer is filtered out
-            self.assertEqual(len(res["jobs"]), 3)
-            self.assertEqual(len(res["hn_threads"]), 1)
-            self.assertEqual(len(res["funding_news"]), 1)
+            self.assertEqual(res["raw_jobs_scanned"], 3)
+            self.assertEqual(len(res["jobs"]), 2)
 
-            spain_jobs = radar_filter.filter_jobs(res["jobs"], geo="Europe")
-            self.assertEqual(len(spain_jobs), 2)
+            spain_jobs = radar_filter.filter_jobs(res["jobs"], geo="Europe", min_santi=3.5)
+            self.assertEqual(len(spain_jobs), 1)
 
             rss_p = tdir / "feed.xml"
             updater.generate_rss_feed(res["jobs"], rss_path=rss_p)

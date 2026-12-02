@@ -1,4 +1,4 @@
-"""Master updater for Akarshith's Startup Role Radar: CSVs, JSON, RSS 2.0, Link Health & README."""
+"""Master updater for Akarshith's Startup Role Radar using Career Santi (career-ops) scoring."""
 
 from __future__ import annotations
 
@@ -45,6 +45,14 @@ JOB_FIELDS = [
     "Company",
     "Role/Title",
     "Personal Track",
+    "Santi Score",
+    "Verdict",
+    "CV Match",
+    "North Star",
+    "Comp Score",
+    "Culture Geo",
+    "Red Flags",
+    "Legitimacy",
     "Match Score",
     "Experience Fit",
     "Geo Fit",
@@ -58,6 +66,8 @@ JOB_FIELDS = [
     "Geo Scope",
     "Location",
     "Matched Skills",
+    "Matched Evidence",
+    "Gaps Mitigation",
     "Matched Projects",
     "Match Reasons",
     "Posted Date",
@@ -96,16 +106,15 @@ def generate_rss_feed(jobs: list[dict[str, Any]], rss_path: Path = RSS_PATH, *, 
     now_rfc = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
     featured = sorted(
         jobs,
-        key=lambda j: (int(j.get("Match Score") or 0), j.get("Posted Date", "")),
+        key=lambda j: (float(j.get("Santi Score") or 0), j.get("Posted Date", "")),
         reverse=True,
     )[:max_items]
     items_xml: list[str] = []
     for j in featured:
-        title = xml_escape(f"[{j.get('Match Score', 0)}% Fit • {j['Company']}] {j['Role/Title']}")
+        title = xml_escape(f"[{j.get('Santi Score', 0)}/5 • {j['Company']}] {j['Role/Title']}")
         desc = xml_escape(
-            f"Track: {j.get('Personal Track', '')} | Exp: {j.get('Experience Fit', '')} | "
-            f"Geo: {j.get('Geo Fit', '')} ({j.get('Location', '')}) | Team: {j.get('Team Size', '')} | "
-            f"Matched Projects: {j.get('Matched Projects', '')}"
+            f"Verdict: {j.get('Verdict', '')} | Track: {j.get('Personal Track', '')} | "
+            f"CV {j.get('CV Match', '')}/5 • NS {j.get('North Star', '')}/5 | Geo: {j.get('Geo Fit', '')} ({j.get('Location', '')})"
         )
         guid = xml_escape(f"{j['Company']}::{j['Role/Title']}::{j['Application Link']}")
         items_xml.append(
@@ -119,9 +128,9 @@ def generate_rss_feed(jobs: list[dict[str, Any]], rss_path: Path = RSS_PATH, *, 
         )
     rss = (
         '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0">\n  <channel>\n'
-        "    <title>Akarshith's Startup Role Radar — Experience-Matched Startup Roles</title>\n"
+        "    <title>Akarshith's Startup Role Radar — Career Santi Scored</title>\n"
         "    <link>https://akarshith16.github.io/job-applications/</link>\n"
-        "    <description>Auto-updated startup roles matched to B.E. Mechanical + IE MiM (BizOps, Solutions, Product, Analytics, Climate).</description>\n"
+        "    <description>Auto-updated startup roles scored with Career Santi 5-dimension rubric (>=3.5/5).</description>\n"
         f"    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
         + "\n".join(items_xml)
         + "\n  </channel>\n</rss>\n"
@@ -164,23 +173,23 @@ def update_readme(
     stats_md = (
         f"- **Last Auto-Sync:** `{payload['generated_at']}`\n"
         f"- **Raw Startup Roles Scanned:** `{payload['raw_jobs_scanned']}` roles across `{len(startups)}` startups\n"
-        f"- **Experience-Matched Roles (0–3 Yrs Fit):** `{len(jobs)}` roles (**{payload['high_fit_count']}** High-Fit ≥75% • **{payload['eu_india_remote_count']}** EU / India / Worldwide)\n"
+        f"- **Career Santi Qualified Roles (≥3.5/5):** `{len(jobs)}` roles (**{payload['apply_now_count']}** Apply Immediately ≥4.5/5 • **{payload['good_fit_count']}** Good Match ≥4.0/5 • **{payload['eu_india_remote_count']}** EU / India / Worldwide)\n"
         f"- **Matched Tracks:** " + ", ".join(f"{k} (`{v}`)" for k, v in tracks.most_common()) + "\n"
         f"- **Geo Fit Breakdown:** " + ", ".join(f"{k} (`{v}`)" for k, v in geos.most_common(5))
     )
 
     lines = [
-        "| Score | Startup | Role | Track | Exp Fit | Geo / Location | Team | Apply |",
+        "| Santi Score | Verdict | Startup | Role | Track | Geo / Location | Team | Apply |",
         "|---:|---|---|---|---|---|---:|---|",
     ]
     for j in jobs[:30]:
         lines.append(
-            f"| **{j.get('Match Score', 0)}%** | **{_md(j['Company'])}** | {_md(j['Role/Title'])} | "
-            f"`{_md(j.get('Personal Track'))}` | {_md(j.get('Experience Fit'))} | {_md(j.get('Geo Fit'))} ({_md(j.get('Location'))}) | "
+            f"| **{j.get('Santi Score', 0)}/5** | `{_md(j.get('Verdict'))}` | **{_md(j['Company'])}** | {_md(j['Role/Title'])} | "
+            f"{_md(j.get('Personal Track'))} | {_md(j.get('Geo Fit'))} ({_md(j.get('Location'))}) | "
             f"{_md(j.get('Team Size'))} | [Apply]({j['Application Link']}) |"
         )
     if len(jobs) > 30:
-        lines.append(f"\n*Showing top 30 of {len(jobs)} experience-matched startup roles. Open `index.html` or [`Startup_Jobs.csv`](Startup_Jobs.csv) for all matches.*")
+        lines.append(f"\n*Showing top 30 of {len(jobs)} Career-Santi qualified startup roles (≥3.5/5).*")
 
     content = readme_path.read_text(encoding="utf-8")
     content = _replace_block(content, STATS_START, STATS_END, stats_md)
@@ -236,11 +245,21 @@ def run_update(*, sync_network: bool = True, check_links: bool = False) -> dict[
     enriched_jobs = [
         {
             **j,
+            "Santi Score": float(j.get("Santi Score") or 0),
+            "CV Match": float(j.get("CV Match") or 0),
+            "North Star": float(j.get("North Star") or 0),
+            "Comp Score": float(j.get("Comp Score") or 0),
+            "Culture Geo": float(j.get("Culture Geo") or 0),
             "Match Score": int(j.get("Match Score") or 0),
             "salary_min_k": parse_min_salary_k(str(j.get("Salary / Equity") or "")),
         }
         for j in jobs
     ]
+    enriched_jobs.sort(
+        key=lambda j: (j["Santi Score"], j["CV Match"], j["North Star"], j.get("Posted Date", "")),
+        reverse=True,
+    )
+
     eu_india_remote = sum(
         1
         for j in enriched_jobs
@@ -252,7 +271,9 @@ def run_update(*, sync_network: bool = True, check_links: bool = False) -> dict[
         "total_startups": len(startups),
         "raw_jobs_scanned": raw_scanned,
         "total_jobs": len(enriched_jobs),
-        "high_fit_count": sum(1 for j in enriched_jobs if j["Match Score"] >= 75),
+        "apply_now_count": sum(1 for j in enriched_jobs if j["Santi Score"] >= 4.5),
+        "good_fit_count": sum(1 for j in enriched_jobs if j["Santi Score"] >= 4.0),
+        "high_fit_count": sum(1 for j in enriched_jobs if j["Santi Score"] >= 4.0),
         "eu_india_remote_count": eu_india_remote,
         "early_team_jobs": sum(1 for j in enriched_jobs if "True Founding" in str(j.get("Size Tier", "")) or "Early Seed" in str(j.get("Size Tier", ""))),
         "disclosed_comp_count": sum(1 for j in enriched_jobs if j["salary_min_k"] > 0),
@@ -274,14 +295,14 @@ def run_update(*, sync_network: bool = True, check_links: bool = False) -> dict[
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Update Akarshith's Startup Role Radar datasets and portal JSON.")
+    parser = argparse.ArgumentParser(description="Update Startup Role Radar datasets using Career Santi scoring.")
     parser.add_argument("--no-sync", action="store_true", help="Rebuild from CSVs without network API calls.")
     parser.add_argument("--check-links", action="store_true", help="Run HTTP link health verification.")
     args = parser.parse_args()
     res = run_update(sync_network=not args.no_sync, check_links=args.check_links)
     print(
-        f"Scanned {res['raw_jobs_scanned']} raw roles -> {res['total_jobs']} matched roles across {res['total_startups']} startups "
-        f"({res['high_fit_count']} High-Fit >=75%, {res['eu_india_remote_count']} EU/India/Worldwide) | Warnings: {len(res['warnings'])}"
+        f"Scanned {res['raw_jobs_scanned']} raw roles -> {res['total_jobs']} Career-Santi qualified (>=3.5/5) "
+        f"[{res['apply_now_count']} Apply Immediately >=4.5, {res['good_fit_count']} Good >=4.0, {res['eu_india_remote_count']} EU/India/Worldwide] | Warnings: {len(res['warnings'])}"
     )
     return 0
 

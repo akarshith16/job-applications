@@ -53,32 +53,32 @@ def craft_summary(role: dict[str, Any]) -> str:
     track = str(role.get("Personal Track") or "")
     if "Solutions" in track:
         return (
-            "Analytical Master in Management (IE Business School) candidate and Mechanical Engineer bridging technical "
-            "product execution with client-facing solution design. Proven track record automating reporting pipelines across "
-            "20+ clients, building ROI models that lifted pitch conversion by 15%, and shipping AI-driven workflow tools."
+            "Master in Management (IE Business School) candidate and Mechanical Engineer bridging technical product delivery "
+            "with client-facing solution design. Automated reporting pipelines across 20+ clients, built ROI models that lifted "
+            "pitch conversion by 15%, and shipped AI workflow simulators with CRM integration."
         )
     if "Product" in track:
         return (
-            "Execution-focused Master in Management (IE Business School) candidate and Mechanical Engineer with hands-on "
-            "product discovery, Agile/Scrum delivery, and AI workflow automation experience. Shipped B2B/EdTech MVPs, "
-            "clinical AI simulators, and automated reporting systems delivering measurable conversion and efficiency gains."
+            "Master in Management (IE Business School) candidate and Mechanical Engineer with hands-on product discovery, "
+            "Agile/Scrum delivery, and AI workflow automation experience. Shipped B2B/EdTech MVPs in 2-week sprints, "
+            "clinical AI simulators, and automated reporting pipelines with measurable conversion gains."
         )
     if "Data" in track:
         return (
-            "Quantitative Master in Management (IE Business School) candidate and Mechanical Engineer skilled in Python, SQL, "
-            "Excel, Tableau, and AI automation. Experienced in automating multi-client reporting pipelines, regression-based ROI "
-            "modeling, and building decision dashboards across commercial, mobility, and climate datasets."
+            "Quantitative Master in Management (IE Business School) candidate and Mechanical Engineer using Python, SQL, "
+            "Excel, Tableau, and AI automation. Built multi-client reporting pipelines, regression-based ROI models (2.4x digital "
+            "advantage), and decision dashboards across commercial, mobility, and climate datasets."
         )
     if "Climate" in track:
         return (
-            "Mechanical Engineer and Master in Management (IE Business School) candidate specializing in Digital Strategy, "
-            "supply chain operations, and climate commercialization. Experienced across EV benchmarking, carbon MRV platforms, "
-            "and industrial process optimization delivering +20% on-time delivery and +12% efficiency."
+            "Mechanical Engineer and Master in Management (IE Business School) candidate focused on Digital Strategy, "
+            "supply chain operations, and climate commercialization. Delivered EV benchmarking (15+ models), carbon MRV platforms, "
+            "and manufacturing process improvements lifting on-time delivery by 20%."
         )
     return (
-        "Analytical and execution-focused Mechanical Engineer and Master in Management candidate at IE Business School "
-        "(Digital Strategy & Transformation). Combines commercial operations, ROI modeling (+15% conversion), and process "
-        "optimization (+20% on-time delivery) with hands-on AI/data automation to scale early-stage startup initiatives."
+        "Mechanical Engineer and Master in Management candidate at IE Business School (Digital Strategy & Transformation). "
+        "Combines commercial operations, ROI modeling (+15% conversion), and process optimization (+20% on-time delivery) "
+        "with hands-on AI/data automation to scale early-stage startup initiatives."
     )
 
 

@@ -1,4 +1,4 @@
-"""CLI filter for Akarshith's Startup Role Radar."""
+"""CLI filter for Akarshith's Startup Role Radar (Career Santi 1.0-5.0 rubric)."""
 
 from __future__ import annotations
 
@@ -24,13 +24,13 @@ def filter_jobs(
     keyword: str = "",
     track: str = "",
     geo: str = "",
-    min_score: int = 0,
+    min_santi: float = 3.5,
     max_team: int = 0,
     exclude_us_auth: bool = False,
 ) -> list[dict[str, Any]]:
     out = rows
-    if min_score > 0:
-        out = [r for r in out if int(r.get("Match Score") or 0) >= min_score]
+    if min_santi > 0:
+        out = [r for r in out if float(r.get("Santi Score") or 0) >= min_santi]
     if keyword:
         q = keyword.strip().lower()
         out = [r for r in out if any(q in str(v).lower() for v in r.values())]
@@ -44,22 +44,22 @@ def filter_jobs(
         out = [
             r
             for r in out
-            if str(r.get("Geo Scope", "")) != "US Work Auth Only"
-            and str(r.get("Geo Fit", "")) not in ("US Auth Required", "Other / US Location")
+            if str(r.get("Geo Scope", "")) not in ("US Work Auth Only", "Non-Target Region")
+            and str(r.get("Geo Fit", "")) not in ("US Auth Required", "US / Non-Target Region", "Other / US Location")
         ]
     if max_team > 0:
         out = [r for r in out if str(r.get("Team Size", "")).isdigit() and int(r["Team Size"]) <= max_team]
-    return sorted(out, key=lambda r: int(r.get("Match Score") or 0), reverse=True)
+    return sorted(out, key=lambda r: (float(r.get("Santi Score") or 0), float(r.get("CV Match") or 0)), reverse=True)
 
 
 def main() -> int:
-    p = argparse.ArgumentParser(description="Filter experience-matched startup roles.")
+    p = argparse.ArgumentParser(description="Filter Career-Santi qualified startup roles.")
     p.add_argument("-k", "--keyword", default="", help="Keyword across company/title/skills")
     p.add_argument("--track", default="", help="Track e.g. Founder, BizOps, Solutions, Product, Data, Climate")
     p.add_argument("--geo", default="", help="Geo filter e.g. Europe, Spain, Germany, India, Worldwide")
-    p.add_argument("--min-score", type=int, default=65, help="Minimum Match Score (0-99)")
+    p.add_argument("--min-santi", type=float, default=3.5, help="Minimum Career Santi score (1.0-5.0)")
     p.add_argument("--max-team", type=int, default=0, help="Max team size (e.g. 30)")
-    p.add_argument("--no-us-auth", action="store_true", help="Exclude US Work Auth Only roles")
+    p.add_argument("--no-us-auth", action="store_true", help="Exclude US Work Auth / Non-target regions")
     p.add_argument("--limit", type=int, default=25)
     p.add_argument("--json", action="store_true")
     args = p.parse_args()
@@ -69,18 +69,18 @@ def main() -> int:
         keyword=args.keyword,
         track=args.track,
         geo=args.geo,
-        min_score=args.min_score,
+        min_santi=args.min_santi,
         max_team=args.max_team,
         exclude_us_auth=args.no_us_auth,
     )[: args.limit]
     if args.json:
         print(json.dumps(res, indent=2, ensure_ascii=False))
         return 0
-    print(f"Found {len(res)} experience-matched startup roles:")
+    print(f"Found {len(res)} Career-Santi qualified startup roles:")
     for r in res:
         print(
-            f"- [{r.get('Match Score', 0)}% | {r['Company']} | Team {r['Team Size']}] "
-            f"{r['Role/Title']} ({r.get('Geo Fit', '')} • {r.get('Experience Fit', '')}) -> {r['Application Link']}"
+            f"- [{r.get('Santi Score', 0)}/5 ({r.get('Verdict', '')}) | {r['Company']} | Team {r['Team Size']}] "
+            f"{r['Role/Title']} ({r.get('Geo Fit', '')} • CV {r.get('CV Match')}/5, NS {r.get('North Star')}/5) -> {r['Application Link']}"
         )
     return 0
 

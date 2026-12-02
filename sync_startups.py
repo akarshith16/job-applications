@@ -135,8 +135,12 @@ def infer_work_mode_geo(location: str, description: str = "", *, is_remote: bool
     )
     is_us_loc = bool(
         re.search(r"\b(us only|united states only|usa only|remote\s*[-–/]\s*us|remote\s*\(us\)|us remote)\b", loc_low)
+        or re.search(r"\b(midwest|northeast|southeast|tola|west coast|east coast|bay area|nyc|california|texas)\b", loc_low)
         or re.search(r"(,\s*us\b|united states|\busa\b)", loc_low)
         or re.search(r",\s*(ca|ny|tx|wa|ma|il|co|ga|va|nc|fl)\b", loc_low)
+    )
+    is_non_target_intl = bool(
+        re.search(r"\b(mexico|cdmx|latam|brazil|argentina|chile|colombia|japan|tokyo|korea|seoul|australia|sydney|melbourne)\b", loc_low)
     )
     is_eu_loc = bool(
         re.search(
@@ -152,6 +156,8 @@ def infer_work_mode_geo(location: str, description: str = "", *, is_remote: bool
 
     if any(p in desc_low for p in us_auth_phrases) or (mode == "Remote" and is_us_loc and "anywhere" not in loc_low and not is_eu_loc):
         geo = "US Work Auth Only"
+    elif is_non_target_intl and not is_eu_loc and not is_india_loc:
+        geo = "Non-Target Region"
     elif is_eu_loc:
         geo = "EMEA / Europe"
     elif is_india_loc:
@@ -662,7 +668,10 @@ def sync_all_startups(
         dedup_raw.append(j)
 
     matched_jobs = [j for j in dedup_raw if j.get("is_matched")]
-    matched_jobs.sort(key=lambda x: (int(x.get("Match Score") or 0), x.get("Posted Date", "")), reverse=True)
+    matched_jobs.sort(
+        key=lambda x: (float(x.get("Santi Score") or 0), float(x.get("CV Match") or 0), x.get("Posted Date", "")),
+        reverse=True,
+    )
 
     seen_orgs: set[str] = set()
     merged_dir: list[dict[str, Any]] = []

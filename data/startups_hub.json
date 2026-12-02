@@ -467,6 +467,23 @@
       "link_status": "ok"
     },
     {
+      "Company": "Legora (Leya)",
+      "Batch / Round": "YC S23",
+      "Stage": "Series A",
+      "VC Backers": "Benchmark / Y Combinator",
+      "Team Size": "75",
+      "Size Tier": "Series A/B (31–100)",
+      "Industry": "AI Workflows",
+      "One-Liner": "Collaborative AI workspace built out of Stockholm",
+      "ATS Source": "Ashby",
+      "Region": "Stockholm / London / Europe",
+      "Website": "https://legora.com",
+      "Career Link": "https://jobs.ashbyhq.com/legora",
+      "Source URL": "https://legora.com",
+      "Matched Roles": "5",
+      "link_status": "unchecked"
+    },
+    {
       "Company": "Pleo",
       "Batch / Round": "Series C",
       "Stage": "Series C",
@@ -1521,6 +1538,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "idler",
+      "Batch / Round": "Summer 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "12",
+      "Size Tier": "Early Seed (11–30)",
+      "Industry": "B2B, Engineering, Product and Design",
+      "One-Liner": "Hill-climb any benchmark, for any model, in any domain.",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://idler.ai/",
+      "Career Link": "https://jobs.ashbyhq.com/idler",
+      "Source URL": "https://www.ycombinator.com/companies/idler",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "horizontal.",
       "Batch / Round": "Fall 2026",
       "Stage": "Early",
@@ -2456,6 +2490,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Veritus",
+      "Batch / Round": "Summer 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "10",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Fintech, Credit and Lending",
+      "One-Liner": "AI agents for the consumer lending industry",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.veritus.com",
+      "Career Link": "https://jobs.ashbyhq.com/veritus",
+      "Source URL": "https://www.ycombinator.com/companies/veritus",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Verdun",
       "Batch / Round": "Fall 2026",
       "Stage": "Early",
@@ -2849,7 +2900,7 @@
     {
       "Company": "Typeform",
       "Batch / Round": "Barcelona Tech",
-      "Stage": "Growth SaaS",
+      "Stage": "Scaleup SaaS",
       "VC Backers": "General Atlantic / Index",
       "Team Size": "95",
       "Size Tier": "Series A/B (31–100)",
@@ -2882,10 +2933,10 @@
     },
     {
       "Company": "Twenty",
-      "Batch / Round": "Summer 2023",
-      "Stage": "Early",
-      "VC Backers": "Y Combinator",
-      "Team Size": "11",
+      "Batch / Round": "YC S23",
+      "Stage": "Seed",
+      "VC Backers": "Y Combinator / Runa",
+      "Team Size": "22",
       "Size Tier": "Early Seed (11–30)",
       "Industry": "B2B",
       "One-Liner": "Open Source CRM",
@@ -2930,6 +2981,23 @@
       "Source URL": "https://www.ycombinator.com/companies/tuesday-labs",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Tsenta",
+      "Batch / Round": "Summer 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "2",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Consumer, Job and Career Services",
+      "One-Liner": "AI career agent that finds matching jobs & applies on your behalf",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://tsenta.com",
+      "Career Link": "https://jobs.ashbyhq.com/tsenta",
+      "Source URL": "https://www.ycombinator.com/companies/tsenta",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Truewind",
@@ -3593,6 +3661,40 @@
       "Source URL": "https://www.ycombinator.com/companies/synthetic-society",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Synthesia",
+      "Batch / Round": "Series C",
+      "Stage": "Series C",
+      "VC Backers": "Accel / Kleiner Perkins / NVentures",
+      "Team Size": "180",
+      "Size Tier": "Scaleup (100+)",
+      "Industry": "Enterprise Generative AI",
+      "One-Liner": "Enterprise AI video communications platform",
+      "ATS Source": "Ashby",
+      "Region": "UK / Europe",
+      "Website": "https://synthesia.io",
+      "Career Link": "https://jobs.ashbyhq.com/synthesia",
+      "Source URL": "https://synthesia.io",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
+      "Company": "Sygaldry Technologies",
+      "Batch / Round": "Spring 2025",
+      "Stage": "Growth",
+      "VC Backers": "Y Combinator",
+      "Team Size": "N/A",
+      "Size Tier": "Seed / Early",
+      "Industry": "Industrials",
+      "One-Liner": "quantum-accelerated AI servers",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.sygaldry.com",
+      "Career Link": "https://jobs.ashbyhq.com/sygaldry-technologies",
+      "Source URL": "https://www.ycombinator.com/companies/sygaldry-technologies",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Sweetspot",
@@ -5278,6 +5380,40 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Render",
+      "Batch / Round": "Winter 2027",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "3",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B, Marketing",
+      "One-Liner": "AI CMO that puts marketing on autopilot",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://tryrender.ai/",
+      "Career Link": "https://jobs.ashbyhq.com/render",
+      "Source URL": "https://www.ycombinator.com/companies/render",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
+      "Company": "Relling",
+      "Batch / Round": "Summer 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "N/A",
+      "Size Tier": "Seed / Early",
+      "Industry": "B2B, Infrastructure",
+      "One-Liner": "deploying the first billion robots for manufacturing",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://relling.co",
+      "Career Link": "https://jobs.ashbyhq.com/relling",
+      "Source URL": "https://www.ycombinator.com/companies/relling",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Relari",
       "Batch / Round": "Winter 2024",
       "Stage": "Early",
@@ -5737,6 +5873,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Prosper",
+      "Batch / Round": "Summer 2023",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "60",
+      "Size Tier": "Series A/B (31–100)",
+      "Industry": "B2B",
+      "One-Liner": "AI Phone Agents for Healthcare Operations",
+      "ATS Source": "Lever (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.getprosper.ai?utm_source=yc&utm_medium=directory&utm_campaign=yc_directory",
+      "Career Link": "https://jobs.lever.co/prosper",
+      "Source URL": "https://www.ycombinator.com/companies/prosper",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Proof of Human",
       "Batch / Round": "Summer 2023",
       "Stage": "Early",
@@ -5890,6 +6043,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Preload",
+      "Batch / Round": "Fall 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "3",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Healthcare, Medical Devices",
+      "One-Liner": "The physical intelligence layer for surgery",
+      "ATS Source": "Greenhouse (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://preload.ai",
+      "Career Link": "https://boards.greenhouse.io/preload",
+      "Source URL": "https://www.ycombinator.com/companies/preload",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Powder",
       "Batch / Round": "Winter 2024",
       "Stage": "Early",
@@ -5990,6 +6160,23 @@
       "Source URL": "https://www.ycombinator.com/companies/pointone",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Pocket",
+      "Batch / Round": "Winter 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "35",
+      "Size Tier": "Series A/B (31–100)",
+      "Industry": "Consumer",
+      "One-Liner": "Take Notes in the Real World",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://heypocket.com/now",
+      "Career Link": "https://jobs.ashbyhq.com/pocket",
+      "Source URL": "https://www.ycombinator.com/companies/pocket",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Pluto",
@@ -6313,6 +6500,23 @@
       "Source URL": "https://www.ycombinator.com/companies/payna",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Pax Historia",
+      "Batch / Round": "Winter 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "6",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Consumer, Gaming",
+      "One-Liner": "The first AI-powered worldbuilding and gameplay platform",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.paxhistoria.co",
+      "Career Link": "https://jobs.ashbyhq.com/pax-historia",
+      "Source URL": "https://www.ycombinator.com/companies/pax-historia",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Pax",
@@ -6995,6 +7199,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "One Robot",
+      "Batch / Round": "Winter 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "2",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Industrials, Manufacturing and Robotics",
+      "One-Liner": "World models for robot evals and training.",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.onerobot.io/",
+      "Career Link": "https://jobs.ashbyhq.com/onerobot",
+      "Source URL": "https://www.ycombinator.com/companies/one-robot",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "OnDeck AI",
       "Batch / Round": "Summer 2025",
       "Stage": "Early",
@@ -7180,6 +7401,23 @@
       "Source URL": "https://www.ycombinator.com/companies/nozomio",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Nox Metals",
+      "Batch / Round": "Summer 2025",
+      "Stage": "Growth",
+      "VC Backers": "Y Combinator",
+      "Team Size": "73",
+      "Size Tier": "Series A/B (31–100)",
+      "Industry": "Industrials, Manufacturing and Robotics",
+      "One-Liner": "Supplying America's Industrial Base",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://noxmetals.com",
+      "Career Link": "https://jobs.ashbyhq.com/nox-metals",
+      "Source URL": "https://www.ycombinator.com/companies/nox-metals",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Nowadays",
@@ -7913,6 +8151,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Mercor",
+      "Batch / Round": "Series A",
+      "Stage": "Series A/B",
+      "VC Backers": "Benchmark / General Catalyst",
+      "Team Size": "60",
+      "Size Tier": "Series A/B (31–100)",
+      "Industry": "AI Talent & Eval Ops",
+      "One-Liner": "AI-powered talent matching & expert evaluation workflows",
+      "ATS Source": "Ashby",
+      "Region": "US / India / Global",
+      "Website": "https://mercor.com",
+      "Career Link": "https://jobs.ashbyhq.com/mercor",
+      "Source URL": "https://mercor.com",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Mem0",
       "Batch / Round": "Summer 2024",
       "Stage": "Growth",
@@ -8081,6 +8336,23 @@
       "Source URL": "https://www.ycombinator.com/companies/manicule",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "MangoDesk",
+      "Batch / Round": "Summer 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "2",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B",
+      "One-Liner": "Long-horizon RL environments",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.mangodesk.com/",
+      "Career Link": "https://jobs.ashbyhq.com/mangodesk",
+      "Source URL": "https://www.ycombinator.com/companies/mangodesk",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Maintouch",
@@ -8372,6 +8644,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Litmus",
+      "Batch / Round": "Summer 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "4",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B",
+      "One-Liner": "Evals for humans",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://litmushiring.com/",
+      "Career Link": "https://jobs.ashbyhq.com/litmushiring",
+      "Source URL": "https://www.ycombinator.com/companies/litmus-hiring",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "LiteLLM",
       "Batch / Round": "Winter 2023",
       "Stage": "Early",
@@ -8404,6 +8693,40 @@
       "Source URL": "https://www.ycombinator.com/companies/liquid-compute",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Linear",
+      "Batch / Round": "Series B",
+      "Stage": "Series B",
+      "VC Backers": "Sequoia / Accel",
+      "Team Size": "80",
+      "Size Tier": "Series A/B (31–100)",
+      "Industry": "Product Operations",
+      "One-Liner": "Purpose-built product planning & issue tracking platform",
+      "ATS Source": "Ashby",
+      "Region": "Europe / US Remote",
+      "Website": "https://linear.app",
+      "Career Link": "https://jobs.ashbyhq.com/linear",
+      "Source URL": "https://linear.app",
+      "Matched Roles": "0",
+      "link_status": "unchecked"
+    },
+    {
+      "Company": "Limrun",
+      "Batch / Round": "Spring 2026",
+      "Stage": "Growth",
+      "VC Backers": "Y Combinator",
+      "Team Size": "1",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B, Infrastructure",
+      "One-Liner": "Extend cloud sandboxes with iOS, Android and more",
+      "ATS Source": "Greenhouse (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://lim.run",
+      "Career Link": "https://boards.greenhouse.io/limrun",
+      "Source URL": "https://www.ycombinator.com/companies/limrun",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Lighthouz AI",
@@ -9137,6 +9460,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Invopop",
+      "Batch / Round": "Seed",
+      "Stage": "Seed",
+      "VC Backers": "Kibo / Seedcamp",
+      "Team Size": "15",
+      "Size Tier": "Early Seed (11–30)",
+      "Industry": "FinTech / Tax API",
+      "One-Liner": "Open-source e-invoicing & tax compliance API built in Spain",
+      "ATS Source": "Ashby",
+      "Region": "Spain / Madrid / EU Remote",
+      "Website": "https://invopop.com",
+      "Career Link": "https://jobs.ashbyhq.com/invopop",
+      "Source URL": "https://invopop.com",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Intryc",
       "Batch / Round": "Summer 2024",
       "Stage": "Early",
@@ -9152,6 +9492,23 @@
       "Source URL": "https://www.ycombinator.com/companies/intryc",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Interfere",
+      "Batch / Round": "Summer 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "8",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B, Engineering, Product and Design",
+      "One-Liner": "Give engineering, product, and design teams insight into unseen issues",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://interfere.com",
+      "Career Link": "https://jobs.ashbyhq.com/interfere",
+      "Source URL": "https://www.ycombinator.com/companies/interfere",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Interfaze",
@@ -9426,6 +9783,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Icarus",
+      "Batch / Round": "Fall 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "50",
+      "Size Tier": "Series A/B (31–100)",
+      "Industry": "Industrials, Defense",
+      "One-Liner": "Stratospheric birds for defense",
+      "ATS Source": "Greenhouse (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.icarus.one/",
+      "Career Link": "https://boards.greenhouse.io/icarus",
+      "Source URL": "https://www.ycombinator.com/companies/icarus",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "IMPACT Drones",
       "Batch / Round": "Summer 2026",
       "Stage": "Early",
@@ -9475,6 +9849,23 @@
       "Source URL": "https://www.ycombinator.com/companies/hyperdesk",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Hypercubic",
+      "Batch / Round": "Fall 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "7",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B",
+      "One-Liner": "Agentic AI for Mainframe Operations and Modernization",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.hypercubic.ai/",
+      "Career Link": "https://jobs.ashbyhq.com/hypercubic",
+      "Source URL": "https://www.ycombinator.com/companies/hypercubic",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Hyperbound",
@@ -9696,6 +10087,23 @@
       "Source URL": "https://www.ycombinator.com/companies/helios-intelligence",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Hedge",
+      "Batch / Round": "Spring 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "2",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Fintech, Insurance",
+      "One-Liner": "AI-Native insurance company",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.hedgespecialty.com/",
+      "Career Link": "https://jobs.ashbyhq.com/hedge",
+      "Source URL": "https://www.ycombinator.com/companies/hedge",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Healthtech 1",
@@ -10735,6 +11143,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Firecrawl (Mendable)",
+      "Batch / Round": "YC",
+      "Stage": "Seed",
+      "VC Backers": "Y Combinator / Nexus",
+      "Team Size": "15",
+      "Size Tier": "Early Seed (11–30)",
+      "Industry": "AI Data Pipelines",
+      "One-Liner": "Turn websites into LLM-ready structured data APIs",
+      "ATS Source": "Ashby",
+      "Region": "Global Remote",
+      "Website": "https://firecrawl.dev",
+      "Career Link": "https://jobs.ashbyhq.com/firecrawl",
+      "Source URL": "https://firecrawl.dev",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Firebender",
       "Batch / Round": "Winter 2024",
       "Stage": "Early",
@@ -10852,6 +11277,23 @@
       "Source URL": "https://www.ycombinator.com/companies/fifth-door",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Fernstone",
+      "Batch / Round": "Fall 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "5",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Fintech, Insurance",
+      "One-Liner": "AI-native insurance brokerage. ",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.fernstone.com",
+      "Career Link": "https://jobs.ashbyhq.com/fernstone",
+      "Source URL": "https://www.ycombinator.com/companies/fernstone",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Fenrock AI",
@@ -11296,6 +11738,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "E2B",
+      "Batch / Round": "YC",
+      "Stage": "Seed",
+      "VC Backers": "Y Combinator / Angels",
+      "Team Size": "12",
+      "Size Tier": "Early Seed (11–30)",
+      "Industry": "AI Agent Sandboxes",
+      "One-Liner": "Open-source cloud sandboxes for AI agents",
+      "ATS Source": "Ashby",
+      "Region": "Prague / Europe / Global",
+      "Website": "https://e2b.dev",
+      "Career Link": "https://jobs.ashbyhq.com/e2b",
+      "Source URL": "https://e2b.dev",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Durate",
       "Batch / Round": "Fall 2024",
       "Stage": "Early",
@@ -11568,6 +12027,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "DiligenceSquared",
+      "Batch / Round": "Fall 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "5",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B, Analytics",
+      "One-Liner": "AI-powered market due diligence for investment decisions",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://diligencesquared.com/",
+      "Career Link": "https://jobs.ashbyhq.com/diligencesquared",
+      "Source URL": "https://www.ycombinator.com/companies/diligencesquared-inc",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Digipals",
       "Batch / Round": "Fall 2025",
       "Stage": "Early",
@@ -11719,6 +12195,23 @@
       "Source URL": "https://www.ycombinator.com/companies/deep24",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Dedalus Labs",
+      "Batch / Round": "Summer 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "8",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B, Infrastructure",
+      "One-Liner": "Persistent computers for AI agents",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.dedaluslabs.ai/",
+      "Career Link": "https://jobs.ashbyhq.com/dedalus-labs",
+      "Source URL": "https://www.ycombinator.com/companies/dedalus-labs",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Decoda Health",
@@ -12129,6 +12622,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Context.dev",
+      "Batch / Round": "Summer 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "6",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B, Infrastructure",
+      "One-Liner": "Web data API for agents",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://context.dev",
+      "Career Link": "https://jobs.ashbyhq.com/context",
+      "Source URL": "https://www.ycombinator.com/companies/contextdev",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Confident AI",
       "Batch / Round": "Winter 2025",
       "Stage": "Early",
@@ -12195,6 +12705,23 @@
       "Source URL": "https://www.ycombinator.com/companies/concourse",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Composio",
+      "Batch / Round": "Seed",
+      "Stage": "Seed",
+      "VC Backers": "Elevation / Lightspeed",
+      "Team Size": "28",
+      "Size Tier": "Early Seed (11–30)",
+      "Industry": "AI Agent Tooling",
+      "One-Liner": "Tooling & auth infrastructure for AI agents",
+      "ATS Source": "Ashby",
+      "Region": "India / Bengaluru / Global",
+      "Website": "https://composio.dev",
+      "Career Link": "https://jobs.ashbyhq.com/composio",
+      "Source URL": "https://composio.dev",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "ComplyDo",
@@ -12894,6 +13421,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Cardboard",
+      "Batch / Round": "Winter 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "8",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B",
+      "One-Liner": "AI video editor (raw footage into finished videos)",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://cardboard.ai",
+      "Career Link": "https://jobs.ashbyhq.com/cardboard",
+      "Source URL": "https://www.ycombinator.com/companies/cardboard",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Capy",
       "Batch / Round": "Fall 2024",
       "Stage": "Early",
@@ -13200,6 +13744,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "BootLoop",
+      "Batch / Round": "Summer 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "3",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B, Engineering, Product and Design",
+      "One-Liner": "Firmware in minutes, not months - rigorously tested on real hardware",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://bootloop.ai/",
+      "Career Link": "https://jobs.ashbyhq.com/bootloop",
+      "Source URL": "https://www.ycombinator.com/companies/bootloop",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Booko",
       "Batch / Round": "Winter 2026",
       "Stage": "Early",
@@ -13266,6 +13827,23 @@
       "Source URL": "https://www.ycombinator.com/companies/bluejay",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Blue",
+      "Batch / Round": "Summer 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "7",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Consumer",
+      "One-Liner": "AI rebuilt coding. We’re rebuilding the phone",
+      "ATS Source": "Lever (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://heyblue.com/",
+      "Career Link": "https://jobs.lever.co/blue",
+      "Source URL": "https://www.ycombinator.com/companies/blue",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Blaze",
@@ -13351,6 +13929,23 @@
       "Source URL": "https://www.ycombinator.com/companies/bild-ai",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Beyond Reach Labs",
+      "Batch / Round": "Winter 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "15",
+      "Size Tier": "Early Seed (11–30)",
+      "Industry": "Industrials, Aviation and Space",
+      "One-Liner": "Space solar arrays that grow to the size of a football field in orbit",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://www.beyondreachlabs.com",
+      "Career Link": "https://jobs.ashbyhq.com/beyondreachlabs",
+      "Source URL": "https://www.ycombinator.com/companies/beyond-reach-labs",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "BetterBasket",
@@ -13557,6 +14152,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Autumn",
+      "Batch / Round": "Winter 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "4",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B, Infrastructure",
+      "One-Liner": "The people-intelligence company.",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://autumn.ai",
+      "Career Link": "https://jobs.ashbyhq.com/autumn",
+      "Source URL": "https://www.ycombinator.com/companies/autumn-ai",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Autostep",
       "Batch / Round": "Spring 2026",
       "Stage": "Early",
@@ -13742,6 +14354,23 @@
       "Source URL": "https://www.ycombinator.com/companies/attune",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "Attio",
+      "Batch / Round": "Series A/B",
+      "Stage": "Series A/B",
+      "VC Backers": "Redpoint / Point Nine / Balderton",
+      "Team Size": "65",
+      "Size Tier": "Series A/B (31–100)",
+      "Industry": "AI-Native CRM",
+      "One-Liner": "Data-driven next-generation CRM built for GTM teams",
+      "ATS Source": "Ashby",
+      "Region": "UK / Europe",
+      "Website": "https://attio.com",
+      "Career Link": "https://jobs.ashbyhq.com/attio",
+      "Source URL": "https://attio.com",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "Atrisa",
@@ -14220,6 +14849,23 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "AnswerThis",
+      "Batch / Round": "Fall 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "6",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Consumer",
+      "One-Liner": "End-to-end workspace to accelerate scientific discovery",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://answerthis.io/",
+      "Career Link": "https://jobs.ashbyhq.com/answerthis",
+      "Source URL": "https://www.ycombinator.com/companies/answerthis",
+      "Matched Roles": "0",
+      "link_status": "ok"
+    },
+    {
       "Company": "Andy AI",
       "Batch / Round": "Winter 2024",
       "Stage": "Early",
@@ -14524,6 +15170,23 @@
       "Source URL": "https://www.ycombinator.com/companies/agentphone",
       "Matched Roles": "0",
       "link_status": "unchecked"
+    },
+    {
+      "Company": "AgentMail",
+      "Batch / Round": "Summer 2025",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "10",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B, Infrastructure",
+      "One-Liner": "Email Inboxes for AI Agents",
+      "ATS Source": "Ashby (Auto-Discovered)",
+      "Region": "Global / YC",
+      "Website": "https://agentmail.to",
+      "Career Link": "https://jobs.ashbyhq.com/agentmail",
+      "Source URL": "https://www.ycombinator.com/companies/agentmail",
+      "Matched Roles": "0",
+      "link_status": "ok"
     },
     {
       "Company": "AfterQuery",
@@ -16616,9 +17279,9 @@
       "Company": "Sarvam AI",
       "Role/Title": "Marketing internship (brand & communication)",
       "Stage": "Series A",
-      "Batch / Round": "Series A",
-      "VC Backers": "Lightspeed / Peak XV",
-      "Team Size": "65",
+      "Batch / Round": "YC S23",
+      "VC Backers": "Benchmark / Y Combinator",
+      "Team Size": "75",
       "Size Tier": "Series A/B (31–100)",
       "Industry": "Sovereign & Indic AI",
       "One-Liner": "Full-stack Sovereign & Indic foundational AI platform",
@@ -16947,8 +17610,8 @@
       "Role/Title": "Forward Deployed Engineering Lead",
       "Stage": "Series A",
       "Batch / Round": "Series A",
-      "VC Backers": "Accel / Creandum",
-      "Team Size": "45",
+      "VC Backers": "Sequoia / XYZ",
+      "Team Size": "35",
       "Size Tier": "Series A/B (31–100)",
       "Industry": "AI Software Creation",
       "One-Liner": "AI full-stack product & app builder for teams",

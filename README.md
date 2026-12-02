@@ -54,7 +54,7 @@ python -m unittest discover -s tests -v
 ## Top Matched Startup Roles (Auto-Updated)
 
 <!-- RADAR_TABLE:START -->
-| Score | Startup | Role | Track | Exp Fit | Geo / Location | Team | Apply |
+| Santi Score | Verdict | Startup | Role | Track | Geo / Location | Team | Apply |
 |---:|---|---|---|---|---|---:|---|
 | **99%** | **Pleo** | Fraud Analyst | `Data, Growth & Analytics` | Entry / 0–2 Yrs Match | Europe / UK / EMEA (United Kingdom) | 95 | [Apply](https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f) |
 | **99%** | **N26** | Compliance and Prevention Associate (Complaints Management) | `BizOps, Strategy & Ops` | Entry / 0–2 Yrs Match | Europe Target (ES/NL/DE/IE) (Berlin) | 95 | [Apply](https://n26.com/en-eu/careers/positions/8161390?gh_jid=8161390) |

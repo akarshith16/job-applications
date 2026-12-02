@@ -1,4 +1,4 @@
-"""Personalized startup role classifier, experience gate, and scoring engine for Akarshith Reddy."""
+"""Career Santi (career-ops) 5-dimension 1.0–5.0 scoring & CV matching engine for Akarshith Reddy."""
 
 from __future__ import annotations
 
@@ -9,49 +9,67 @@ from typing import Any
 
 PROFILE_PATH = Path(__file__).resolve().parent / "profile.json"
 
+# 1. Seniority & Over-leveling checks
 _SENIOR_TITLE_RE = re.compile(
     r"\b(senior|sr\.?|staff|principal|distinguished|director|vp|vice\s+president|"
-    r"head\s+of|chief\s+(?!of\s+staff)|partner|architect|tech\s+lead|team\s+lead|"
-    r"engineering\s+manager|general\s+manager|group\s+product|executive\s+director)\b",
+    r"head\s+of|chief\s+(?!of\s+staff)|partner|architect(?!.*graduate)|tech\s+lead|team\s+lead|"
+    r"engineering\s+manager|general\s+manager|group\s+product|executive\s+director|fellow)\b",
     re.I,
 )
 _LEAD_TITLE_RE = re.compile(r"\blead\b", re.I)
 _EARLY_TITLE_RE = re.compile(
-    r"\b(intern|internship|graduate|grad|junior|jr\.?|associate|analyst|entry|"
-    r"trainee|early[\s-]career|working\s+student|werkstudent|pr[aá]cticas|becario|"
-    r"founder'?s\s+associate|chief\s+of\s+staff|entrepreneur\s+in\s+residence|eir|fellow)\b",
+    r"\b(intern|internship|graduate|grad|junior|jr\.?|associate(?!\s+(?:commercial\s+counsel|legal|general\s+counsel|attorney|scientist))|"
+    r"analyst|entry|trainee|early[\s-]career|working\s+student|werkstudent|pr[aá]cticas|becario|"
+    r"founder'?s?\s+associate|founders?\s+office|chief\s+of\s+staff|entrepreneur\s+in\s+residence|eir|orbit|galaxy)\b",
     re.I,
 )
 
-# Roles outside Akarshith's engineering+MiM+analytics+ops+solutions background
-_IRRELEVANT_TITLE_RE = re.compile(
-    r"\b(account\s+executive|enterprise\s+ae|mid-market\s+ae|outbound\s+sdr|bdr|"
-    r"sales\s+development\s+rep|recruiter|talent\s+acquisition|people\s+partner|hr\s|"
-    r"human\s+resources|legal\s+counsel|general\s+counsel|attorney|paralegal|"
-    r"controller|tax\s|payroll|bookkeeper|executive\s+assistant|office\s+manager|"
-    r"graphic\s+designer|brand\s+designer|visual\s+designer|motion\s+designer|"
-    r"founding\s+designer|ui/ux|ux\s+designer|product\s+designer|copywriter|video\s+editor|social\s+media\s+manager|"
-    r"software\s+engineer(?:ing)?|kernel\s+engineer|compiler\s+engineer|cuda|gpu\s+engineer|rust\s+engineer|"
-    r"ios\s+engineer|android\s+engineer|mobile\s+engineer|frontend\s+engineer|"
-    r"front-end\s+engineer|backend\s+engineer|back-end\s+engineer|full[\s-]?stack\s+engineer|"
-    r"devops|site\s+reliability|sre|security\s+engineer|cryptography|blockchain\s+engineer|"
-    r"nurse|physician|clinician|therapist|pharmacist|chemist|biologist|wet\s+lab|"
-    r"cell\s+line|molecular\s+biology|associate\s+scientist|research\s+scientist|"
-    r"warehouse\s+associate|delivery\s+driver|customer\s+support\s+agent)\b",
+# 2. Hard Domain / Function Blockers (outside Akarshith's Mech Eng + IE MiM + BizOps/Solutions/Analytics/Product profile)
+_HARD_BLOCKER_TITLE_RE = re.compile(
+    r"\b(counsel|attorney|paralegal|legal\s+(?:engineer|ops|operations|specialist|associate)|"
+    r"compliance|grc\b|risk\s+and\s+compliance|aml\b|kyc\b|fraud\s+investigator|complaints?\s+management|"
+    r"customs\s+(?:associate|broker|specialist)|billing\s+operations|accounts\s+payable|payroll|"
+    r"bookkeeper|tax\s+(?:manager|associate|analyst)|audit(?:or)?|controller|"
+    r"recruiter|talent\s+acquisition|people\s+(?:partner|ops|operations)|hr\b|human\s+resources|"
+    r"internal\s+communications|executive\s+assistant|office\s+manager|receptionist|"
+    r"field\s+sales|door[\s-]to[\s-]door|outbound\s+sdr|bdr\b|sales\s+development\s+rep|"
+    r"account\s+executive|enterprise\s+ae|mid-market\s+ae|territory\s+manager|sales\s+compensation|"
+    r"graphic\s+designer|brand\s+designer|visual\s+designer|motion\s+designer|founding\s+designer|"
+    r"ui/ux|ux\s+designer|product\s+designer|copywriter|video\s+editor|social\s+media|brand\s+&\s+communication|"
+    r"software\s+engineer(?:ing)?|backend\s+(?:infra|engineer)|front[\s-]?end\s+engineer|full[\s-]?stack\s+engineer|"
+    r"machine\s+learning\s+engineer|ml\s+engineer|research\s+scientist|associate\s+scientist|"
+    r"kernel\s+engineer|compiler|cuda|gpu\s+engineer|rust\s+engineer|ios\s+engineer|android\s+engineer|"
+    r"mobile\s+engineer|devops|site\s+reliability|sre\b|security\s+engineer|cryptography|blockchain\s+engineer|"
+    r"nurse|physician|clinician|therapist|pharmacist|chemist|biologist|wet\s+lab|cell\s+line|"
+    r"warehouse\s+associate|delivery\s+driver|customer\s+support\s+agent|it\s+&\s+compliance|it\s+support)\b",
     re.I,
 )
 
+# Roles allowed even if title contains "engineer" or "consultant"
+_HYBRID_TECH_BIZ_TITLE_RE = re.compile(
+    r"\b(solutions?\s+(?:engineer|consultant|specialist)|solution\s+consultant|"
+    r"forward\s+deployed|value\s+engineer|pre-?sales|sales\s+engineer|deployment\s+(?:engineer|associate|strategist)|"
+    r"implementation\s+(?:consultant|manager|specialist|engineer)|gtm\s+engineer|"
+    r"ai\s+(?:solutions|deployment|automation)|product\s+development\s+engineer|process\s+engineer|"
+    r"digital\s+transformation\s+consultant|technology\s+consultant)\b",
+    re.I,
+)
+
+# Low-strategic / administrative signals (from _profile.md: "flag if heavily administrative without strategic upside")
+_ADMIN_NO_STRATEGY_RE = re.compile(
+    r"\b(maternity\s+cover|data\s+entry|scheduling\s+coordinator|reception|back[\s-]office\s+clerk|"
+    r"invoice\s+processing|call\s+center|telemarketer|cold\s+call)\b",
+    re.I,
+)
+
+# Required foreign languages that Akarshith does not speak fluently
 _FOREIGN_LANG_REQ_RE = re.compile(
     r"(\b(?:german|french|dutch|italian|portuguese|japanese|korean|mandarin|arabic|swedish|danish|norwegian|finnish|polish)"
     r"(?:/(?:german|french|dutch|italian|portuguese|japanese|korean))*\s*(?:speaking|speaker|fluent|native|required)\b|"
-    r"\((?:[^)]*\b(?:german|french|dutch|japanese|japan|dach)\b[^)]*)\))",
-    re.I,
-)
-
-_SOLUTIONS_EXCEPTION_RE = re.compile(
-    r"\b(solutions?\s+(?:engineer|consultant|architect|specialist)|forward\s+deployed|"
-    r"implementation|pre-?sales|sales\s+engineer|customer\s+engineer|"
-    r"ai\s+(?:automation|solutions|deployment|operations)|gtm\s+engineer)\b",
+    r"\((?:[^)]*\b(?:german|french|dutch|italian|portuguese|japanese|japan|dach|lombardia|cdmx|apac|latam)\b[^)]*)\)|"
+    r"\b(?:fluent|native|c1|c2)\s+(?:in\s+)?(?:german|french|dutch|italian|portuguese|japanese|korean|mandarin)\b|"
+    r":in\b|\b(?:baustellen|marktpartner|sistemi\s+energetici|categorie\s+protette)\b|"
+    r"(?:-\s*(?:dach|italy|france|sweden|germany\s*\(german\)|nordics)\b))",
     re.I,
 )
 
@@ -67,29 +85,67 @@ _YEARS_PATTERNS = [
     ),
 ]
 
-_TAG_RULES: list[tuple[str, list[str], int]] = [
-    ("ai", ["ai ", "ai/", "llm", "generative ai", "agentic", "prompt", "automation", "genai", "machine learning"], 8),
-    ("solutions", ["solutions", "forward deployed", "pre-sales", "presales", "demo", "client-facing", "implementation", "crm", "customer onboarding"], 8),
-    ("data", ["sql", "python", "data analy", "tableau", "power bi", "looker", "reporting", "pipeline", "etl", "excel"], 7),
-    ("analytics", ["analytics", "kpi", "metrics", "regression", "forecasting", "experimentation", "a/b test", "bi "], 6),
-    ("dashboard", ["dashboard", "visualization", "reporting", "stakeholder"], 5),
-    ("ops", ["operations", "process optimization", "workflow", "lean", "root cause", "sop", "cross-functional", "execution"], 7),
-    ("supply_chain", ["supply chain", "logistics", "inventory", "procurement", "manufacturing", "production", "fulfillment"], 8),
-    ("strategy", ["strategy", "market sizing", "tam", "competitive", "benchmarking", "c-suite", "strategic", "roadmap"], 7),
-    ("gtm", ["go-to-market", "gtm", "pricing", "commercialization", "launch", "growth", "pitch"], 6),
-    ("commercial", ["commercial", "roi", "revenue", "proposal", "business case", "unit economics", "margin"], 7),
-    ("product", ["product management", "product manager", "agile", "scrum", "jira", "mvp", "backlog", "discovery", "saas"], 7),
-    ("climate", ["climate", "carbon", "sustainability", "decarbonization", "esg", "net zero", "circular", "biochar"], 9),
-    ("ev", ["ev ", "electric vehicle", "mobility", "battery", "automotive", "fleet"], 8),
-    ("energy", ["energy", "clean tech", "cleantech", "renewable", "solar", "grid", "power"], 7),
-    ("finance", ["financial model", "dcf", "valuation", "three-statement", "fp&a", "unit economics"], 6),
-    ("manufacturing", ["manufacturing", "hardware", "mechanical", "cad", "industrial", "factory"], 7),
-    ("growth", ["marketing mix", "attribution", "paid search", "acquisition", "funnel", "conversion"], 5),
+# Requirement-to-CV Evidence Mapping (Career-Ops Block B)
+_EVIDENCE_PILLARS: list[tuple[str, list[str], str]] = [
+    (
+        "AI & Workflow Automation",
+        ["ai ", "ai/", "llm", "generative ai", "agentic", "automation", "workflow", "prompt", "crm"],
+        "Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack",
+    ),
+    (
+        "Data Analytics & BI (SQL / Python / Excel / Tableau)",
+        ["sql", "python", "tableau", "power bi", "looker", "excel", "data analy", "dashboard", "bi ", "reporting", "kpi"],
+        "Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines",
+    ),
+    (
+        "Commercial Ops, ROI Modeling & GTM Strategy",
+        ["commercial", "roi", "pricing", "go-to-market", "gtm", "market sizing", "benchmark", "pitch", "business case", "revenue"],
+        "Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin)",
+    ),
+    (
+        "Operations, Supply Chain & Process Optimization",
+        ["operations", "supply chain", "process improvement", "process optimization", "lean", "root cause", "logistics", "inventory", "manufacturing"],
+        "Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study",
+    ),
+    (
+        "Client-Facing Solutions, Pre-Sales & Discovery",
+        ["solutions", "pre-sales", "presales", "demo", "client-facing", "stakeholder", "implementation", "forward deployed", "customer success", "consulting"],
+        "Owned requirements & RCA across 5+ customers at Indo-MIM (+15% reliability); partnered with execs on client ROI proposals at Xo Pack",
+    ),
+    (
+        "Product Discovery, Agile & Financial Modeling",
+        ["product manager", "product management", "prd", "agile", "scrum", "jira", "roadmap", "mvp", "financial model", "dcf", "valuation"],
+        "Led AI EdTech MVP in 2-week Jira sprints (100+ user surveys); built 3-statement/DCF models ($10B+ company & Oklo SMR)",
+    ),
+    (
+        "Climate Tech, Sustainability & EV/Mobility",
+        ["climate", "carbon", "sustainability", "decarbonization", "esg", "net zero", "ev ", "electric vehicle", "mobility", "energy", "circular"],
+        "Carbon Credits MRV Platform (Supabase), VAYU Biochar GTM, Vardhan 15+ EV model benchmarking, & SEAP EU 2035 circular roadmap",
+    ),
 ]
 
+_TAG_KEYWORDS: dict[str, list[str]] = {
+    "ai": ["ai ", "ai/", "llm", "generative ai", "agentic", "prompt", "automation"],
+    "solutions": ["solutions", "forward deployed", "pre-sales", "presales", "demo", "client-facing", "implementation", "crm"],
+    "data": ["sql", "python", "data analy", "tableau", "power bi", "looker", "reporting", "excel"],
+    "analytics": ["analytics", "kpi", "metrics", "regression", "forecasting", "bi "],
+    "dashboard": ["dashboard", "visualization", "reporting"],
+    "ops": ["operations", "process optimization", "workflow", "lean", "root cause", "execution"],
+    "supply_chain": ["supply chain", "logistics", "inventory", "procurement", "manufacturing", "production"],
+    "strategy": ["strategy", "market sizing", "tam", "competitive", "benchmarking", "strategic", "roadmap"],
+    "gtm": ["go-to-market", "gtm", "pricing", "commercialization", "growth", "pitch"],
+    "commercial": ["commercial", "roi", "revenue", "proposal", "business case", "margin"],
+    "product": ["product management", "product manager", "agile", "scrum", "jira", "mvp", "backlog", "discovery"],
+    "climate": ["climate", "carbon", "sustainability", "decarbonization", "esg", "net zero", "circular"],
+    "ev": ["ev ", "electric vehicle", "mobility", "battery", "automotive", "fleet"],
+    "energy": ["energy", "clean tech", "cleantech", "renewable", "solar", "grid"],
+    "finance": ["financial model", "dcf", "valuation", "three-statement", "fp&a"],
+    "manufacturing": ["manufacturing", "hardware", "mechanical", "industrial", "factory"],
+}
+
 _EUROPE_TARGET_RE = re.compile(
-    r"\b(spain|madrid|barcelona|netherlands|amsterdam|rotterdam|utrecht|germany|berlin|munich|frankfurt|hamburg|"
-    r"ireland|dublin|cork)\b",
+    r"\b(spain|madrid|barcelona|netherlands|amsterdam|rotterdam|utrecht|germany|berlin|munich|frankfurt|"
+    r"hamburg|ireland|dublin|cork)\b",
     re.I,
 )
 _EUROPE_GENERAL_RE = re.compile(
@@ -99,6 +155,13 @@ _EUROPE_GENERAL_RE = re.compile(
 )
 _INDIA_RE = re.compile(
     r"\b(india|bengaluru|bangalore|mumbai|delhi|ncr|gurgaon|gurugram|hyderabad|pune|chennai|kochi|cochin)\b",
+    re.I,
+)
+_NON_TARGET_GEO_RE = re.compile(
+    r"\b(midwest|northeast|southeast|tola|west\s+coast|east\s+coast|us\s+only|united\s+states|usa|"
+    r"mexico|cdmx|latam|brazil|s[aã]o\s+paulo|japan|tokyo|korea|seoul|australia|sydney|singapore|"
+    r"dubai|uae|mena|middle\s+east|saudi|riyadh|"
+    r"canada|toronto|vancouver|san\s+francisco|new\s+york|boston|austin|seattle|chicago|atlanta)\b",
     re.I,
 )
 
@@ -125,7 +188,7 @@ def classify_personal_track(title: str, desc_plain: str = "") -> str:
         )
     ):
         return "Founder's Assoc & CoS"
-    if _SOLUTIONS_EXCEPTION_RE.search(t):
+    if _HYBRID_TECH_BIZ_TITLE_RE.search(t):
         return "Solutions & Deployment"
     if any(
         k in t
@@ -135,6 +198,7 @@ def classify_personal_track(title: str, desc_plain: str = "") -> str:
             "biz ops",
             "commercial operations",
             "commercial analyst",
+            "commercial planning",
             "revenue operations",
             "revops",
             "strategy & operations",
@@ -142,31 +206,37 @@ def classify_personal_track(title: str, desc_plain: str = "") -> str:
             "operations associate",
             "operations analyst",
             "operations specialist",
-            "operations coordinator",
             "operations manager",
             "supply chain",
             "logistics",
             "procurement",
             "digital transformation",
             "business analyst",
-            "project manager",
+            "strategic program",
             "program manager",
+            "project manager",
             "strategy analyst",
             "strategy associate",
+            "growth operations",
+            "gtm associate",
+            "gtm intern",
+            "founding gtm",
+            "deal operations",
         )
     ):
         return "BizOps, Strategy & Ops"
     if any(
         k in t
         for k in (
-            "product manager",
             "associate product",
+            "junior product",
+            "product manager",
             "product analyst",
             "product operations",
             "product ops",
             "ai product",
-            "prompt engineer",
             "ai operations",
+            "prompt engineer",
             "workflow engineer",
         )
     ):
@@ -180,13 +250,14 @@ def classify_personal_track(title: str, desc_plain: str = "") -> str:
             "analytics",
             "growth analyst",
             "growth associate",
-            "gtm operations",
-            "marketing analyst",
+            "marketing strategist",
             "pricing analyst",
             "financial analyst",
+            "credit analyst",
             "venture analyst",
             "investment analyst",
             "research analyst",
+            "quality analyst",
         )
     ):
         return "Data, Growth & Analytics"
@@ -200,6 +271,7 @@ def classify_personal_track(title: str, desc_plain: str = "") -> str:
             "energy",
             "ev ",
             "mobility",
+            "fleet",
             "mechanical",
             "manufacturing",
             "industrial",
@@ -208,13 +280,10 @@ def classify_personal_track(title: str, desc_plain: str = "") -> str:
         )
     ):
         return "Climate, EV & Industrial"
-    if any(k in t for k in ("founding", "generalist", "operations", "strategy", "analyst", "associate", "intern", "graduate")):
-        # Check description for strong signal
+    if any(k in t for k in ("transformation", "consulting", "strategy", "operations", "gtm")):
         d = (desc_plain or "").lower()
-        if any(k in d for k in ("supply chain", "climate", "sustainability", "carbon")):
+        if any(k in d for k in ("climate", "sustainability", "carbon", "supply chain")):
             return "Climate, EV & Industrial"
-        if any(k in d for k in ("sql", "python", "tableau", "analytics", "dashboard")):
-            return "Data, Growth & Analytics"
         return "BizOps, Strategy & Ops"
     return "Other / General"
 
@@ -232,46 +301,54 @@ def extract_min_years(desc_plain: str) -> int | None:
     return min(found) if found else None
 
 
-def assess_experience_fit(title: str, desc_plain: str = "", team_size: int = 0) -> tuple[str, int, bool]:
-    """Return (experience_flag, score_delta, is_over_leveled)."""
+def assess_experience_fit(title: str, desc_plain: str = "", team_size: int = 0) -> tuple[str, float, bool]:
+    """Return (experience_flag, score_multiplier_or_cap, is_over_leveled)."""
     t = title or ""
     if _SENIOR_TITLE_RE.search(t):
-        return "Senior / Over-Leveled", -45, True
+        return "Senior / Over-Leveled", 1.8, True
     min_yrs = extract_min_years(desc_plain)
     if min_yrs is not None and min_yrs >= 4:
-        return f"Requires {min_yrs}+ Yrs (Over-Leveled)", -40, True
+        return f"Requires {min_yrs}+ Yrs (Over-Leveled)", 2.0, True
     if _EARLY_TITLE_RE.search(t):
-        return "Entry / 0–2 Yrs Match", 16, False
+        return "Entry / 0–2 Yrs Match", 4.8, False
     if min_yrs is not None and min_yrs <= 2:
-        return f"0–{max(2, min_yrs)} Yrs Match", 14, False
+        return f"0–{max(2, min_yrs)} Yrs Match", 4.7, False
     if min_yrs == 3:
         if team_size and team_size <= 25:
-            return "2–3 Yrs (Early Startup Fit)", 4, False
-        return "2–3 Yrs (Stretch Fit)", 2, False
+            return "2–3 Yrs (Early Startup Stretch)", 3.8, False
+        return "2–3 Yrs (Stretch Fit)", 3.5, False
     if _LEAD_TITLE_RE.search(t):
-        if team_size and team_size <= 20:
-            return "Early Lead (Team ≤20)", -4, False
-        return "Lead Role (Usually 4+ Yrs)", -25, True
+        if team_size and team_size <= 15:
+            return "Early Lead (Team ≤15)", 3.4, False
+        return "Lead Role (Usually 4+ Yrs)", 2.1, True
     if any(k in (desc_plain or "").lower() for k in ("master", "mba", "mim", "graduate", "early career", "new grad")):
-        return "Grad / MiM Friendly", 10, False
-    return "Early-Career / Unspecified Yrs", 4, False
+        return "Grad / MiM Friendly", 4.4, False
+    return "Early-Career / Unspecified Yrs", 3.7, False
 
 
-def classify_geo_fit(location: str, geo_scope: str, desc_plain: str = "") -> tuple[str, int]:
-    text = f"{location or ''} {geo_scope or ''}"
+def classify_geo_fit(location: str, geo_scope: str, title: str = "") -> tuple[str, float, bool]:
+    """Return (geo_label, culture_geo_base, is_geo_blocked)."""
+    text = f"{location or ''} {title or ''} {geo_scope or ''}"
     if geo_scope == "US Work Auth Only":
-        return "US Auth Required", -25
+        return "US Auth Required", 1.4, True
     if _EUROPE_TARGET_RE.search(text):
-        return "Europe Target (ES/NL/DE/IE)", 12
+        return "Europe Target (ES/NL/DE/IE)", 4.9, False
     if _EUROPE_GENERAL_RE.search(text) or geo_scope == "EMEA / Europe":
-        return "Europe / UK / EMEA", 9
-    if geo_scope == "Worldwide / Anywhere":
-        return "Worldwide / Anywhere", 10
+        return "Europe / UK / EMEA", 4.5, False
     if _INDIA_RE.search(text) or geo_scope == "India / APAC":
-        return "India / APAC", 9
-    if "remote" in text.lower() and not re.search(r"\b(us|usa|united states|canada|americas)\b", text.lower()):
-        return "Remote (Check Region)", 5
-    return "Other / US Location", -12
+        return "India / APAC", 4.4, False
+    if _NON_TARGET_GEO_RE.search(text):
+        return "US / Non-Target Region", 1.6, True
+    if geo_scope == "Worldwide / Anywhere":
+        return "Worldwide / Anywhere", 4.6, False
+    if "remote" in (location or "").lower():
+        return "Remote (Check Region)", 3.6, False
+    return "Other / US Location", 1.8, True
+
+
+def _parse_salary_k(comp_text: str) -> int:
+    m = re.search(r"(\d+)\s*k", comp_text or "", re.I)
+    return int(m.group(1)) if m else 0
 
 
 def evaluate_role_for_candidate(
@@ -279,128 +356,200 @@ def evaluate_role_for_candidate(
     desc_plain: str = "",
     profile: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Score a startup role against Akarshith's CV, projects, experience level, and geo targets."""
+    """Evaluate a startup role using Career Santi (career-ops) 5-dimension 1.0-5.0 rubric."""
     prof = profile or load_profile()
     title = str(job.get("Role/Title") or "")
-    company = str(job.get("Company") or "")
     one_liner = str(job.get("One-Liner") or "")
     industry = str(job.get("Industry") or "")
     loc = str(job.get("Location") or "")
     geo_scope = str(job.get("Geo Scope") or "")
+    comp_text = str(job.get("Salary / Equity") or "")
     tsize_raw = str(job.get("Team Size") or "")
     tsize = int(tsize_raw) if tsize_raw.isdigit() else 0
 
     combined = f"{title} {one_liner} {industry} {desc_plain}".lower()
-    is_solutions = bool(_SOLUTIONS_EXCEPTION_RE.search(title))
-    is_irrelevant_title = bool(_IRRELEVANT_TITLE_RE.search(title)) and not is_solutions
-    requires_other_lang = bool(_FOREIGN_LANG_REQ_RE.search(title))
+    is_hybrid_biz_tech = bool(_HYBRID_TECH_BIZ_TITLE_RE.search(title))
+    has_hard_blocker = bool(_HARD_BLOCKER_TITLE_RE.search(title)) and not is_hybrid_biz_tech
+    is_admin_low_upside = bool(_ADMIN_NO_STRATEGY_RE.search(title))
+    requires_other_lang = bool(_FOREIGN_LANG_REQ_RE.search(title + " " + loc))
 
     personal_track = classify_personal_track(title, desc_plain)
-    exp_flag, exp_delta, over_leveled = assess_experience_fit(title, desc_plain, tsize)
-    geo_fit, geo_delta = classify_geo_fit(loc, geo_scope, desc_plain)
+    exp_flag, exp_score, over_leveled = assess_experience_fit(title, desc_plain, tsize)
+    geo_fit, geo_base, geo_blocked = classify_geo_fit(loc, geo_scope, title)
 
-    # Track base points (0-42)
-    track_points = {
-        "Founder's Assoc & CoS": 42,
-        "Solutions & Deployment": 40,
-        "BizOps, Strategy & Ops": 40,
-        "Product & AI Ops": 36,
-        "Data, Growth & Analytics": 36,
-        "Climate, EV & Industrial": 38,
-        "Other / General": 10,
-    }.get(personal_track, 10)
+    # --- Dimension 1: CV & Proof-Point Match (1.0 - 5.0) ---
+    matched_evidence: list[str] = []
+    matched_pillars: list[str] = []
+    for pillar_name, keywords, cv_line in _EVIDENCE_PILLARS:
+        hits = sum(1 for kw in keywords if kw in combined)
+        if hits > 0:
+            matched_pillars.append(pillar_name)
+            matched_evidence.append(f"{pillar_name}: {cv_line}")
 
-    # Tag & skill overlap (0-36)
-    matched_tags: dict[str, int] = {}
-    for tag, keywords, weight in _TAG_RULES:
-        if any(kw in combined for kw in keywords):
-            matched_tags[tag] = weight
+    pillar_cnt = len(matched_pillars)
+    raw_cv = 2.0 + min(2.2, pillar_cnt * 0.48)
+    if desc_plain and len(desc_plain) >= 200:
+        # Bonus when full JD text actually substantiates multiple requirements
+        if pillar_cnt >= 4:
+            raw_cv += 0.45
+        elif pillar_cnt <= 1:
+            raw_cv -= 0.5
+    else:
+        # Thin/no JD text shouldn't get 5.0
+        raw_cv = min(raw_cv, 3.8)
 
-    # Cap skill overlap contribution cleanly
-    skill_pts = min(36, sum(matched_tags.values()))
+    # Blend experience level fit into CV match
+    cv_match = min(raw_cv, exp_score) if over_leveled else (raw_cv * 0.65 + exp_score * 0.35)
+    if has_hard_blocker:
+        cv_match = min(cv_match, 1.8)
+    cv_match = round(max(1.0, min(5.0, cv_match)), 2)
 
-    # Startup stage / lean team bonus (0-8)
-    stage_pts = 0
-    if 1 <= tsize <= 30:
-        stage_pts = 8
-    elif 31 <= tsize <= 100:
-        stage_pts = 5
-    elif tsize == 0:
-        stage_pts = 3
+    # --- Dimension 2: North Star Alignment (1.0 - 5.0, from _profile.md) ---
+    north_star_map = {
+        "Founder's Assoc & CoS": 4.9,
+        "BizOps, Strategy & Ops": 4.7,
+        "Solutions & Deployment": 4.6,
+        "Climate, EV & Industrial": 4.5,
+        "Product & AI Ops": 4.4,
+        "Data, Growth & Analytics": 4.0,
+        "Other / General": 1.8,
+    }
+    north_star = north_star_map.get(personal_track, 1.8)
+    if has_hard_blocker:
+        north_star = min(north_star, 1.6)
+    elif is_admin_low_upside:
+        north_star = min(north_star, 2.3)
+    # Extra check: pure SWE in description without business/product strategy
+    if personal_track == "Solutions & Deployment" and "leetcode" in combined and not any(
+        w in combined for w in ("client", "customer", "stakeholder", "roi", "demo", "pre-sales", "presales", "consulting")
+    ):
+        north_star -= 0.9
+    north_star = round(max(1.0, min(5.0, north_star)), 2)
 
-    raw_score = track_points + skill_pts + exp_delta + geo_delta + stage_pts
-    if is_irrelevant_title:
-        raw_score -= 45
+    # --- Dimension 3: Comp & Market (1.0 - 5.0) ---
+    sal_k = _parse_salary_k(comp_text)
+    if sal_k >= 75:
+        comp_score = 4.6
+    elif sal_k >= 45:
+        comp_score = 4.1
+    elif sal_k > 0:
+        comp_score = 3.5
+    elif "Equity" in comp_text:
+        comp_score = 3.4
+    else:
+        comp_score = 3.1
+
+    # --- Dimension 4: Cultural, Stage & Geo Signals (1.0 - 5.0) ---
+    stage_bonus = 0.25 if (1 <= tsize <= 30) else (0.1 if 31 <= tsize <= 80 else -0.15)
+    culture_geo = round(max(1.0, min(5.0, geo_base + stage_bonus)), 2)
+
+    # --- Dimension 5: Red Flags Penalty (0.0 down to -2.5) ---
+    red_flags: list[str] = []
+    penalty = 0.0
+    if has_hard_blocker:
+        red_flags.append("Domain/Function mismatch (Legal/Compliance/Pure-SWE/Field-Sales/HR/Design)")
+        penalty -= 1.5
+    if over_leveled:
+        red_flags.append(exp_flag)
+        penalty -= 1.2
     if requires_other_lang:
-        raw_score -= 38
-    match_score = max(0, min(99, int(round(raw_score))))
+        red_flags.append("Requires non-spoken local language (DE/FR/IT/JP/NL)")
+        penalty -= 1.3
+    if geo_blocked:
+        red_flags.append(f"Geo/Work Auth barrier ({geo_fit})")
+        penalty -= 1.1
+    if is_admin_low_upside:
+        red_flags.append("Administrative/temp cover with limited strategic upside")
+        penalty -= 0.7
 
-    # Pick top 3 projects from Master CV matching the role's tags
-    tag_set = set(matched_tags.keys())
+    weighted = (cv_match * 0.35) + (north_star * 0.25) + (comp_score * 0.15) + (culture_geo * 0.25)
+    global_score = round(max(1.0, min(5.0, weighted + penalty)), 2)
+    match_pct = int(round((global_score / 5.0) * 100))
+
+    # Career-ops Verdict (exact thresholds from modes/_shared.md)
+    if global_score >= 4.5:
+        verdict = "Apply Immediately"
+    elif global_score >= 4.0:
+        verdict = "Good Match"
+    elif global_score >= 3.5:
+        verdict = "Stretch / Decent"
+    else:
+        verdict = "Skip (<3.5)"
+
+    # Block B: Gaps & Mitigation
+    gaps: list[str] = []
+    if "2–3 Yrs" in exp_flag:
+        gaps.append("Stretch years (2–3 yrs asked vs ~1.5 yrs): Mitigate by highlighting Indo-MIM full-time impact (+20% OTD) + IE Consulting/AI Lab delivery.")
+    if personal_track == "Solutions & Deployment" and "python" in combined and "sql" in combined:
+        gaps.append("Technical depth probe: Frame E-Form Vote, AstraZeneca AI Simulator & Xo Pack automated pipelines as production delivery.")
+    if not gaps and pillar_cnt < 3:
+        gaps.append("Limited JD overlap: Emphasize transferable analytical rigor and cross-functional speed.")
+
+    # Block G: Posting Legitimacy (without live Playwright snapshot)
+    legit_signals = 0
+    if len(desc_plain) >= 350:
+        legit_signals += 1
+    if sal_k > 0 or "Equity" in comp_text:
+        legit_signals += 1
+    if any(k in combined for k in ("responsibilities", "requirements", "what you'll do", "about the role", "you will")):
+        legit_signals += 1
+    legitimacy = "High Confidence" if legit_signals >= 2 else "Proceed with Caution"
+
+    # Pick top 3 CV Projects from profile.json
+    matched_tags: set[str] = set()
+    for tag, kws in _TAG_KEYWORDS.items():
+        if any(kw in combined for kw in kws):
+            matched_tags.add(tag)
+
     if personal_track == "Founder's Assoc & CoS":
-        tag_set |= {"strategy", "gtm", "ops"}
+        matched_tags |= {"strategy", "gtm", "ops"}
     elif personal_track == "Solutions & Deployment":
-        tag_set |= {"solutions", "ai", "crm", "data"}
+        matched_tags |= {"solutions", "ai", "crm", "data"}
     elif personal_track == "BizOps, Strategy & Ops":
-        tag_set |= {"ops", "commercial", "strategy"}
+        matched_tags |= {"ops", "commercial", "strategy"}
     elif personal_track == "Product & AI Ops":
-        tag_set |= {"product", "ai", "agile"}
+        matched_tags |= {"product", "ai", "agile"}
     elif personal_track == "Data, Growth & Analytics":
-        tag_set |= {"data", "analytics", "dashboard"}
+        matched_tags |= {"data", "analytics", "dashboard"}
     elif personal_track == "Climate, EV & Industrial":
-        tag_set |= {"climate", "ev", "sustainability"}
+        matched_tags |= {"climate", "ev", "sustainability"}
 
     ranked_projects = sorted(
         prof.get("projects", []),
-        key=lambda p: (sum(1 for tg in p.get("tags", []) if tg in tag_set), len(p.get("tags", []))),
+        key=lambda p: (sum(1 for tg in p.get("tags", []) if tg in matched_tags), len(p.get("tags", []))),
         reverse=True,
     )
     top_projects = [p["name"] for p in ranked_projects[:3]]
 
-    # Build human-readable match reasons
-    reasons: list[str] = []
-    if personal_track != "Other / General":
-        reasons.append(personal_track)
-    if exp_delta >= 10:
-        reasons.append(exp_flag)
-    elif over_leveled:
-        reasons.append(exp_flag)
-    if geo_delta >= 9:
-        reasons.append(geo_fit)
-    top_kws = [t.replace("_", " ").upper() if t in ("ai", "ev", "gtm") else t.replace("_", " ").title() for t in list(matched_tags.keys())[:4]]
-    if top_kws:
-        reasons.append("Skills: " + ", ".join(top_kws))
-
+    # Only surface roles meeting Career Santi >= 3.50 threshold without hard blockers/language barriers
     is_matched = (
-        not is_irrelevant_title
+        not has_hard_blocker
         and not over_leveled
         and not requires_other_lang
+        and not is_admin_low_upside
         and personal_track != "Other / General"
-        and match_score >= 52
+        and global_score >= 3.50
     )
-
-    if is_irrelevant_title:
-        exclude_reason = "Outside Background (Pure Eng/Sales/HR/Design)"
-    elif over_leveled:
-        exclude_reason = exp_flag
-    elif requires_other_lang:
-        exclude_reason = "Requires Non-Spoken Local Language"
-    elif personal_track == "Other / General":
-        exclude_reason = "Non-Target Track"
-    elif match_score < 52:
-        exclude_reason = "Low Overall Fit"
-    else:
-        exclude_reason = ""
 
     return {
         "Personal Track": personal_track,
-        "Match Score": match_score,
+        "Santi Score": global_score,
+        "Match Score": match_pct,
+        "Verdict": verdict,
+        "CV Match": cv_match,
+        "North Star": north_star,
+        "Comp Score": comp_score,
+        "Culture Geo": culture_geo,
+        "Red Flags": "; ".join(red_flags) if red_flags else "None",
+        "Legitimacy": legitimacy,
         "Experience Fit": exp_flag,
         "Geo Fit": geo_fit,
-        "Matched Skills": ", ".join(top_kws) if top_kws else "General Strategy / Ops",
+        "Matched Skills": ", ".join(matched_pillars[:3]) if matched_pillars else personal_track,
+        "Matched Evidence": " | ".join(matched_evidence[:4]),
+        "Gaps Mitigation": " | ".join(gaps) if gaps else "No major gaps detected",
         "Matched Projects": " | ".join(top_projects),
-        "Match Reasons": " • ".join(reasons[:4]),
+        "Match Reasons": f"{global_score}/5 ({verdict}) • CV {cv_match} • NS {north_star} • {geo_fit}",
         "is_matched": is_matched,
-        "exclude_reason": exclude_reason,
+        "exclude_reason": "; ".join(red_flags) if not is_matched else "",
         "company_one_liner": one_liner,
     }
