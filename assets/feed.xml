@@ -3,448 +3,357 @@
   <channel>
     <title>Akarshith's Startup Role Radar — Career Santi Scored</title>
     <link>https://akarshith16.github.io/job-applications/</link>
-    <description>Auto-updated startup roles matched to B.E. Mechanical + IE MiM (BizOps, Solutions, Product, Analytics, Climate).</description>
-    <lastBuildDate>Wed, 02 Dec 2026 01:07:34 +0000</lastBuildDate>
+    <description>Auto-updated startup roles scored with Career Santi 5-dimension rubric (>=3.5/5).</description>
+    <lastBuildDate>Wed, 02 Dec 2026 02:12:21 +0000</lastBuildDate>
     <item>
-      <title>[99% Fit • Pleo] Fraud Analyst</title>
-      <link>https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f</link>
-      <guid isPermaLink="false">Pleo::Fraud Analyst::https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f</guid>
-      <description>Track: Data, Growth &amp; Analytics | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (United Kingdom) | Team: 95 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • N26] Compliance and Prevention Associate (Complaints Management)</title>
-      <link>https://n26.com/en-eu/careers/positions/8161390?gh_jid=8161390</link>
-      <guid isPermaLink="false">N26::Compliance and Prevention Associate (Complaints Management)::https://n26.com/en-eu/careers/positions/8161390?gh_jid=8161390</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Berlin) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | Gibbon Marketing – Strategy Evaluation &amp; Validation | SEAP – Circular Transformation Strategy</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Strategy &amp; Operations Working Student</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8046316003?gh_jid=8046316003</link>
-      <guid isPermaLink="false">Celonis::Strategy &amp; Operations Working Student::https://job-boards.greenhouse.io/celonis/jobs/8046316003?gh_jid=8046316003</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Munich, Germany) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | E-Form Vote – Global Platform Engineer (Freelance) | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • SumUp] Junior Credit Management Analyst w/ German</title>
-      <link>https://sumup.com/careers/positions/8899634002?gh_jid=8899634002</link>
-      <guid isPermaLink="false">SumUp::Junior Credit Management Analyst w/ German::https://sumup.com/careers/positions/8899634002?gh_jid=8899634002</guid>
-      <description>Track: Data, Growth &amp; Analytics | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Barcelona, Barcelona, Spain) | Team: 95 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | John Deere – Supply Chain &amp; Operations Analysis | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab)</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Monzo] Anaplan Support Analyst</title>
-      <link>https://job-boards.greenhouse.io/monzo/jobs/8143930</link>
-      <guid isPermaLink="false">Monzo::Anaplan Support Analyst::https://job-boards.greenhouse.io/monzo/jobs/8143930</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (Cardiff, London or Remote (UK)) | Team: 95 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | SEAP – Circular Transformation Strategy</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Samsara] Implementation Consultant</title>
-      <link>https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004</link>
-      <guid isPermaLink="false">Samsara::Implementation Consultant::https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004</guid>
-      <description>Track: Solutions &amp; Deployment | Exp: 0–2 Yrs Match | Geo: Worldwide / Anywhere (Remote - Calgary; Remote - Canada; Remote - Edmonton; Remote - Montreal; Remote - Toronto; Remote - Vancouver) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | AstraZeneca Spain – AI Clinical Simulator &amp; CRM Integration</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • incident.io] Founders Associate (Product)</title>
+      <title>[4.63/5 • incident.io] Founders Associate (Product)</title>
       <link>https://jobs.ashbyhq.com/incident/5f72d65f-e474-44b4-b9ee-36b24ac3e80d</link>
       <guid isPermaLink="false">incident.io::Founders Associate (Product)::https://jobs.ashbyhq.com/incident/5f72d65f-e474-44b4-b9ee-36b24ac3e80d</guid>
-      <description>Track: Founder's Assoc &amp; CoS | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (London) | Team: 75 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | AI EdTech Workload Management Platform | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
+      <description>Verdict: Apply Immediately | Track: Founder's Assoc &amp; CoS | CV 4.7/5 • NS 4.9/5 | Geo: Europe / UK / EMEA (London)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
-      <title>[99% Fit • Celonis] Applied Value Engineer - AI and Pre-Sales Consultant</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8067893003?gh_jid=8067893003</link>
-      <guid isPermaLink="false">Celonis::Applied Value Engineer - AI and Pre-Sales Consultant::https://job-boards.greenhouse.io/celonis/jobs/8067893003?gh_jid=8067893003</guid>
-      <description>Track: Solutions &amp; Deployment | Exp: Grad / MiM Friendly | Geo: Europe / UK / EMEA (London, United Kingdom) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | E-Form Vote – Global Platform Engineer (Freelance) | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
+      <title>[4.6/5 • Legora (Leya)] GTM Associate - Munich</title>
+      <link>https://jobs.ashbyhq.com/legora/fe1faac6-5252-40b0-bb5f-35ef11c08af6</link>
+      <guid isPermaLink="false">Legora (Leya)::GTM Associate - Munich::https://jobs.ashbyhq.com/legora/fe1faac6-5252-40b0-bb5f-35ef11c08af6</guid>
+      <description>Verdict: Apply Immediately | Track: BizOps, Strategy &amp; Ops | CV 4.7/5 • NS 4.7/5 | Geo: Europe Target (ES/NL/DE/IE) (Munich)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
-      <title>[99% Fit • Celonis] Associate AI and Data Consultant - Galaxy Graduate Program</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8209081003?gh_jid=8209081003</link>
-      <guid isPermaLink="false">Celonis::Associate AI and Data Consultant - Galaxy Graduate Program::https://job-boards.greenhouse.io/celonis/jobs/8209081003?gh_jid=8209081003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Munich, Germany) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
+      <title>[4.53/5 • Modal Labs] Revenue Operations</title>
+      <link>https://jobs.ashbyhq.com/modal/21227978-6373-480f-a700-53cad135d8c4</link>
+      <guid isPermaLink="false">Modal Labs::Revenue Operations::https://jobs.ashbyhq.com/modal/21227978-6373-480f-a700-53cad135d8c4</guid>
+      <description>Verdict: Apply Immediately | Track: BizOps, Strategy &amp; Ops | CV 4.32/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (London)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
-      <title>[99% Fit • Celonis] Associate (AI) Solution Consultant</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/7784391003?gh_jid=7784391003</link>
-      <guid isPermaLink="false">Celonis::Associate (AI) Solution Consultant::https://job-boards.greenhouse.io/celonis/jobs/7784391003?gh_jid=7784391003</guid>
-      <description>Track: Solutions &amp; Deployment | Exp: Entry / 0–2 Yrs Match | Geo: India / APAC (Bangalore, India) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | John Deere – Supply Chain &amp; Operations Analysis | AstraZeneca Spain – AI Clinical Simulator &amp; CRM Integration</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
+      <title>[4.53/5 • Modal Labs] Revenue Operations</title>
+      <link>https://jobs.ashbyhq.com/modal/071da781-5891-4db4-8a71-0e5f86f2b46f</link>
+      <guid isPermaLink="false">Modal Labs::Revenue Operations::https://jobs.ashbyhq.com/modal/071da781-5891-4db4-8a71-0e5f86f2b46f</guid>
+      <description>Verdict: Apply Immediately | Track: BizOps, Strategy &amp; Ops | CV 4.32/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (Stockholm)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
-      <title>[99% Fit • Celonis] Associate (AI) Solution Consultant - Orbit Program</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8216843003?gh_jid=8216843003</link>
-      <guid isPermaLink="false">Celonis::Associate (AI) Solution Consultant - Orbit Program::https://job-boards.greenhouse.io/celonis/jobs/8216843003?gh_jid=8216843003</guid>
-      <description>Track: Solutions &amp; Deployment | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Munich, Germany) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | John Deere – Supply Chain &amp; Operations Analysis | AstraZeneca Spain – AI Clinical Simulator &amp; CRM Integration</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Associate (AI) Solution Consultant - Orbit Program</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8199108003?gh_jid=8199108003</link>
-      <guid isPermaLink="false">Celonis::Associate (AI) Solution Consultant - Orbit Program::https://job-boards.greenhouse.io/celonis/jobs/8199108003?gh_jid=8199108003</guid>
-      <description>Track: Solutions &amp; Deployment | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Madrid, Spain) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | John Deere – Supply Chain &amp; Operations Analysis | AstraZeneca Spain – AI Clinical Simulator &amp; CRM Integration</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Associate Applied (AI) Value Engineer (APAC) - Orbit Program</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/7995509003?gh_jid=7995509003</link>
-      <guid isPermaLink="false">Celonis::Associate Applied (AI) Value Engineer (APAC) - Orbit Program::https://job-boards.greenhouse.io/celonis/jobs/7995509003?gh_jid=7995509003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Madrid, Spain) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Associate Deployment Engineer - Galaxy Graduate Program</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/7627719003?gh_jid=7627719003</link>
-      <guid isPermaLink="false">Celonis::Associate Deployment Engineer - Galaxy Graduate Program::https://job-boards.greenhouse.io/celonis/jobs/7627719003?gh_jid=7627719003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Munich, Germany) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Associate Technology Consultant - Galaxy Graduate Program</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8203121003?gh_jid=8203121003</link>
-      <guid isPermaLink="false">Celonis::Associate Technology Consultant - Galaxy Graduate Program::https://job-boards.greenhouse.io/celonis/jobs/8203121003?gh_jid=8203121003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: India / APAC (Bangalore, India) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Associate Technology Consultant - Galaxy Graduate Program</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8209080003?gh_jid=8209080003</link>
-      <guid isPermaLink="false">Celonis::Associate Technology Consultant - Galaxy Graduate Program::https://job-boards.greenhouse.io/celonis/jobs/8209080003?gh_jid=8209080003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Munich, Germany) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Intern AI &amp; Management Consulting (Value Engineering)</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003</link>
-      <guid isPermaLink="false">Celonis::Intern AI &amp; Management Consulting (Value Engineering)::https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (Paris, France) | Team: 95 | Matched Projects: Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab)</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Intern AI Solutions &amp; Value Engineering (Agentic Customer Journey)</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003</link>
-      <guid isPermaLink="false">Celonis::Intern AI Solutions &amp; Value Engineering (Agentic Customer Journey)::https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003</guid>
-      <description>Track: Solutions &amp; Deployment | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Madrid, Spain) | Team: 95 | Matched Projects: John Deere – Supply Chain &amp; Operations Analysis | AstraZeneca Spain – AI Clinical Simulator &amp; CRM Integration | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab)</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Intern CCO Enablement &amp; Programs</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8078124003?gh_jid=8078124003</link>
-      <guid isPermaLink="false">Celonis::Intern CCO Enablement &amp; Programs::https://job-boards.greenhouse.io/celonis/jobs/8078124003?gh_jid=8078124003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Madrid, Spain) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Intern Demo Experience &amp; Applied AI</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003</link>
-      <guid isPermaLink="false">Celonis::Intern Demo Experience &amp; Applied AI::https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Madrid, Spain) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | SEAP – Circular Transformation Strategy</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Intern Strategic Program Management</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8156996003?gh_jid=8156996003</link>
-      <guid isPermaLink="false">Celonis::Intern Strategic Program Management::https://job-boards.greenhouse.io/celonis/jobs/8156996003?gh_jid=8156996003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Madrid, Spain) | Team: 95 | Matched Projects: Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | E-Form Vote – Global Platform Engineer (Freelance)</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Intern Strategic Program Management</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003</link>
-      <guid isPermaLink="false">Celonis::Intern Strategic Program Management::https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Munich, Germany) | Team: 95 | Matched Projects: Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | E-Form Vote – Global Platform Engineer (Freelance)</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Celonis] Intern Technology &amp; Management Consulting (Value Engineering)</title>
-      <link>https://job-boards.greenhouse.io/celonis/jobs/7962340003?gh_jid=7962340003</link>
-      <guid isPermaLink="false">Celonis::Intern Technology &amp; Management Consulting (Value Engineering)::https://job-boards.greenhouse.io/celonis/jobs/7962340003?gh_jid=7962340003</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (Paris, France) | Team: 95 | Matched Projects: Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab)</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Monzo] Credit Analyst</title>
-      <link>https://job-boards.greenhouse.io/monzo/jobs/8098919</link>
-      <guid isPermaLink="false">Monzo::Credit Analyst::https://job-boards.greenhouse.io/monzo/jobs/8098919</guid>
-      <description>Track: Data, Growth &amp; Analytics | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (London; Remote (UK)) | Team: 95 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Samsara] Sales Engineer, Mid Market - Northeast</title>
-      <link>https://www.samsara.com/company/careers/roles/7848428?gh_jid=7848428</link>
-      <guid isPermaLink="false">Samsara::Sales Engineer, Mid Market - Northeast::https://www.samsara.com/company/careers/roles/7848428?gh_jid=7848428</guid>
-      <description>Track: Solutions &amp; Deployment | Exp: 0–2 Yrs Match | Geo: Worldwide / Anywhere (Remote - MA; Remote - NJ; Remote - NY; Remote - PA) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | E-Form Vote – Global Platform Engineer (Freelance) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Samsara] Sales Engineer - Mid Market - Southeast</title>
-      <link>https://www.samsara.com/company/careers/roles/8148274?gh_jid=8148274</link>
-      <guid isPermaLink="false">Samsara::Sales Engineer - Mid Market - Southeast::https://www.samsara.com/company/careers/roles/8148274?gh_jid=8148274</guid>
-      <description>Track: Solutions &amp; Deployment | Exp: 0–2 Yrs Match | Geo: Worldwide / Anywhere (Remote - FL; Remote - GA; Remote - NC) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | E-Form Vote – Global Platform Engineer (Freelance) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Samsara] Sales Engineer, Mid Market - TOLA</title>
-      <link>https://www.samsara.com/company/careers/roles/7848459?gh_jid=7848459</link>
-      <guid isPermaLink="false">Samsara::Sales Engineer, Mid Market - TOLA::https://www.samsara.com/company/careers/roles/7848459?gh_jid=7848459</guid>
-      <description>Track: Solutions &amp; Deployment | Exp: 0–2 Yrs Match | Geo: Worldwide / Anywhere (Remote - OK; Remote - TX) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | E-Form Vote – Global Platform Engineer (Freelance) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Samsara] Sales Engineer - Mid Market - West</title>
-      <link>https://www.samsara.com/company/careers/roles/8148328?gh_jid=8148328</link>
-      <guid isPermaLink="false">Samsara::Sales Engineer - Mid Market - West::https://www.samsara.com/company/careers/roles/8148328?gh_jid=8148328</guid>
-      <description>Track: Solutions &amp; Deployment | Exp: 0–2 Yrs Match | Geo: Worldwide / Anywhere (Remote - AZ; Remote - CO; Remote - NM; Remote - NV; Remote - OR; Remote - UT) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | E-Form Vote – Global Platform Engineer (Freelance) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Vercel] GRC Analyst</title>
-      <link>https://job-boards.greenhouse.io/vercel/jobs/6102654004</link>
-      <guid isPermaLink="false">Vercel::GRC Analyst::https://job-boards.greenhouse.io/vercel/jobs/6102654004</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (Hybrid - San Francisco, New York City, London) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | John Deere – Supply Chain &amp; Operations Analysis | SEAP – Circular Transformation Strategy</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Harvey] Associate Commercial Counsel</title>
-      <link>https://jobs.ashbyhq.com/harvey/95d7c087-8283-4e17-937d-2ee363ec95ef</link>
-      <guid isPermaLink="false">Harvey::Associate Commercial Counsel::https://jobs.ashbyhq.com/harvey/95d7c087-8283-4e17-937d-2ee363ec95ef</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Munich) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | AI EdTech Workload Management Platform</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Wayflyer] Graduate Credit Analyst</title>
-      <link>https://jobs.ashbyhq.com/wayflyer/39556af7-07f0-40ac-9d1b-ca141beace27</link>
-      <guid isPermaLink="false">Wayflyer::Graduate Credit Analyst::https://jobs.ashbyhq.com/wayflyer/39556af7-07f0-40ac-9d1b-ca141beace27</guid>
-      <description>Track: Data, Growth &amp; Analytics | Exp: Entry / 0–2 Yrs Match | Geo: Worldwide / Anywhere (Charlotte, North Carolina) | Team: 90 | Matched Projects: John Deere – Supply Chain &amp; Operations Analysis | E-Form Vote – Global Platform Engineer (Freelance) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • N26] Data Analyst - Investments</title>
-      <link>https://n26.com/en-eu/careers/positions/8203962?gh_jid=8203962</link>
-      <guid isPermaLink="false">N26::Data Analyst - Investments::https://n26.com/en-eu/careers/positions/8203962?gh_jid=8203962</guid>
-      <description>Track: Data, Growth &amp; Analytics | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Barcelona ) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | E-Form Vote – Global Platform Engineer (Freelance) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Flexport] Global Operations Associate, Ocean</title>
-      <link>https://job-boards.greenhouse.io/flexport/jobs/8355885</link>
-      <guid isPermaLink="false">Flexport::Global Operations Associate, Ocean::https://job-boards.greenhouse.io/flexport/jobs/8355885</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (Milan, Italy) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | John Deere – Supply Chain &amp; Operations Analysis | Gibbon Marketing – Strategy Evaluation &amp; Validation</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Flexport] Global Operations Associate - Ocean Freight</title>
-      <link>https://job-boards.greenhouse.io/flexport/jobs/8195554</link>
-      <guid isPermaLink="false">Flexport::Global Operations Associate - Ocean Freight::https://job-boards.greenhouse.io/flexport/jobs/8195554</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (København, Capital Region of Denmark, Denmark) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | E-Form Vote – Global Platform Engineer (Freelance) | John Deere – Supply Chain &amp; Operations Analysis</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Flexport] Global Operations Associate</title>
-      <link>https://job-boards.greenhouse.io/flexport/jobs/8207775</link>
-      <guid isPermaLink="false">Flexport::Global Operations Associate::https://job-boards.greenhouse.io/flexport/jobs/8207775</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (Antwerpen, Belgium) | Team: 95 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | John Deere – Supply Chain &amp; Operations Analysis</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Samsara] Digital Transformation Consultant (ISM/ESM)</title>
-      <link>https://www.samsara.com/company/careers/roles/8259091?gh_jid=8259091</link>
-      <guid isPermaLink="false">Samsara::Digital Transformation Consultant (ISM/ESM)::https://www.samsara.com/company/careers/roles/8259091?gh_jid=8259091</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Grad / MiM Friendly | Geo: Worldwide / Anywhere (Remote - Mexico) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | SEAP – Circular Transformation Strategy | Stier Racing Team – Brakes Lead &amp; Sponsorship Manager</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Samsara] Collections Analyst I</title>
-      <link>https://www.samsara.com/company/careers/roles/8357610?gh_jid=8357610</link>
-      <guid isPermaLink="false">Samsara::Collections Analyst I::https://www.samsara.com/company/careers/roles/8357610?gh_jid=8357610</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Worldwide / Anywhere (Remote - Mexico) | Team: 95 | Matched Projects: Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Reonic] Go-to-Market AI &amp; Data Intern (AI x Greentech) (m/f/d)</title>
-      <link>https://jobs.ashbyhq.com/reonic/79d56c30-6b6f-4f1d-9370-2873e2db8b9b</link>
-      <guid isPermaLink="false">Reonic::Go-to-Market AI &amp; Data Intern (AI x Greentech) (m/f/d)::https://jobs.ashbyhq.com/reonic/79d56c30-6b6f-4f1d-9370-2873e2db8b9b</guid>
-      <description>Track: Data, Growth &amp; Analytics | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Berlin) | Team: 25 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Wayflyer] Credit Intern</title>
-      <link>https://jobs.ashbyhq.com/wayflyer/0cf09ee7-ba97-42f3-baf0-bebd89400b37</link>
-      <guid isPermaLink="false">Wayflyer::Credit Intern::https://jobs.ashbyhq.com/wayflyer/0cf09ee7-ba97-42f3-baf0-bebd89400b37</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Worldwide / Anywhere (Charlotte, North Carolina) | Team: 90 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | John Deere – Supply Chain &amp; Operations Analysis | Gibbon Marketing – Strategy Evaluation &amp; Validation</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Pleo] GTM Enablement Associate</title>
-      <link>https://jobs.ashbyhq.com/pleo/288ae3a8-269f-49f7-abd3-462a1e3485f6</link>
-      <guid isPermaLink="false">Pleo::GTM Enablement Associate::https://jobs.ashbyhq.com/pleo/288ae3a8-269f-49f7-abd3-462a1e3485f6</guid>
-      <description>Track: Data, Growth &amp; Analytics | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (Lisbon) | Team: 95 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | Gibbon Marketing – Strategy Evaluation &amp; Validation</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Watershed] Operations specialist, decarbonization solutions</title>
-      <link>https://jobs.ashbyhq.com/Watershed/0c6b2cc6-dcf6-450d-93a3-db3d47e33c28</link>
-      <guid isPermaLink="false">Watershed::Operations specialist, decarbonization solutions::https://jobs.ashbyhq.com/Watershed/0c6b2cc6-dcf6-450d-93a3-db3d47e33c28</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: 0–2 Yrs Match | Geo: Worldwide / Anywhere (Mexico City) | Team: 95 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Flexport] Air Pricing Associate</title>
-      <link>https://job-boards.greenhouse.io/flexport/jobs/8245833</link>
-      <guid isPermaLink="false">Flexport::Air Pricing Associate::https://job-boards.greenhouse.io/flexport/jobs/8245833</guid>
-      <description>Track: Climate, EV &amp; Industrial | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (Paris, France) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Flexport] Global Operations Associate</title>
-      <link>https://job-boards.greenhouse.io/flexport/jobs/8378837</link>
-      <guid isPermaLink="false">Flexport::Global Operations Associate::https://job-boards.greenhouse.io/flexport/jobs/8378837</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Amsterdam, Netherlands) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | E-Form Vote – Global Platform Engineer (Freelance) | John Deere – Supply Chain &amp; Operations Analysis</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • BlaBlaCar] Strategy &amp; Business Analyst</title>
-      <link>https://jobs.lever.co/blablacar/e239510e-b6fc-4992-a302-e7e30eaa6373</link>
-      <guid isPermaLink="false">BlaBlaCar::Strategy &amp; Business Analyst::https://jobs.lever.co/blablacar/e239510e-b6fc-4992-a302-e7e30eaa6373</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (Paris, France) | Team: 95 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[99% Fit • Reonic] Founders Associate Talent &amp; Scaling (AI x Greentech) (m/f/d)</title>
+      <title>[4.52/5 • Reonic] Founders Associate Talent &amp; Scaling (AI x Greentech) (m/f/d)</title>
       <link>https://jobs.ashbyhq.com/reonic/fdf93229-1283-4cfc-aa7f-fd3ea3970c33</link>
       <guid isPermaLink="false">Reonic::Founders Associate Talent &amp; Scaling (AI x Greentech) (m/f/d)::https://jobs.ashbyhq.com/reonic/fdf93229-1283-4cfc-aa7f-fd3ea3970c33</guid>
-      <description>Track: Founder's Assoc &amp; CoS | Exp: Entry / 0–2 Yrs Match | Geo: Europe Target (ES/NL/DE/IE) (Berlin) | Team: 25 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | MediaMax Marketing Mix Modeling – ROI &amp; Budget Optimization | VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
+      <description>Verdict: Apply Immediately | Track: Founder's Assoc &amp; CoS | CV 4.52/5 • NS 4.9/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
-      <title>[99% Fit • Multiverse] Internal Communications Manager</title>
-      <link>https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802</link>
-      <guid isPermaLink="false">Multiverse::Internal Communications Manager::https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Grad / MiM Friendly | Geo: Europe / UK / EMEA (London) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | Gibbon Marketing – Strategy Evaluation &amp; Validation | SEAP – Circular Transformation Strategy</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
+      <title>[4.52/5 • Aries Global] Founder's Associate</title>
+      <link>https://jobs.ashbyhq.com/ariesglobal/d348fcee-7199-4917-97e3-47cf8d5e576a</link>
+      <guid isPermaLink="false">Aries Global::Founder's Associate::https://jobs.ashbyhq.com/ariesglobal/d348fcee-7199-4917-97e3-47cf8d5e576a</guid>
+      <description>Verdict: Apply Immediately | Track: Founder's Assoc &amp; CoS | CV 4.7/5 • NS 4.9/5 | Geo: Europe / UK / EMEA (London )</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
-      <title>[99% Fit • Harvey] Associate Legal Engineer</title>
-      <link>https://jobs.ashbyhq.com/harvey/4d3751fa-6080-431c-a431-6ac85ce713a8</link>
-      <guid isPermaLink="false">Harvey::Associate Legal Engineer::https://jobs.ashbyhq.com/harvey/4d3751fa-6080-431c-a431-6ac85ce713a8</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Worldwide / Anywhere (Sydney) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | John Deere – Supply Chain &amp; Operations Analysis | Gibbon Marketing – Strategy Evaluation &amp; Validation</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
+      <title>[4.52/5 • Comena] Founder's Associate Intern</title>
+      <link>https://jobs.ashbyhq.com/comena/1a73a06e-f9fc-451a-ac63-e148982008e7</link>
+      <guid isPermaLink="false">Comena::Founder's Associate Intern::https://jobs.ashbyhq.com/comena/1a73a06e-f9fc-451a-ac63-e148982008e7</guid>
+      <description>Verdict: Apply Immediately | Track: Founder's Assoc &amp; CoS | CV 4.52/5 • NS 4.9/5 | Geo: Europe Target (ES/NL/DE/IE) (Munich)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.52/5 • Comena] Founder's Associate</title>
+      <link>https://jobs.ashbyhq.com/comena/fcba4825-dc4f-431a-8831-c4bcd0cad7b6</link>
+      <guid isPermaLink="false">Comena::Founder's Associate::https://jobs.ashbyhq.com/comena/fcba4825-dc4f-431a-8831-c4bcd0cad7b6</guid>
+      <description>Verdict: Apply Immediately | Track: Founder's Assoc &amp; CoS | CV 4.52/5 • NS 4.9/5 | Geo: Europe Target (ES/NL/DE/IE) (Munich)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.52/5 • Enpal] Founder's Associate (w/m/d)</title>
+      <link>https://jobs.ashbyhq.com/enpal/a314b487-691b-4c0f-a65e-f63f42493f21</link>
+      <guid isPermaLink="false">Enpal::Founder's Associate (w/m/d)::https://jobs.ashbyhq.com/enpal/a314b487-691b-4c0f-a65e-f63f42493f21</guid>
+      <description>Verdict: Apply Immediately | Track: Founder's Assoc &amp; CoS | CV 4.7/5 • NS 4.9/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.5/5 • Flai] Implementation Manager, Sales CRM</title>
+      <link>https://jobs.ashbyhq.com/flai/62b8afb0-67c6-434c-beca-266771aaaa67</link>
+      <guid isPermaLink="false">Flai::Implementation Manager, Sales CRM::https://jobs.ashbyhq.com/flai/62b8afb0-67c6-434c-beca-266771aaaa67</guid>
+      <description>Verdict: Apply Immediately | Track: Solutions &amp; Deployment | CV 4.14/5 • NS 4.6/5 | Geo: Worldwide / Anywhere (Remote)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.5/5 • Dust] Technical Solutions Engineer, Pre-Sales (UK)</title>
+      <link>https://jobs.ashbyhq.com/dust/49b81a40-0209-4e99-bca4-713920a87d37</link>
+      <guid isPermaLink="false">Dust::Technical Solutions Engineer, Pre-Sales (UK)::https://jobs.ashbyhq.com/dust/49b81a40-0209-4e99-bca4-713920a87d37</guid>
+      <description>Verdict: Apply Immediately | Track: Solutions &amp; Deployment | CV 4.32/5 • NS 4.6/5 | Geo: Europe / UK / EMEA (London)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.49/5 • Reonic] GTM Academy (AI x Greentech) (m/f/d)</title>
+      <link>https://jobs.ashbyhq.com/reonic/78e83c41-6046-4826-9024-0f3ee48875da</link>
+      <guid isPermaLink="false">Reonic::GTM Academy (AI x Greentech) (m/f/d)::https://jobs.ashbyhq.com/reonic/78e83c41-6046-4826-9024-0f3ee48875da</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.56/5 • NS 4.7/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.48/5 • n8n] Lead Deployment Strategist - EMEA</title>
+      <link>https://jobs.ashbyhq.com/n8n/b3d7abe0-8766-4a75-9018-2f38cabe01c0</link>
+      <guid isPermaLink="false">n8n::Lead Deployment Strategist - EMEA::https://jobs.ashbyhq.com/n8n/b3d7abe0-8766-4a75-9018-2f38cabe01c0</guid>
+      <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 4.67/5 • NS 4.6/5 | Geo: Europe Target (ES/NL/DE/IE) (Germany)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.47/5 • Enpal] Inhouse Consulting Internship (w/m/d)</title>
+      <link>https://jobs.ashbyhq.com/enpal/957f224f-cef5-48cd-887c-0e2d2d822435</link>
+      <guid isPermaLink="false">Enpal::Inhouse Consulting Internship (w/m/d)::https://jobs.ashbyhq.com/enpal/957f224f-cef5-48cd-887c-0e2d2d822435</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.7/5 • NS 4.7/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.45/5 • Reonic] Growth Product Manager - UK (AI x Greentech) (m/f/d)</title>
+      <link>https://jobs.ashbyhq.com/reonic/451974a6-bd7f-4fff-a2b0-5da1d6d1eb97</link>
+      <guid isPermaLink="false">Reonic::Growth Product Manager - UK (AI x Greentech) (m/f/d)::https://jobs.ashbyhq.com/reonic/451974a6-bd7f-4fff-a2b0-5da1d6d1eb97</guid>
+      <description>Verdict: Good Match | Track: Product &amp; AI Ops | CV 4.67/5 • NS 4.4/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.45/5 • Dust] RevOps</title>
+      <link>https://jobs.ashbyhq.com/dust/35d21c5b-907d-4be4-a7fb-6e7bf85d4dbc</link>
+      <guid isPermaLink="false">Dust::RevOps::https://jobs.ashbyhq.com/dust/35d21c5b-907d-4be4-a7fb-6e7bf85d4dbc</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.32/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (Paris)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.42/5 • Enpal] Intern Credit Operations &amp; Automation (f/m/x)</title>
+      <link>https://jobs.ashbyhq.com/enpal/183b8d4a-58d6-49dd-bb3a-782f82a6f279</link>
+      <guid isPermaLink="false">Enpal::Intern Credit Operations &amp; Automation (f/m/x)::https://jobs.ashbyhq.com/enpal/183b8d4a-58d6-49dd-bb3a-782f82a6f279</guid>
+      <description>Verdict: Good Match | Track: Climate, EV &amp; Industrial | CV 4.7/5 • NS 4.5/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.42/5 • Enpal] Associate Venture Development – Commercial Product Energy (w/m/d)</title>
+      <link>https://jobs.ashbyhq.com/enpal/ac1490bc-982b-4df6-9841-ad680b6536d0</link>
+      <guid isPermaLink="false">Enpal::Associate Venture Development – Commercial Product Energy (w/m/d)::https://jobs.ashbyhq.com/enpal/ac1490bc-982b-4df6-9841-ad680b6536d0</guid>
+      <description>Verdict: Good Match | Track: Climate, EV &amp; Industrial | CV 4.7/5 • NS 4.5/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.41/5 • Enpal] Business Operations Associate (m/f/d)</title>
+      <link>https://jobs.ashbyhq.com/enpal/7e8db127-eff4-4491-8a26-00185f4ba1dc</link>
+      <guid isPermaLink="false">Enpal::Business Operations Associate (m/f/d)::https://jobs.ashbyhq.com/enpal/7e8db127-eff4-4491-8a26-00185f4ba1dc</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.52/5 • NS 4.7/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.41/5 • Enpal] Junior Sales Operations Manager (w/m/d)</title>
+      <link>https://jobs.ashbyhq.com/enpal/764926a9-5f71-4e37-a5b7-fcfc09041aba</link>
+      <guid isPermaLink="false">Enpal::Junior Sales Operations Manager (w/m/d)::https://jobs.ashbyhq.com/enpal/764926a9-5f71-4e37-a5b7-fcfc09041aba</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.52/5 • NS 4.7/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.41/5 • Enpal] Junior Operations Specialist (w/m/d)</title>
+      <link>https://jobs.ashbyhq.com/enpal/376045d8-d08c-400a-a3ed-c942035eeda5</link>
+      <guid isPermaLink="false">Enpal::Junior Operations Specialist (w/m/d)::https://jobs.ashbyhq.com/enpal/376045d8-d08c-400a-a3ed-c942035eeda5</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.52/5 • NS 4.7/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.37/5 • Pleo] GTM Enablement Associate</title>
+      <link>https://jobs.ashbyhq.com/pleo/288ae3a8-269f-49f7-abd3-462a1e3485f6</link>
+      <guid isPermaLink="false">Pleo::GTM Enablement Associate::https://jobs.ashbyhq.com/pleo/288ae3a8-269f-49f7-abd3-462a1e3485f6</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.7/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (Lisbon)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.37/5 • Enpal] Sales Operations &amp; Pricing Intern</title>
+      <link>https://jobs.ashbyhq.com/enpal/ac25e91c-5050-4f43-ac73-e2da942b1df0</link>
+      <guid isPermaLink="false">Enpal::Sales Operations &amp; Pricing Intern::https://jobs.ashbyhq.com/enpal/ac25e91c-5050-4f43-ac73-e2da942b1df0</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.7/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (Milan)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.37/5 • Enpal] Revenue Operations Analyst</title>
+      <link>https://jobs.ashbyhq.com/enpal/52b330a1-a78d-4c06-a9c6-99b9351ffe12</link>
+      <guid isPermaLink="false">Enpal::Revenue Operations Analyst::https://jobs.ashbyhq.com/enpal/52b330a1-a78d-4c06-a9c6-99b9351ffe12</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.7/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (Milan)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.37/5 • Enpal] Business Development Operations Intern</title>
+      <link>https://jobs.ashbyhq.com/enpal/fefe77a4-03ca-4b32-b972-da9a7504c965</link>
+      <guid isPermaLink="false">Enpal::Business Development Operations Intern::https://jobs.ashbyhq.com/enpal/fefe77a4-03ca-4b32-b972-da9a7504c965</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.7/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (Milan)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.36/5 • n8n] GTM Engineer</title>
+      <link>https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d</link>
+      <guid isPermaLink="false">n8n::GTM Engineer::https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d</guid>
+      <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 4.32/5 • NS 4.6/5 | Geo: Europe Target (ES/NL/DE/IE) (Germany)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.36/5 • Enpal] Associate Venture Development – Commercial Energy Solutions (w/m/d)</title>
+      <link>https://jobs.ashbyhq.com/enpal/0e9c6e0c-7313-4cdf-b007-d139285f176c</link>
+      <guid isPermaLink="false">Enpal::Associate Venture Development – Commercial Energy Solutions (w/m/d)::https://jobs.ashbyhq.com/enpal/0e9c6e0c-7313-4cdf-b007-d139285f176c</guid>
+      <description>Verdict: Good Match | Track: Climate, EV &amp; Industrial | CV 4.52/5 • NS 4.5/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.35/5 • Legora (Leya)] Solutions Engineer Associate</title>
+      <link>https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6</link>
+      <guid isPermaLink="false">Legora (Leya)::Solutions Engineer Associate::https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6</guid>
+      <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 4.52/5 • NS 4.6/5 | Geo: Europe / UK / EMEA (Stockholm HQ)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.34/5 • burnt] Project Manager - Marketing</title>
+      <link>https://job-boards.greenhouse.io/burnt/jobs/4785200008</link>
+      <guid isPermaLink="false">burnt::Project Manager - Marketing::https://job-boards.greenhouse.io/burnt/jobs/4785200008</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.32/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (NYC, Europe - remote or hybrid)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.31/5 • Sarvam AI] Deployment Strategist I (DS-1)</title>
+      <link>https://jobs.ashbyhq.com/sarvam/9d8a0c6b-c391-46bf-960d-1b733f999863</link>
+      <guid isPermaLink="false">Sarvam AI::Deployment Strategist I (DS-1)::https://jobs.ashbyhq.com/sarvam/9d8a0c6b-c391-46bf-960d-1b733f999863</guid>
+      <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 4.49/5 • NS 4.6/5 | Geo: India / APAC (Mumbai)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.31/5 • Cognition (Devin)] Forward Deployed Engineer - Spain</title>
       <link>https://jobs.ashbyhq.com/cognition/aed2d6fc-925f-4f6a-820b-008ffa024026</link>
       <guid isPermaLink="false">Cognition (Devin)::Forward Deployed Engineer - Spain::https://jobs.ashbyhq.com/cognition/aed2d6fc-925f-4f6a-820b-008ffa024026</guid>
       <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 4.14/5 • NS 4.6/5 | Geo: Europe Target (ES/NL/DE/IE) (Southern Europe)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.31/5 • Comena] Forward Deployed Engineer</title>
       <link>https://jobs.ashbyhq.com/comena/702507fc-96ce-408b-a0d4-a2d8c5903a2c</link>
       <guid isPermaLink="false">Comena::Forward Deployed Engineer::https://jobs.ashbyhq.com/comena/702507fc-96ce-408b-a0d4-a2d8c5903a2c</guid>
       <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 4.14/5 • NS 4.6/5 | Geo: Europe Target (ES/NL/DE/IE) (Munich)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.31/5 • Reonic] Founders Associate Marketing (AI x Greentech) (m/f/d)</title>
       <link>https://jobs.ashbyhq.com/reonic/a1dabbc5-85d3-4bf2-b4f7-0bc518646132</link>
       <guid isPermaLink="false">Reonic::Founders Associate Marketing (AI x Greentech) (m/f/d)::https://jobs.ashbyhq.com/reonic/a1dabbc5-85d3-4bf2-b4f7-0bc518646132</guid>
       <description>Verdict: Good Match | Track: Founder's Assoc &amp; CoS | CV 3.92/5 • NS 4.9/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.3/5 • Legora (Leya)] GTM Revenue Specialist</title>
       <link>https://jobs.ashbyhq.com/legora/82677b74-52e3-4765-8c1f-28865be8ff88</link>
       <guid isPermaLink="false">Legora (Leya)::GTM Revenue Specialist::https://jobs.ashbyhq.com/legora/82677b74-52e3-4765-8c1f-28865be8ff88</guid>
       <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.32/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (Stockholm HQ)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.3/5 • n8n] Forward Deployed Engineer - EMEA</title>
       <link>https://jobs.ashbyhq.com/n8n/c9fc97fa-a473-4133-b3cb-502785649ecd</link>
       <guid isPermaLink="false">n8n::Forward Deployed Engineer - EMEA::https://jobs.ashbyhq.com/n8n/c9fc97fa-a473-4133-b3cb-502785649ecd</guid>
       <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 4.14/5 • NS 4.6/5 | Geo: Europe Target (ES/NL/DE/IE) (Germany)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.3/5 • Flai] Implementation Manager</title>
       <link>https://jobs.ashbyhq.com/flai/2946b0c2-d769-4a72-a7c3-9fdb171b3280</link>
       <guid isPermaLink="false">Flai::Implementation Manager::https://jobs.ashbyhq.com/flai/2946b0c2-d769-4a72-a7c3-9fdb171b3280</guid>
       <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 3.57/5 • NS 4.6/5 | Geo: Worldwide / Anywhere (Remote)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.3/5 • Legora (Leya)] Strategy &amp; Operations Manager - Legal Data</title>
       <link>https://jobs.ashbyhq.com/legora/a9a41184-0878-43bc-abc9-e7a5546415f6</link>
       <guid isPermaLink="false">Legora (Leya)::Strategy &amp; Operations Manager - Legal Data::https://jobs.ashbyhq.com/legora/a9a41184-0878-43bc-abc9-e7a5546415f6</guid>
       <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.32/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (United Kingdom)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.3/5 • Legora (Leya)] Operations Specialist - Market Expansion</title>
       <link>https://jobs.ashbyhq.com/legora/feff9d2a-8c97-4e71-8ea7-8782c0dfac0a</link>
       <guid isPermaLink="false">Legora (Leya)::Operations Specialist - Market Expansion::https://jobs.ashbyhq.com/legora/feff9d2a-8c97-4e71-8ea7-8782c0dfac0a</guid>
       <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.32/5 • NS 4.7/5 | Geo: Europe / UK / EMEA (Stockholm HQ)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.28/5 • Modal Labs] Forward Deployed Engineer - ML</title>
       <link>https://jobs.ashbyhq.com/modal/0d9c249b-f305-4b0e-b325-3242ac7274e7</link>
       <guid isPermaLink="false">Modal Labs::Forward Deployed Engineer - ML::https://jobs.ashbyhq.com/modal/0d9c249b-f305-4b0e-b325-3242ac7274e7</guid>
       <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 4.32/5 • NS 4.6/5 | Geo: Europe / UK / EMEA (Stockholm)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.28/5 • Enpal] Business Operations &amp; Growth Manager (m/w/d)</title>
       <link>https://jobs.ashbyhq.com/enpal/f744989a-e9a5-4484-ae53-faf6d343d757</link>
       <guid isPermaLink="false">Enpal::Business Operations &amp; Growth Manager (m/w/d)::https://jobs.ashbyhq.com/enpal/f744989a-e9a5-4484-ae53-faf6d343d757</guid>
       <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 4.14/5 • NS 4.7/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.28/5 • Modal Labs] Forward Deployed Engineer - ML (London)</title>
       <link>https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6</link>
       <guid isPermaLink="false">Modal Labs::Forward Deployed Engineer - ML (London)::https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6</guid>
       <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 4.32/5 • NS 4.6/5 | Geo: Europe / UK / EMEA (London)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.28/5 • Bolna AI] Product Manager</title>
       <link>https://jobs.ashbyhq.com/bolna/e18828d6-f33f-4530-9efe-0768d26cdfa5</link>
       <guid isPermaLink="false">Bolna AI::Product Manager::https://jobs.ashbyhq.com/bolna/e18828d6-f33f-4530-9efe-0768d26cdfa5</guid>
       <description>Verdict: Good Match | Track: Product &amp; AI Ops | CV 4.32/5 • NS 4.4/5 | Geo: India / APAC (Bengaluru)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.28/5 • Comena] Forward Deployed Engineering Lead</title>
       <link>https://jobs.ashbyhq.com/comena/8784bc66-3d78-4308-896d-4e86d0a72eb8</link>
       <guid isPermaLink="false">Comena::Forward Deployed Engineering Lead::https://jobs.ashbyhq.com/comena/8784bc66-3d78-4308-896d-4e86d0a72eb8</guid>
       <description>Verdict: Good Match | Track: Solutions &amp; Deployment | CV 4.03/5 • NS 4.6/5 | Geo: Europe Target (ES/NL/DE/IE) (Munich)</description>
-      <pubDate>Wed, 02 Dec 2026 02:09:45 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
       <title>[4.27/5 • Bolna AI] Conversation Quality Analyst</title>
       <link>https://jobs.ashbyhq.com/bolna/13723577-e495-4ba5-b604-356d9465ff03</link>
       <guid isPermaLink="false">Bolna AI::Conversation Quality Analyst::https://jobs.ashbyhq.com/bolna/13723577-e495-4ba5-b604-356d9465ff03</guid>
-      <description>Track: Data, Growth &amp; Analytics | Exp: Entry / 0–2 Yrs Match | Geo: India / APAC (Bengaluru) | Team: 21 | Matched Projects: E-Form Vote – Global Platform Engineer (Freelance) | Carbon Credits MRV &amp; Farmer Onboarding Platform (AI Lab) | Vehicle CO2 Optimization – Data Analysis &amp; Decision Tool</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
+      <description>Verdict: Good Match | Track: Data, Growth &amp; Analytics | CV 4.7/5 • NS 4.0/5 | Geo: India / APAC (Bengaluru)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
-      <title>[99% Fit • SumUp] Field Sales Associate - Lombardia</title>
-      <link>https://sumup.com/careers/positions/8925682002?gh_jid=8925682002</link>
-      <guid isPermaLink="false">SumUp::Field Sales Associate - Lombardia::https://sumup.com/careers/positions/8925682002?gh_jid=8925682002</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Europe / UK / EMEA (Como, Como, Italy; Milan, Italy) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | SEAP – Circular Transformation Strategy | Stier Racing Team – Brakes Lead &amp; Sponsorship Manager</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
+      <title>[4.26/5 • Aries Global] Product Manager</title>
+      <link>https://jobs.ashbyhq.com/ariesglobal/fdb7342a-2048-4289-b11f-1c30bfd3c4f5</link>
+      <guid isPermaLink="false">Aries Global::Product Manager::https://jobs.ashbyhq.com/ariesglobal/fdb7342a-2048-4289-b11f-1c30bfd3c4f5</guid>
+      <description>Verdict: Good Match | Track: Product &amp; AI Ops | CV 4.32/5 • NS 4.4/5 | Geo: Europe / UK / EMEA (London )</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
     <item>
-      <title>[99% Fit • Harvey] Associate Legal Engineer</title>
-      <link>https://jobs.ashbyhq.com/harvey/e2613ef0-b37c-42ab-aae2-3b47162a9401</link>
-      <guid isPermaLink="false">Harvey::Associate Legal Engineer::https://jobs.ashbyhq.com/harvey/e2613ef0-b37c-42ab-aae2-3b47162a9401</guid>
-      <description>Track: BizOps, Strategy &amp; Ops | Exp: Entry / 0–2 Yrs Match | Geo: Worldwide / Anywhere (Chicago) | Team: 95 | Matched Projects: VAYU Carbon Removal – Climate Tech Strategy &amp; Commercialization | John Deere – Supply Chain &amp; Operations Analysis | Gibbon Marketing – Strategy Evaluation &amp; Validation</description>
-      <pubDate>Wed, 02 Dec 2026 01:07:34 +0000</pubDate>
+      <title>[4.26/5 • Supabase] Product Manager - Spark</title>
+      <link>https://jobs.ashbyhq.com/supabase/85f4d148-4602-4139-802a-962705133892</link>
+      <guid isPermaLink="false">Supabase::Product Manager - Spark::https://jobs.ashbyhq.com/supabase/85f4d148-4602-4139-802a-962705133892</guid>
+      <description>Verdict: Good Match | Track: Product &amp; AI Ops | CV 4.38/5 • NS 4.4/5 | Geo: Worldwide / Anywhere (Remote, Global)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.26/5 • Reonic] GTM Intern - New Products (AI x Greentech) (m/f/d)</title>
+      <link>https://jobs.ashbyhq.com/reonic/7577392a-b5f9-49e7-b3f4-0ab93dae650b</link>
+      <guid isPermaLink="false">Reonic::GTM Intern - New Products (AI x Greentech) (m/f/d)::https://jobs.ashbyhq.com/reonic/7577392a-b5f9-49e7-b3f4-0ab93dae650b</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 3.92/5 • NS 4.7/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.26/5 • Comena] GTM Intern</title>
+      <link>https://jobs.ashbyhq.com/comena/666e4187-919e-4146-933d-fbe4c2f82399</link>
+      <guid isPermaLink="false">Comena::GTM Intern::https://jobs.ashbyhq.com/comena/666e4187-919e-4146-933d-fbe4c2f82399</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 3.92/5 • NS 4.7/5 | Geo: Europe Target (ES/NL/DE/IE) (Munich)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.26/5 • Comena] Founding GTM Associate</title>
+      <link>https://jobs.ashbyhq.com/comena/ef60d61d-bb6c-4684-9080-3cc42c82f8d6</link>
+      <guid isPermaLink="false">Comena::Founding GTM Associate::https://jobs.ashbyhq.com/comena/ef60d61d-bb6c-4684-9080-3cc42c82f8d6</guid>
+      <description>Verdict: Good Match | Track: BizOps, Strategy &amp; Ops | CV 3.92/5 • NS 4.7/5 | Geo: Europe Target (ES/NL/DE/IE) (Munich)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[4.25/5 • Enpal] Founders Associate (w/m/d) - New Venture</title>
+      <link>https://jobs.ashbyhq.com/enpal/2237258e-f891-406c-8592-8ed5d4dcae32</link>
+      <guid isPermaLink="false">Enpal::Founders Associate (w/m/d) - New Venture::https://jobs.ashbyhq.com/enpal/2237258e-f891-406c-8592-8ed5d4dcae32</guid>
+      <description>Verdict: Good Match | Track: Founder's Assoc &amp; CoS | CV 3.92/5 • NS 4.9/5 | Geo: Europe Target (ES/NL/DE/IE) (Berlin)</description>
+      <pubDate>Wed, 02 Dec 2026 02:12:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
