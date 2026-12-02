@@ -34,29 +34,35 @@ _EARLY_TITLE_RE = re.compile(
 # 2. Hard Domain / Function Blockers (outside Akarshith's Mech Eng + IE MiM + BizOps/Solutions/Analytics/Product profile)
 _HARD_BLOCKER_TITLE_RE = re.compile(
     r"\b(counsel|attorney|paralegal|legal\s+(?:engineer|ops|operations|specialist|associate)|"
-    r"compliance|grc\b|risk\s+and\s+compliance|aml\b|kyc\b|fraud\s+investigator|complaints?\s+management|"
-    r"customs\s+(?:associate|broker|specialist)|billing\s+operations|accounts\s+payable|payroll|"
+    r"compliance|grc\b|risk\s+and\s+compliance|aml\b|kyc\b|fincrime|financial\s+crime|fraud\s+investigator|complaints?\s+management|"
+    r"credit\s+risk|audit\s+experience\s+required|customs\s+(?:associate|broker|specialist)|billing\s+operations|accounts\s+payable|payroll|"
     r"bookkeeper|tax\s+(?:manager|associate|analyst)|audit(?:or)?|controller|"
     r"recruiter|talent\s+acquisition|people\s+(?:partner|ops|operations)|hr\b|human\s+resources|"
     r"internal\s+communications|executive\s+assistant|office\s+manager|receptionist|"
     r"field\s+sales|door[\s-]to[\s-]door|outbound\s+sdr|bdr\b|sales\s+development\s+rep|"
-    r"account\s+executive|enterprise\s+ae|mid-market\s+ae|territory\s+manager|sales\s+compensation|"
+    r"account\s+executive|enterprise\s+ae|mid-market\s+ae|sales\s+executive|enterprise\s+sales|territory\s+manager|sales\s+compensation|"
     r"graphic\s+designer|brand\s+designer|visual\s+designer|motion\s+designer|founding\s+designer|"
     r"ui/ux|ux\s+designer|product\s+designer|copywriter|video\s+editor|social\s+media|brand\s+&\s+communication|"
     r"software\s+engineer(?:ing)?|backend\s+(?:infra|engineer)|front[\s-]?end\s+engineer|full[\s-]?stack\s+engineer|"
-    r"machine\s+learning\s+engineer|ml\s+engineer|research\s+scientist|associate\s+scientist|"
+    r"machine\s+learning\s+engineer|ml\s+engineer|research\s+scientist|associate\s+scientist|data\s+scientist|"
+    r"postgres\s+deployment|orioledb\s+deployment|multigres\s+deployment|forward\s+deployed\s+engineer\s*-\s*(?:ml|software)|"
     r"kernel\s+engineer|compiler|cuda|gpu\s+engineer|rust\s+engineer|ios\s+engineer|android\s+engineer|"
-    r"mobile\s+engineer|devops|site\s+reliability|sre\b|security\s+engineer|cryptography|blockchain\s+engineer|"
-    r"nurse|physician|clinician|therapist|pharmacist|chemist|biologist|wet\s+lab|cell\s+line|"
+    r"mobile\s+engineer|devops|site\s+reliability|sre\b|security\s+engineer|corporate\s+security|cryptography|blockchain\s+engineer|"
+    r"defense\s+and|defence\s+and|nurse|physician|clinician|therapist|pharmacist|chemist|biologist|wet\s+lab|cell\s+line|"
     r"warehouse\s+associate|delivery\s+driver|customer\s+support\s+agent|it\s+&\s+compliance|it\s+support)\b",
     re.I,
 )
 
 # Roles allowed even if title contains "engineer" or "consultant"
+_DOMAIN_OVERRIDE_BLOCKER_RE = re.compile(
+    r"\b(audit\s+experience\s+required|defense|defence|security\s+clearance|cleared\s+engineer)\b",
+    re.I,
+)
+
 _HYBRID_TECH_BIZ_TITLE_RE = re.compile(
     r"\b(solutions?\s+(?:engineer|consultant|specialist)|solution\s+consultant|"
-    r"forward\s+deployed|value\s+engineer|pre-?sales|sales\s+engineer|deployment\s+(?:engineer|associate|strategist)|"
-    r"implementation\s+(?:consultant|manager|specialist|engineer)|gtm\s+engineer|"
+    r"forward\s+deployed(?!.*(?:software\s+engineer|ml\b))|value\s+engineer|pre-?sales|sales\s+engineer|deployment\s+(?:associate|strategist)|"
+    r"implementation\s+(?:consultant|manager|specialist)|"
     r"ai\s+(?:solutions|deployment|automation)|product\s+development\s+engineer|process\s+engineer|"
     r"digital\s+transformation\s+consultant|technology\s+consultant)\b",
     re.I,
@@ -246,16 +252,25 @@ def assess_language_fit(
 
 
 _YEARS_PATTERNS = [
+    # e.g. "5+ years of product management experience", "3-7 years in Sales Operations", "4+ years building production software"
     re.compile(
-        r"(?:minimum|min\.?|at\s+least|require[ds]?|with)?\s*(\d{1,2})\s*(?:\+|to|-|–)?\s*(\d{1,2})?\s*\+?\s*"
-        r"years?\s+(?:of\s+)?(?:relevant\s+|professional\s+|industry\s+|work\s+|hands-on\s+)?experience",
+        r"(?<!last\s)(?<!past\s)(?:minimum|min\.?|at\s+least|require[ds]?|with|have|bring)?\s*"
+        r"(\d{1,2})\s*(?:\+|to|-|–)?\s*(\d{1,2})?\s*\+?\s*years?\s+"
+        r"(?:of\s+)?(?:[a-z0-9/&,\-]+\s+){0,4}?(?:experience|building|developing|leading|managing|working|in\s+(?:sales|revops|revenue|product|operations|consulting|analytics|strategy|engineering|marketing|finance|growth|b2b|saas))",
         re.I,
     ),
     re.compile(
-        r"experience\s*(?::|of)?\s*(\d{1,2})\s*(?:\+|to|-|–)?\s*(\d{1,2})?\s*\+?\s*years?",
+        r"(?:experience|background|track\s+record)\s*(?::|of)?\s*(\d{1,2})\s*(?:\+|to|-|–)?\s*(\d{1,2})?\s*\+?\s*years?",
         re.I,
     ),
 ]
+
+_PRODUCTION_SWE_JD_RE = re.compile(
+    r"\b(production\s+(?:software|code|systems)|years?\s+(?:of\s+)?software\s+engineering|distributed\s+systems|"
+    r"react|typescript|golang|rust|c\+\+|kubernetes|system\s+design\s+interview|algorithms\s+and\s+data\s+structures|"
+    r"audit\s+experience\s+required|ex-founder\s+or)\b",
+    re.I,
+)
 
 # Requirement-to-CV Evidence Mapping (Career-Ops Block B)
 _EVIDENCE_PILLARS: list[tuple[str, list[str], str]] = [
@@ -331,6 +346,7 @@ _INDIA_RE = re.compile(
 )
 _NON_TARGET_GEO_RE = re.compile(
     r"\b(midwest|northeast|southeast|tola|west\s+coast|east\s+coast|us\s+only|united\s+states|usa|"
+    r"remote\s+in\s+the\s+us|us\s*[-–/]\s*remote|remote\s+us|amer\b|north\s+america|north\s+carolina|charlotte|"
     r"mexico|cdmx|latam|brazil|s[aã]o\s+paulo|japan|tokyo|korea|seoul|australia|sydney|singapore|"
     r"dubai|uae|mena|middle\s+east|saudi|riyadh|"
     r"canada|toronto|vancouver|san\s+francisco|new\s+york|boston|austin|seattle|chicago|atlanta)\b",
@@ -466,11 +482,11 @@ def extract_min_years(desc_plain: str) -> int | None:
         for m in pat.finditer(desc_plain or ""):
             try:
                 y = int(m.group(1))
-                if 0 <= y <= 15:
+                if 0 <= y <= 12:
                     found.append(y)
             except (TypeError, ValueError):
                 continue
-    return min(found) if found else None
+    return max(found) if found else None
 
 
 def assess_experience_fit(title: str, desc_plain: str = "", team_size: int = 0) -> tuple[str, float, bool]:
@@ -481,6 +497,10 @@ def assess_experience_fit(title: str, desc_plain: str = "", team_size: int = 0) 
     min_yrs = extract_min_years(desc_plain)
     if min_yrs is not None and min_yrs >= 4:
         return f"Requires {min_yrs}+ Yrs (Over-Leveled)", 2.0, True
+    is_manager_pm = bool(re.search(r"\b(product\s+manager|program\s+manager|operations\s+manager|implementation\s+manager|sales\s+manager|revenue\s+operations\s+manager)\b", t, re.I))
+    has_junior_qualifier = bool(re.search(r"\b(junior|associate|graduate|grad|entry|trainee|i\b|1\b)\b", t, re.I))
+    if is_manager_pm and not has_junior_qualifier and (min_yrs is None or min_yrs >= 3):
+        return "Manager/PM (Usually 4+ Yrs without Junior/0–2 Yrs Proof)", 2.2, True
     if _EARLY_TITLE_RE.search(t):
         return "Entry / 0–2 Yrs Match", 4.8, False
     if min_yrs is not None and min_yrs <= 2:
@@ -544,10 +564,12 @@ def evaluate_role_for_candidate(
     combined = f"{title} {one_liner} {industry} {desc_plain}".lower()
     is_internship = bool(_INTERNSHIP_RE.search(title))
     is_hybrid_biz_tech = bool(_HYBRID_TECH_BIZ_TITLE_RE.search(title))
-    has_hard_blocker = bool(_HARD_BLOCKER_TITLE_RE.search(title)) and not is_hybrid_biz_tech
+    has_hard_blocker = (bool(_HARD_BLOCKER_TITLE_RE.search(title)) and not is_hybrid_biz_tech) or bool(_DOMAIN_OVERRIDE_BLOCKER_RE.search(title))
     is_admin_low_upside = bool(_ADMIN_NO_STRATEGY_RE.search(title))
 
     personal_track = classify_personal_track(title, desc_plain)
+    if personal_track in ("Solutions & Deployment", "Product & AI Ops") and _PRODUCTION_SWE_JD_RE.search(desc_plain or ""):
+        has_hard_blocker = True
     exp_flag, exp_score, over_leveled = assess_experience_fit(title, desc_plain, tsize)
     geo_fit, geo_base, geo_blocked = classify_geo_fit(loc, geo_scope, title)
     lang_info = assess_language_fit(title, desc_plain, loc, geo_fit, personal_track)

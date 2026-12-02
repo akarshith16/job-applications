@@ -118,10 +118,16 @@ class TestStartupRoleRadar(unittest.TestCase):
         )
         self.assertEqual(ev_nl_internal["Local Lang Needed"], "No (English OK)")
 
-        # 6. Hard domain blockers & irrelevant roles rejected
+        # 6. Hard domain blockers & irrelevant roles rejected (incl. 5+ yr PM, Enterprise Sales Exec, SWE JD, Unqualified Manager)
         for title, loc, geo, desc in (
             ("Associate Commercial Counsel", "Berlin, Germany", "EMEA / Europe", "Law degree."),
             ("GRC Analyst", "Remote", "Worldwide / Anywhere", "SOC2 compliance."),
+            ("Enterprise Sales Executive, Manufacturing", "London", "EMEA / Europe", "Quota carrying enterprise AE."),
+            ("Product Manager, E-Invoicing", "Dublin, Ireland", "EMEA / Europe", "Required 5+ years of product management experience."),
+            ("Strategy & Operations Manager", "Dublin", "EMEA / Europe", "Strategy and operations across banking."),
+            ("Forward Deployed Engineer", "London", "EMEA / Europe", "Requires 3+ years production software engineering, TypeScript, React, Kubernetes."),
+            ("Forward Deployed Engineer (Audit experience required)", "Amsterdam", "EMEA / Europe", "Audit experience required."),
+            ("Lead Deployment Strategist - EMEA", "Germany", "EMEA / Europe", "7+ years of experience in customer-facing roles and 2+ years of experience leading teams."),
             ("Field Sales Associate - Lombardia", "Milan, Italy", "EMEA / Europe", "Door to door."),
             ("Senior Director of Business Operations", "Munich, Germany", "EMEA / Europe", "Minimum 7+ years experience."),
         ):

@@ -142,10 +142,10 @@ def infer_work_mode_geo(location: str, description: str = "", *, is_remote: bool
         "without visa sponsorship",
     )
     is_us_loc = bool(
-        re.search(r"\b(us only|united states only|usa only|remote\s*[-–/]\s*us|remote\s*\(us\)|us remote)\b", loc_low)
-        or re.search(r"\b(midwest|northeast|southeast|tola|west coast|east coast|bay area|nyc|california|texas)\b", loc_low)
+        re.search(r"\b(us only|united states only|usa only|remote\s*[-–/,]\s*us|remote\s+in\s+the\s+us|remote\s*\(us\)|us\s*[-–/]\s*remote|remote\s+us|amer\b|north\s+america)\b", loc_low)
         or re.search(r"(,\s*us\b|united states|\busa\b)", loc_low)
-        or re.search(r",\s*(ca|ny|tx|wa|ma|il|co|ga|va|nc|fl)\b", loc_low)
+        or re.search(r",\s*(ca|ny|tx|wa|ma|il|co|ga|va|nc|fl|pa|oh|az|nj)\b", loc_low)
+        or re.search(r"\b(california|new york|texas|washington|massachusetts|illinois|colorado|georgia|virginia|north carolina|florida|charlotte|san francisco|austin|seattle|boston|chicago|atlanta|denver|miami)\b", loc_low)
     )
     is_non_target_intl = bool(
         re.search(r"\b(mexico|cdmx|latam|brazil|argentina|chile|colombia|japan|tokyo|korea|seoul|australia|sydney|melbourne)\b", loc_low)
