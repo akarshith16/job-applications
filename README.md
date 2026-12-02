@@ -9,11 +9,11 @@ Unlike generic job boards or raw scrapers, this radar scans **YC 2023–2027 sta
 ## Live Snapshot
 
 <!-- RADAR_STATS:START -->
-- **Last Auto-Sync:** `2026-12-02T02:57:07Z`
-- **Raw Startup Roles Scanned:** `5118` roles across `876` startups
-- **Career Santi Qualified Roles (≥3.5/5):** `100` roles (**11** Apply Immediately ≥4.5/5 • **70** Good Match ≥4.0/5 • **100** EU / India / Worldwide)
-- **Matched Tracks:** BizOps, Strategy & Ops (`38`), Solutions & Deployment (`31`), Product & AI Ops (`15`), Data, Growth & Analytics (`8`), Founder's Assoc & CoS (`5`), Climate, EV & Industrial (`3`)
-- **Geo Fit Breakdown:** Europe / UK / EMEA (`40`), Europe Target (ES/NL/DE/IE) (`25`), India / APAC (`22`), Worldwide / Anywhere (`13`)
+- **Last Auto-Sync:** `2026-12-02T14:25:07Z`
+- **Raw Startup Roles Scanned:** `5087` roles across `876` startups
+- **Career Santi Qualified Roles (≥3.5/5):** `49` roles (**9** Apply Immediately ≥4.5/5 • **41** Good Match ≥4.0/5 • **49** EU / India / Worldwide)
+- **Matched Tracks:** BizOps, Strategy & Ops (`19`), Solutions & Deployment (`16`), Data, Growth & Analytics (`7`), Founder's Assoc & CoS (`4`), Climate, EV & Industrial (`2`), Product & AI Ops (`1`)
+- **Geo Fit Breakdown:** Europe / UK / EMEA (`19`), Europe Target (ES/NL/DE/IE) (`17`), India / APAC (`13`)
 <!-- RADAR_STATS:END -->
 
 ---
@@ -57,34 +57,35 @@ python -m unittest discover -s tests -v
 | Santi Score | Verdict | Startup | Role | Track | Geo / Location | Team | Apply |
 |---:|---|---|---|---|---|---:|---|
 | **4.66/5** | `Apply Immediately` | **incident.io** | Founders Associate (Product) | Founder's Assoc & CoS | Europe / UK / EMEA (London) | 75 | [Apply](https://jobs.ashbyhq.com/incident/5f72d65f-e474-44b4-b9ee-36b24ac3e80d) |
-| **4.56/5** | `Apply Immediately` | **Monzo** | Strategy & Operations Manager | BizOps, Strategy & Ops | Europe Target (ES/NL/DE/IE) (Dublin) | 3000 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8411444) |
-| **4.55/5** | `Apply Immediately` | **Aries Global** | Founder's Associate | Founder's Assoc & CoS | Europe / UK / EMEA (London) | 25 | [Apply](https://jobs.ashbyhq.com/ariesglobal/d348fcee-7199-4917-97e3-47cf8d5e576a) |
-| **4.55/5** | `Apply Immediately` | **Modal Labs** | Revenue Operations | BizOps, Strategy & Ops | Europe / UK / EMEA (London) | 45 | [Apply](https://jobs.ashbyhq.com/modal/21227978-6373-480f-a700-53cad135d8c4) |
-| **4.55/5** | `Apply Immediately` | **Modal Labs** | Revenue Operations | BizOps, Strategy & Ops | Europe / UK / EMEA (Stockholm) | 45 | [Apply](https://jobs.ashbyhq.com/modal/071da781-5891-4db4-8a71-0e5f86f2b46f) |
-| **4.54/5** | `Apply Immediately` | **n8n** | Lead Deployment Strategist - EMEA | Solutions & Deployment | Europe Target (ES/NL/DE/IE) (Germany) | 85 | [Apply](https://jobs.ashbyhq.com/n8n/b3d7abe0-8766-4a75-9018-2f38cabe01c0) |
-| **4.53/5** | `Apply Immediately` | **Dust** | Technical Solutions Engineer, Pre-Sales (UK) | Solutions & Deployment | Europe / UK / EMEA (London) | 35 | [Apply](https://jobs.ashbyhq.com/dust/49b81a40-0209-4e99-bca4-713920a87d37) |
+| **4.6/5** | `Apply Immediately` | **Dust** | RevOps | BizOps, Strategy & Ops | Europe / UK / EMEA (Paris) | 35 | [Apply](https://jobs.ashbyhq.com/dust/35d21c5b-907d-4be4-a7fb-6e7bf85d4dbc) |
+| **4.57/5** | `Apply Immediately` | **DataSnipper** | Revenue Operations Manager | BizOps, Strategy & Ops | Europe Target (ES/NL/DE/IE) (Amsterdam) | 350 | [Apply](https://jobs.ashbyhq.com/datasnipper/91829e32-7fea-4b51-a369-789e90bfefd5) |
+| **4.53/5** | `Apply Immediately` | **Modal Labs** | Revenue Operations | BizOps, Strategy & Ops | Europe / UK / EMEA (London) | 45 | [Apply](https://jobs.ashbyhq.com/modal/21227978-6373-480f-a700-53cad135d8c4) |
+| **4.53/5** | `Apply Immediately` | **Modal Labs** | Revenue Operations | BizOps, Strategy & Ops | Europe / UK / EMEA (Stockholm) | 45 | [Apply](https://jobs.ashbyhq.com/modal/071da781-5891-4db4-8a71-0e5f86f2b46f) |
 | **4.52/5** | `Apply Immediately` | **Reonic** | Founders Associate Talent & Scaling (AI x Greentech) (m/f/d) | Founder's Assoc & CoS | Europe Target (ES/NL/DE/IE) (Berlin) | 25 | [Apply](https://jobs.ashbyhq.com/reonic/fdf93229-1283-4cfc-aa7f-fd3ea3970c33) |
 | **4.52/5** | `Apply Immediately` | **Comena** | Founder's Associate | Founder's Assoc & CoS | Europe Target (ES/NL/DE/IE) (Munich) | 8 | [Apply](https://jobs.ashbyhq.com/comena/fcba4825-dc4f-431a-8831-c4bcd0cad7b6) |
 | **4.52/5** | `Apply Immediately` | **Flexport** | Global Operations Associate | BizOps, Strategy & Ops | Europe Target (ES/NL/DE/IE) (Barcelona, Spain) | 2500 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8204147) |
 | **4.5/5** | `Apply Immediately` | **Mollie** | Solution Engineer I | Solutions & Deployment | Europe Target (ES/NL/DE/IE) (Amsterdam) | 750 | [Apply](https://jobs.ashbyhq.com/mollie/65ce6d8d-1ea4-47b7-a148-ae8b0812ee72) |
 | **4.48/5** | `Good Match` | **Flexport** | Global Operations Associate - Ocean Freight | BizOps, Strategy & Ops | Europe / UK / EMEA (København, Capital Region of Denmark, Denmark) | 2500 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8195554) |
-| **4.48/5** | `Good Match` | **Dust** | RevOps | BizOps, Strategy & Ops | Europe / UK / EMEA (Paris) | 35 | [Apply](https://jobs.ashbyhq.com/dust/35d21c5b-907d-4be4-a7fb-6e7bf85d4dbc) |
-| **4.46/5** | `Good Match` | **Monzo** | Product Operations Manager | BizOps, Strategy & Ops | Europe / UK / EMEA (London) | 3000 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392439) |
+| **4.47/5** | `Good Match` | **DataSnipper** | GTM Engineer | Climate, EV & Industrial | Europe Target (ES/NL/DE/IE) (Amsterdam) | 350 | [Apply](https://jobs.ashbyhq.com/datasnipper/5820263e-a066-4217-a0b2-6ce8eaad663d) |
+| **4.45/5** | `Good Match` | **Celonis** | Associate (AI) Solution Consultant | Solutions & Deployment | India / APAC (Bangalore, India) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7784391003?gh_jid=7784391003) |
+| **4.45/5** | `Good Match` | **Celonis** | Associate Technology Consultant - Galaxy Graduate Program | Solutions & Deployment | India / APAC (Bangalore, India) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8203121003?gh_jid=8203121003) |
 | **4.45/5** | `Good Match` | **Reonic** | Growth Product Manager - UK (AI x Greentech) (m/f/d) | Product & AI Ops | Europe Target (ES/NL/DE/IE) (Berlin) | 25 | [Apply](https://jobs.ashbyhq.com/reonic/451974a6-bd7f-4fff-a2b0-5da1d6d1eb97) |
-| **4.45/5** | `Good Match` | **DataSnipper** | Revenue Operations Manager | BizOps, Strategy & Ops | Europe Target (ES/NL/DE/IE) (Amsterdam) | 350 | [Apply](https://jobs.ashbyhq.com/datasnipper/91829e32-7fea-4b51-a369-789e90bfefd5) |
+| **4.42/5** | `Good Match` | **Celonis** | Applied Value Engineer | Solutions & Deployment | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7958952003?gh_jid=7958952003) |
+| **4.42/5** | `Good Match` | **Celonis** | Applied Value Engineer - AI and Pre-Sales Consultant | Solutions & Deployment | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8067893003?gh_jid=8067893003) |
 | **4.42/5** | `Good Match` | **Intercom** | Forward Deployed Engineer | Solutions & Deployment | Europe Target (ES/NL/DE/IE) (Dublin, Ireland; London, England) | 900 | [Apply](https://job-boards.greenhouse.io/intercom/jobs/7556413) |
 | **4.38/5** | `Good Match` | **BlaBlaCar** | Strategy & Business Analyst | BizOps, Strategy & Ops | Europe / UK / EMEA (Paris, France) | 800 | [Apply](https://jobs.lever.co/blablacar/e239510e-b6fc-4992-a302-e7e30eaa6373) |
-| **4.38/5** | `Good Match` | **DataSnipper** | GTM Engineer | Solutions & Deployment | Europe Target (ES/NL/DE/IE) (Amsterdam) | 350 | [Apply](https://jobs.ashbyhq.com/datasnipper/5820263e-a066-4217-a0b2-6ce8eaad663d) |
-| **4.38/5** | `Good Match` | **DataSnipper** | Forward Deployed Engineer (Audit experience required) | Solutions & Deployment | Europe Target (ES/NL/DE/IE) (Amsterdam) | 350 | [Apply](https://jobs.ashbyhq.com/datasnipper/743b4a63-bf1a-44c1-87e6-a9c963a2f74f) |
 | **4.37/5** | `Good Match` | **Legora (Leya)** | Solutions Engineer Associate | Solutions & Deployment | Europe / UK / EMEA (Stockholm HQ) | 75 | [Apply](https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6) |
-| **4.36/5** | `Good Match` | **Sarvam AI** | Deployment Strategist I (DS-1) | Solutions & Deployment | India / APAC (Mumbai) | 65 | [Apply](https://jobs.ashbyhq.com/sarvam/9d8a0c6b-c391-46bf-960d-1b733f999863) |
-| **4.36/5** | `Good Match` | **Supabase** | Product Manager - Spark | Product & AI Ops | Worldwide / Anywhere (Remote, Global) | 95 | [Apply](https://jobs.ashbyhq.com/supabase/85f4d148-4602-4139-802a-962705133892) |
+| **4.36/5** | `Good Match` | **Sarvam AI** | Deployment Strategist I | Solutions & Deployment | India / APAC (Mumbai) | 65 | [Apply](https://jobs.ashbyhq.com/sarvam/9d8a0c6b-c391-46bf-960d-1b733f999863) |
+| **4.36/5** | `Good Match` | **Celonis** | AI & Value Transformation Consultant (Supply Chain & Manufacturing) | BizOps, Strategy & Ops | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7742453003?gh_jid=7742453003) |
 | **4.36/5** | `Good Match` | **n8n** | Forward Deployed Engineer - EMEA | Solutions & Deployment | Europe Target (ES/NL/DE/IE) (Germany) | 85 | [Apply](https://jobs.ashbyhq.com/n8n/c9fc97fa-a473-4133-b3cb-502785649ecd) |
 | **4.35/5** | `Good Match` | **Watershed** | Forward deployed engineer, energy | Solutions & Deployment | Europe / UK / EMEA (London) | 150 | [Apply](https://jobs.ashbyhq.com/Watershed/3b1571b8-e6f2-49c6-9085-15f5f4492508) |
-| **4.35/5** | `Good Match` | **Adyen** | Product Manager - Business Intelligence and Data DevEx | Product & AI Ops | Europe Target (ES/NL/DE/IE) (Amsterdam) | 4000 | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8411308) |
-| **4.34/5** | `Good Match` | **Flai** | Implementation Manager | Solutions & Deployment | Worldwide / Anywhere (Remote) | 10 | [Apply](https://jobs.ashbyhq.com/flai/2946b0c2-d769-4a72-a7c3-9fdb171b3280) |
 | **4.33/5** | `Good Match` | **Legora (Leya)** | GTM Revenue Specialist | BizOps, Strategy & Ops | Europe / UK / EMEA (Stockholm HQ) | 75 | [Apply](https://jobs.ashbyhq.com/legora/82677b74-52e3-4765-8c1f-28865be8ff88) |
 | **4.33/5** | `Good Match` | **ElevenLabs** | Marketplace Operations | BizOps, Strategy & Ops | Europe / UK / EMEA (United Kingdom) | 120 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/b3dd0a00-6223-405b-9064-8619e98fa6e6) |
+| **4.33/5** | `Good Match` | **Plane** | GTM Engineer | BizOps, Strategy & Ops | India / APAC (India) | 40 | [Apply](https://jobs.ashbyhq.com/plane/b62a4d81-db95-40e8-9570-1a8efd9ec0b5) |
+| **4.32/5** | `Good Match` | **Bolna AI** | Conversation Quality Analyst | Data, Growth & Analytics | India / APAC (Bengaluru) | 21 | [Apply](https://jobs.ashbyhq.com/bolna/13723577-e495-4ba5-b604-356d9465ff03) |
+| **4.31/5** | `Good Match` | **Mollie** | Analytics Engineer I | Data, Growth & Analytics | Europe / UK / EMEA (Milan) | 750 | [Apply](https://jobs.ashbyhq.com/mollie/49a59e10-b4d9-43aa-808e-8f4a1f9172b4) |
+| **4.31/5** | `Good Match` | **Celonis** | AI and Value Transformation Consultant | Climate, EV & Industrial | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7742474003?gh_jid=7742474003) |
+| **4.31/5** | `Good Match` | **Flexport** | Global Operations Associate | BizOps, Strategy & Ops | Europe Target (ES/NL/DE/IE) (Amsterdam, Netherlands) | 2500 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8378837) |
 
-*Showing top 30 of 100 Career-Santi qualified startup roles (≥3.5/5).*
+*Showing top 30 of 49 Career-Santi qualified startup roles (≥3.5/5).*
 <!-- RADAR_TABLE:END -->
