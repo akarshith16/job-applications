@@ -9,10 +9,10 @@ Unlike generic job boards or raw scrapers, this radar scans **YC 2023–2027 sta
 ## Live Snapshot
 
 <!-- RADAR_STATS:START -->
-- **Last Auto-Sync:** `2026-12-03T06:10:13Z`
-- **Raw Startup Roles Scanned:** `5112` roles across `874` startups
+- **Last Auto-Sync:** `2026-12-04T07:30:47Z`
+- **Raw Startup Roles Scanned:** `5099` roles across `873` startups
 - **Career Santi Qualified Roles (≥3.5/5):** `50` roles (**9** Apply Immediately ≥4.5/5 • **44** Good Match ≥4.0/5 • **50** EU / India / Worldwide)
-- **Matched Tracks:** BizOps, Strategy & Ops (`20`), Solutions & Deployment (`16`), Data, Growth & Analytics (`7`), Founder's Assoc & CoS (`4`), Climate, EV & Industrial (`2`), Product & AI Ops (`1`)
+- **Matched Tracks:** BizOps, Strategy & Ops (`20`), Solutions & Deployment (`17`), Data, Growth & Analytics (`6`), Founder's Assoc & CoS (`4`), Climate, EV & Industrial (`2`), Product & AI Ops (`1`)
 - **Geo Fit Breakdown:** Europe / UK / EMEA (`19`), Europe Target (ES/NL/DE/IE) (`17`), India / APAC (`13`), Worldwide / Anywhere (`1`)
 <!-- RADAR_STATS:END -->
 
@@ -74,7 +74,6 @@ python -m unittest discover -s tests -v
 | **4.42/5** | `Good Match` | **Celonis** | Applied Value Engineer | Solutions & Deployment | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7958952003?gh_jid=7958952003) |
 | **4.42/5** | `Good Match` | **Celonis** | Applied Value Engineer - AI and Pre-Sales Consultant | Solutions & Deployment | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8067893003?gh_jid=8067893003) |
 | **4.42/5** | `Good Match` | **Intercom** | Forward Deployed Engineer | Solutions & Deployment | Europe Target (ES/NL/DE/IE) (Dublin, Ireland; London, England) | 900 | [Apply](https://job-boards.greenhouse.io/intercom/jobs/7556413) |
-| **4.38/5** | `Good Match` | **BlaBlaCar** | Strategy & Business Analyst | BizOps, Strategy & Ops | Europe / UK / EMEA (Paris, France) | 800 | [Apply](https://jobs.lever.co/blablacar/e239510e-b6fc-4992-a302-e7e30eaa6373) |
 | **4.37/5** | `Good Match` | **Legora (Leya)** | Solutions Engineer Associate | Solutions & Deployment | Europe / UK / EMEA (Stockholm HQ) | 75 | [Apply](https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6) |
 | **4.36/5** | `Good Match` | **Sarvam AI** | Deployment Strategist I | Solutions & Deployment | India / APAC (Mumbai) | 65 | [Apply](https://jobs.ashbyhq.com/sarvam/9d8a0c6b-c391-46bf-960d-1b733f999863) |
 | **4.36/5** | `Good Match` | **Celonis** | AI & Value Transformation Consultant (Supply Chain & Manufacturing) | BizOps, Strategy & Ops | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7742453003?gh_jid=7742453003) |
@@ -84,8 +83,9 @@ python -m unittest discover -s tests -v
 | **4.33/5** | `Good Match` | **Legora (Leya)** | GTM Revenue Specialist | BizOps, Strategy & Ops | Europe / UK / EMEA (Stockholm HQ) | 75 | [Apply](https://jobs.ashbyhq.com/legora/82677b74-52e3-4765-8c1f-28865be8ff88) |
 | **4.33/5** | `Good Match` | **ElevenLabs** | Marketplace Operations | BizOps, Strategy & Ops | Europe / UK / EMEA (United Kingdom) | 120 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/b3dd0a00-6223-405b-9064-8619e98fa6e6) |
 | **4.33/5** | `Good Match` | **Plane** | GTM Engineer | BizOps, Strategy & Ops | India / APAC (India) | 40 | [Apply](https://jobs.ashbyhq.com/plane/b62a4d81-db95-40e8-9570-1a8efd9ec0b5) |
+| **4.33/5** | `Good Match` | **Attio** | Solutions Engineer [Pre and Post-Sales] - SMB | Solutions & Deployment | Europe / UK / EMEA (London) | 65 | [Apply](https://jobs.ashbyhq.com/attio/010b8206-5968-4a03-8052-d9339762f766) |
 | **4.32/5** | `Good Match` | **Bolna AI** | Conversation Quality Analyst | Data, Growth & Analytics | India / APAC (Bengaluru) | 21 | [Apply](https://jobs.ashbyhq.com/bolna/13723577-e495-4ba5-b604-356d9465ff03) |
-| **4.31/5** | `Good Match` | **Mollie** | Analytics Engineer I | Data, Growth & Analytics | Europe / UK / EMEA (Milan) | 750 | [Apply](https://jobs.ashbyhq.com/mollie/49a59e10-b4d9-43aa-808e-8f4a1f9172b4) |
+| **4.31/5** | `Good Match` | **Celonis** | AI and Value Transformation Consultant | Climate, EV & Industrial | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7742474003?gh_jid=7742474003) |
 
 *Showing top 30 of 50 Career-Santi qualified startup roles (≥3.5/5).*
 <!-- RADAR_TABLE:END -->
