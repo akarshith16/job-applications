@@ -9,11 +9,11 @@ Unlike generic job boards or raw scrapers, this radar scans **YC 2023–2027 sta
 ## Live Snapshot
 
 <!-- RADAR_STATS:START -->
-- **Last Auto-Sync:** `2026-12-04T07:30:47Z`
-- **Raw Startup Roles Scanned:** `5099` roles across `873` startups
-- **Career Santi Qualified Roles (≥3.5/5):** `50` roles (**9** Apply Immediately ≥4.5/5 • **44** Good Match ≥4.0/5 • **50** EU / India / Worldwide)
-- **Matched Tracks:** BizOps, Strategy & Ops (`20`), Solutions & Deployment (`17`), Data, Growth & Analytics (`6`), Founder's Assoc & CoS (`4`), Climate, EV & Industrial (`2`), Product & AI Ops (`1`)
-- **Geo Fit Breakdown:** Europe / UK / EMEA (`19`), Europe Target (ES/NL/DE/IE) (`17`), India / APAC (`13`), Worldwide / Anywhere (`1`)
+- **Last Auto-Sync:** `2026-12-04T20:17:11Z`
+- **Raw Startup Roles Scanned:** `5054` roles across `871` startups
+- **Career Santi Qualified Roles (≥3.5/5):** `45` roles (**7** Apply Immediately ≥4.5/5 • **38** Good Match ≥4.0/5 • **45** EU / India / Worldwide)
+- **Matched Tracks:** BizOps, Strategy & Ops (`19`), Solutions & Deployment (`16`), Data, Growth & Analytics (`5`), Founder's Assoc & CoS (`3`), Climate, EV & Industrial (`2`)
+- **Geo Fit Breakdown:** Europe / UK / EMEA (`18`), Europe Target (ES/NL/DE/IE) (`13`), India / APAC (`13`), Worldwide / Anywhere (`1`)
 <!-- RADAR_STATS:END -->
 
 ---
@@ -61,16 +61,12 @@ python -m unittest discover -s tests -v
 | **4.57/5** | `Apply Immediately` | **DataSnipper** | Revenue Operations Manager | BizOps, Strategy & Ops | Europe Target (ES/NL/DE/IE) (Amsterdam) | 350 | [Apply](https://jobs.ashbyhq.com/datasnipper/91829e32-7fea-4b51-a369-789e90bfefd5) |
 | **4.53/5** | `Apply Immediately` | **Modal Labs** | Revenue Operations | BizOps, Strategy & Ops | Europe / UK / EMEA (London) | 45 | [Apply](https://jobs.ashbyhq.com/modal/21227978-6373-480f-a700-53cad135d8c4) |
 | **4.53/5** | `Apply Immediately` | **Modal Labs** | Revenue Operations | BizOps, Strategy & Ops | Europe / UK / EMEA (Stockholm) | 45 | [Apply](https://jobs.ashbyhq.com/modal/071da781-5891-4db4-8a71-0e5f86f2b46f) |
-| **4.52/5** | `Apply Immediately` | **Reonic** | Founders Associate Talent & Scaling (AI x Greentech) (m/f/d) | Founder's Assoc & CoS | Europe Target (ES/NL/DE/IE) (Berlin) | 25 | [Apply](https://jobs.ashbyhq.com/reonic/fdf93229-1283-4cfc-aa7f-fd3ea3970c33) |
 | **4.52/5** | `Apply Immediately` | **Comena** | Founder's Associate | Founder's Assoc & CoS | Europe Target (ES/NL/DE/IE) (Munich) | 8 | [Apply](https://jobs.ashbyhq.com/comena/fcba4825-dc4f-431a-8831-c4bcd0cad7b6) |
-| **4.52/5** | `Apply Immediately` | **Flexport** | Global Operations Associate | BizOps, Strategy & Ops | Europe Target (ES/NL/DE/IE) (Barcelona, Spain) | 2500 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8204147) |
 | **4.5/5** | `Apply Immediately` | **Mollie** | Solution Engineer I | Solutions & Deployment | Europe Target (ES/NL/DE/IE) (Amsterdam) | 750 | [Apply](https://jobs.ashbyhq.com/mollie/65ce6d8d-1ea4-47b7-a148-ae8b0812ee72) |
 | **4.48/5** | `Good Match` | **Flexport** | Global Operations Associate - Ocean Freight | BizOps, Strategy & Ops | Europe / UK / EMEA (København, Capital Region of Denmark, Denmark) | 2500 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8195554) |
-| **4.47/5** | `Good Match` | **Stripe** | Consumer Operations Associate | BizOps, Strategy & Ops | India / APAC (Bengaluru) | 7000 | [Apply](https://stripe.com/jobs/search?gh_jid=8420283) |
 | **4.47/5** | `Good Match` | **DataSnipper** | GTM Engineer | Climate, EV & Industrial | Europe Target (ES/NL/DE/IE) (Amsterdam) | 350 | [Apply](https://jobs.ashbyhq.com/datasnipper/5820263e-a066-4217-a0b2-6ce8eaad663d) |
 | **4.45/5** | `Good Match` | **Celonis** | Associate (AI) Solution Consultant | Solutions & Deployment | India / APAC (Bangalore, India) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7784391003?gh_jid=7784391003) |
 | **4.45/5** | `Good Match` | **Celonis** | Associate Technology Consultant - Galaxy Graduate Program | Solutions & Deployment | India / APAC (Bangalore, India) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8203121003?gh_jid=8203121003) |
-| **4.45/5** | `Good Match` | **Reonic** | Growth Product Manager - UK (AI x Greentech) (m/f/d) | Product & AI Ops | Europe Target (ES/NL/DE/IE) (Berlin) | 25 | [Apply](https://jobs.ashbyhq.com/reonic/451974a6-bd7f-4fff-a2b0-5da1d6d1eb97) |
 | **4.42/5** | `Good Match` | **Celonis** | Applied Value Engineer | Solutions & Deployment | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7958952003?gh_jid=7958952003) |
 | **4.42/5** | `Good Match` | **Celonis** | Applied Value Engineer - AI and Pre-Sales Consultant | Solutions & Deployment | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8067893003?gh_jid=8067893003) |
 | **4.42/5** | `Good Match` | **Intercom** | Forward Deployed Engineer | Solutions & Deployment | Europe Target (ES/NL/DE/IE) (Dublin, Ireland; London, England) | 900 | [Apply](https://job-boards.greenhouse.io/intercom/jobs/7556413) |
@@ -86,6 +82,10 @@ python -m unittest discover -s tests -v
 | **4.33/5** | `Good Match` | **Attio** | Solutions Engineer [Pre and Post-Sales] - SMB | Solutions & Deployment | Europe / UK / EMEA (London) | 65 | [Apply](https://jobs.ashbyhq.com/attio/010b8206-5968-4a03-8052-d9339762f766) |
 | **4.32/5** | `Good Match` | **Bolna AI** | Conversation Quality Analyst | Data, Growth & Analytics | India / APAC (Bengaluru) | 21 | [Apply](https://jobs.ashbyhq.com/bolna/13723577-e495-4ba5-b604-356d9465ff03) |
 | **4.31/5** | `Good Match` | **Celonis** | AI and Value Transformation Consultant | Climate, EV & Industrial | Europe / UK / EMEA (London, United Kingdom) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7742474003?gh_jid=7742474003) |
+| **4.31/5** | `Good Match` | **Flexport** | Global Operations Associate | BizOps, Strategy & Ops | Europe Target (ES/NL/DE/IE) (Amsterdam, Netherlands) | 2500 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8378837) |
+| **4.29/5** | `Good Match` | **Celonis** | Analytics Engineer_IC2 | Data, Growth & Analytics | India / APAC (Bangalore, India) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8198070003?gh_jid=8198070003) |
+| **4.28/5** | `Good Match` | **Lightdash** | Analytics Engineering Advocate - Europe | Data, Growth & Analytics | Europe / UK / EMEA (Remote) | 20 | [Apply](https://jobs.ashbyhq.com/Lightdash/309706bc-1081-48b6-89dc-f769bbe17e6d) |
+| **4.26/5** | `Good Match` | **Cognition (Devin)** | Talent Operations Coordinator - UK | BizOps, Strategy & Ops | Europe / UK / EMEA (London) | 45 | [Apply](https://jobs.ashbyhq.com/cognition/978ed15a-d202-4ffa-ab2d-be345cc9ff06) |
 
-*Showing top 30 of 50 Career-Santi qualified startup roles (≥3.5/5).*
+*Showing top 30 of 45 Career-Santi qualified startup roles (≥3.5/5).*
 <!-- RADAR_TABLE:END -->
