@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:54:17Z",
+  "generated_at": "2026-12-05T15:10:44Z",
   "as_of_date": "2026-12-05",
   "total_startups": 872,
   "raw_jobs_scanned": 5061,
@@ -38,7 +38,7 @@
     "uk_gov_count": 123775
   },
   "link_health": {
-    "checked_at": "2026-12-05T05:54:17Z",
+    "checked_at": "2026-12-05T15:10:44Z",
     "total_urls": 109,
     "summary": {
       "ok": 109,
@@ -86,7 +86,7 @@
       "Source URL": "https://flexport.com",
       "Visa Verdict": "Confirmed Past Sponsor (NL IND Recognized Sponsor & UK Licensed Skilled Worker Sponsor)",
       "Can Sponsor": "Yes (Verified)",
-      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Flexport takes fulfillment network international with Canada, UK expansion - FreightWaves",
+      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Flexport - 2026 Funding Rounds & List of Investors - Tracxn",
       "Matched Roles": "4",
       "link_status": "ok"
     },
@@ -149,7 +149,7 @@
       "Source URL": "https://stripe.com",
       "Visa Verdict": "Sponsorship Risk (Layoffs/Freeze in News)",
       "Can Sponsor": "Caution",
-      "Visa Evidence": "Registry: NL IND Recognized Sponsor | News (+): Stripe raised headcount and salaries in London last year despite layoffs - eFinancialCareers | News (!): Stripe raised headcount and salaries in London last year despite layoffs - eFinancialCareers",
+      "Visa Evidence": "Registry: NL IND Recognized Sponsor | News (+): Stripe inks massive Chicago office lease expansion - Crain's Chicago Business | News (!): Stripe raised headcount and salaries in London last year despite layoffs - eFinancialCareers",
       "Matched Roles": "2",
       "link_status": "ok"
     },
@@ -464,7 +464,7 @@
       "Source URL": "https://dust.tt",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Multiplayer AI startup Dust raises $40M to help enterprises move beyond isolated AI assistants ",
+      "Visa Evidence": "News (+): Controlled detonation raises concerns over lead dust in air – WHBF - OurQuadCities",
       "Matched Roles": "1",
       "link_status": "ok"
     },
@@ -9683,7 +9683,7 @@
       "Source URL": "https://lovable.dev",
       "Visa Verdict": "Sponsorship Risk (Layoffs/Freeze in News)",
       "Can Sponsor": "Caution",
-      "Visa Evidence": "News (+): Vibe-coding startup Lovable raises $400 million at $13.3 billion valuation - Reuters | News (!): Rocket, an Indian rival to Lovable and Replit, is shutting down - TechCrunch",
+      "Visa Evidence": "News (+): Lovable Raises $400M at $13.3B Valuation as Enterprise Use Grows - TechRepublic | News (!): Rocket, an Indian rival to Lovable and Replit, is shutting down - TechCrunch",
       "Matched Roles": "0",
       "link_status": "ok"
     },
@@ -18444,7 +18444,7 @@
       "Language Reason": "English-posted internal/EMEA/tech role in Paris",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Multiplayer AI startup Dust raises $40M to help enterprises move beyond isolated AI assistants ",
+      "Visa Evidence": "News (+): Controlled detonation raises concerns over lead dust in air – WHBF - OurQuadCities",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Commercial Ops, ROI Modeling & GTM Strategy",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study",
       "Gaps Mitigation": "No major gaps detected",
@@ -18726,7 +18726,7 @@
       "Language Reason": "Tech/startup role in English-first hub (København, Capital Region of Denmark, Denmark)",
       "Visa Verdict": "Confirmed Past Sponsor (NL IND Recognized Sponsor & UK Licensed Skilled Worker Sponsor)",
       "Can Sponsor": "Yes (Verified)",
-      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Flexport takes fulfillment network international with Canada, UK expansion - FreightWaves",
+      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Flexport - 2026 Funding Rounds & List of Investors - Tracxn",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Operations, Supply Chain & Process Optimization",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study | Client-Facing Solutions, Pre-Sales & Discovery: Owned requirements & RCA across 5+ customers at Indo-MIM (+15% reliability); partnered with execs on client ROI proposals at Xo Pack",
       "Gaps Mitigation": "No major gaps detected",
@@ -19619,7 +19619,7 @@
       "Language Reason": "Tech/startup role in English-first hub (Amsterdam, Netherlands)",
       "Visa Verdict": "Confirmed Past Sponsor (NL IND Recognized Sponsor & UK Licensed Skilled Worker Sponsor)",
       "Can Sponsor": "Yes (Verified)",
-      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Flexport takes fulfillment network international with Canada, UK expansion - FreightWaves",
+      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Flexport - 2026 Funding Rounds & List of Investors - Tracxn",
       "Matched Skills": "Data Analytics & BI (SQL / Python / Excel / Tableau), Operations, Supply Chain & Process Optimization, Client-Facing Solutions, Pre-Sales & Discovery",
       "Matched Evidence": "Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study | Client-Facing Solutions, Pre-Sales & Discovery: Owned requirements & RCA across 5+ customers at Indo-MIM (+15% reliability); partnered with execs on client ROI proposals at Xo Pack",
       "Gaps Mitigation": "No major gaps detected",
@@ -19807,7 +19807,7 @@
       "Language Reason": "English posting with no local language blocker detected",
       "Visa Verdict": "Confirmed Past Sponsor (NL IND Recognized Sponsor & UK Licensed Skilled Worker Sponsor)",
       "Can Sponsor": "Yes (Verified)",
-      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Flexport takes fulfillment network international with Canada, UK expansion - FreightWaves",
+      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Flexport - 2026 Funding Rounds & List of Investors - Tracxn",
       "Matched Skills": "Data Analytics & BI (SQL / Python / Excel / Tableau), Operations, Supply Chain & Process Optimization, Client-Facing Solutions, Pre-Sales & Discovery",
       "Matched Evidence": "Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study | Client-Facing Solutions, Pre-Sales & Discovery: Owned requirements & RCA across 5+ customers at Indo-MIM (+15% reliability); partnered with execs on client ROI proposals at Xo Pack",
       "Gaps Mitigation": "No major gaps detected",
@@ -19948,7 +19948,7 @@
       "Language Reason": "Tech/startup role in English-first hub (Amsterdam, Netherlands)",
       "Visa Verdict": "Confirmed Past Sponsor (NL IND Recognized Sponsor & UK Licensed Skilled Worker Sponsor)",
       "Can Sponsor": "Yes (Verified)",
-      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Flexport takes fulfillment network international with Canada, UK expansion - FreightWaves",
+      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Flexport - 2026 Funding Rounds & List of Investors - Tracxn",
       "Matched Skills": "Data Analytics & BI (SQL / Python / Excel / Tableau), Operations, Supply Chain & Process Optimization, Client-Facing Solutions, Pre-Sales & Discovery",
       "Matched Evidence": "Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study | Client-Facing Solutions, Pre-Sales & Discovery: Owned requirements & RCA across 5+ customers at Indo-MIM (+15% reliability); partnered with execs on client ROI proposals at Xo Pack",
       "Gaps Mitigation": "No major gaps detected",
@@ -20371,7 +20371,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "Sponsorship Risk (Layoffs/Freeze in News)",
       "Can Sponsor": "Caution",
-      "Visa Evidence": "Registry: NL IND Recognized Sponsor | News (+): Stripe raised headcount and salaries in London last year despite layoffs - eFinancialCareers | News (!): Stripe raised headcount and salaries in London last year despite layoffs - eFinancialCareers",
+      "Visa Evidence": "Registry: NL IND Recognized Sponsor | News (+): Stripe inks massive Chicago office lease expansion - Crain's Chicago Business | News (!): Stripe raised headcount and salaries in London last year despite layoffs - eFinancialCareers",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Commercial Ops, ROI Modeling & GTM Strategy",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study",
       "Gaps Mitigation": "No major gaps detected",
@@ -20465,7 +20465,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "Sponsorship Risk (Layoffs/Freeze in News)",
       "Can Sponsor": "Caution",
-      "Visa Evidence": "Registry: NL IND Recognized Sponsor | News (+): Stripe raised headcount and salaries in London last year despite layoffs - eFinancialCareers | News (!): Stripe raised headcount and salaries in London last year despite layoffs - eFinancialCareers",
+      "Visa Evidence": "Registry: NL IND Recognized Sponsor | News (+): Stripe inks massive Chicago office lease expansion - Crain's Chicago Business | News (!): Stripe raised headcount and salaries in London last year despite layoffs - eFinancialCareers",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Commercial Ops, ROI Modeling & GTM Strategy",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Client-Facing Solutions, Pre-Sales & Discovery: Owned requirements & RCA across 5+ customers at Indo-MIM (+15% reliability); partnered with execs on client ROI proposals at Xo Pack",
       "Gaps Mitigation": "No major gaps detected",
@@ -20885,6 +20885,26 @@
       "source": "Inc42 India",
       "region": "India",
       "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
+      "link": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/",
+      "published": "Sat, 05 Dec 2026 11:18"
+    },
+    {
+      "source": "Inc42 India",
+      "region": "India",
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "title": "InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
+      "link": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/",
+      "published": "Sat, 05 Dec 2026 10:14"
+    },
+    {
+      "source": "Inc42 India",
+      "region": "India",
+      "company_hint": "",
       "amount_label": "$219Mn",
       "round_stage": "",
       "title": "From Astrobase To Secret Alchemist  — Indian Startups Raised About $219 Mn This Week",
@@ -20900,16 +20920,6 @@
       "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
       "link": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
       "published": "Fri, 04 Dec 2026 09:56"
-    },
-    {
-      "source": "Inc42 India",
-      "region": "India",
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "title": "SUK-M Bags Funding To Develop Nuclear Power For Industrial Users",
-      "link": "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users/",
-      "published": "Fri, 04 Dec 2026 04:48"
     },
     {
       "source": "TechCrunch Venture",
@@ -21010,23 +21020,9 @@
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "Why Europe's Best Energy Startups Are Leaving - Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGdxQTV0VnlhSzZkU0pUOG9QQTlqcmttZkotQzB3WnNsdHc1Mk1pelJ1M1ZEa3hQWDV2SE43dGJPVlRZaHlRSDFwdGtDNUFpeTg2T29ELVBDZ05WQ3pzZEFvTVZOQjBxTFNQNFlXVUgxWFFFSHhvV3hnSHRZMjNHSE5xcXNIUzRENDhWWktVNUw3ZjVFXzhpd1doelFDclNuNEE5V3FvcW1HQdIBrwFBVV95cUxPZ3plb0xfSlQwcmNBOS1JZHNzMXF3dGhIalQzYi1hMU9Jb0pXcjlWbWtBZkRjS3pfOERieFVzV0lzRXdQNW56bDVNVEZDYTRvNWNzUGFFVmVXb1c4M3A5N1puYnNENkcwVGRKMTY4RGNIdVRfOUo0VGFVWTcwdlBRZEhJOVI0SnZVcVZtU1N5MHJMYmFfeW5rZjVDbm1ZMzhGNlZTQjRjeUJ3Z2tuWWw4?oc=5",
-      "published": "Mon, 13 Apr 2026 07:00"
-    },
-    {
-      "source": "Europe Visa & Expansion News",
-      "region": "Europe / Visa",
       "title": "IPR-intensive industries drive Europe’s economy, trade and startup funding - epo.org",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzBRcjQxNHBDbzdIUHJ6NE9PaWl5R281ZFJXeXdPMEV3ZzllRzVzS2Q4UmtrcldXNTNfcDR3RVRnV2lwOG1iUmxlbHRnckpKX24zc1ZKalh4dDdsOWN0b1dLTWtMZE5YN1hydno3eVpEVGxwUXFOaTZWNXRnVFZjZHpNV0gxZTRzREhhWUg3bkViQXRxdHQwUEVxVnJFZTNBdVZFLXpPbjhzZFN3bXgwNThn?oc=5",
       "published": "Thu, 29 Jan 2026 08:00"
-    },
-    {
-      "source": "Europe Visa & Expansion News",
-      "region": "Europe / Visa",
-      "title": "European startups: why the continent's \"unicorns\" head to the USA - nss magazine",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10TkhydnM4WVYyZE1Ua040ZENrLW12ekY0eEhsaHY0SGlkVnNKVG9YTElWTHJJVVNIT1gyTktramFfc2V4YW1YR2xaWjN3RHcxZmo3N2hIcmlTRk1fOGk2NEZqM0Mxb2FiaWZQY1dobjBuRVduWkE?oc=5",
-      "published": "Sat, 26 Sep 2026 07:00"
     },
     {
       "source": "Europe Visa & Expansion News",
@@ -21064,6 +21060,20 @@
       "published": "Mon, 09 Nov 2026 08:00"
     },
     {
+      "source": "Europe Visa & Expansion News",
+      "region": "Europe / Visa",
+      "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMUo2UlBtR1JtQkl1cFV6Mzh4b3VSanFCYUZpbi1ILUIyUzNLNzFnVmNVRGJweDViWVotV1NETlFSWkRVME5EQ0VwYWJQSjlReDZObTdZS1k0el9TWTY5cnhuSW9FdVBtYXN6Z1BuZHlBQzduN3BodzlYOWhqTFJZOERtMm1RMENMMnM3QVVDeUd6M2NDMmhRSGM2eHdRWEhNaUtzeGNZcF9BbDRrcHB2OVRqRVhzLXBXM3hTT1ZtckZNTHpMSUg4dGNQR1NXYkNKMEZ1MU1vaXcxWkRWNUdqekpreFBiS01X0gHuAUFVX3lxTE5MRGFKcjVqVVQ4cVhMb3NJNW9YcDdIbllDOEwzSjMxUkFfZ2w0YWlBejRrVDlGd01ra25naUstbDNlZWRHSnhJMDFMbWc4cUhTT1haaHI5V0k0MGV2X3djeWhfWUx6d2cwcm1EVWY3OGIyVDVjWHpyTk85Y1dTcVhlLUdncERQV1pOb1VLb0FHZTk1WE9QZW5EQ181Ul9xanNjaFEwN21vd0pueVdwVDdmT01zcTAtODhwSURIQ04tMVlJWXdINmRYeEhUaHZSZUY5Z0xxRWhSd2lUZ2RrSENFXzVVSkRjRnZHbDU4Q0E?oc=5",
+      "published": "Sun, 08 Nov 2026 08:00"
+    },
+    {
+      "source": "Europe Visa & Expansion News",
+      "region": "Europe / Visa",
+      "title": "Rs 1.68 crore in Dublin vs Rs 90 lakh in Bengaluru: Which job should he choose? - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWEtBOENrbWtTY2tZRHdFTkdsbHp5bUZiNnd4UTFCZlJyb0pmLU9wNHpFQTltQjlwXzA1SmxOVVpSbEhiN2pOdzc5UHBuOWg2NTk2TFl1OFhmcFprbmFxNGZURTBacVJrNURVLTNWNXVMeWp1TUhCc2JYWUFmd0UxUzA4cS11UjhxQTVvUzNaVnJvTmQ0c25DNU5GOS1SOUpMS2ZVYnlRNmE4TFR2Y1ExbjVSaXFubmstQzhfeUxrLXgxMWtlanZSc04zeTdjWlRaOUhraFBoclp2bERST19zczVSMTYzbGNVQmFF0gHwAUFVX3lxTFBNaWZ0eFltQy1xVDBERkItUVo1eFJ2alRsYmFWRFNKbWg3T3dyZWZtekkyUjdBWVJhSWlpUWNEWmdPZnItb0tSZHZFQjV3MzRxLXJxS1BxQW8yZ1N2Q2E2cDNObW9XYjkxNDUzVG84dFFaMXViWnlmYTJhSVdycE8tbTEyWGw2V3NEb3RVbkIwbWZkUmRFdlp0MkstaW1YaVYzcTY5U1A4bE5SUzByNjNTRnBUUy1QM1Z1a0FoTDRrS0QyVFNpTW1SQUt6dGpJaWdOTFdmakNKeTJiV1Myd09aYmtyd0xoZS1YMy02Smo2Tg?oc=5",
+      "published": "Fri, 21 Aug 2026 07:00"
+    },
+    {
       "source": "NL / DE / IE Hiring & Funding",
       "region": "Europe / Visa",
       "title": "Dublin digestive health-tech start-up FoodMarble raises $8.9m - Silicon Republic",
@@ -21080,16 +21090,16 @@
     {
       "source": "NL / DE / IE Hiring & Funding",
       "region": "Europe / Visa",
-      "title": "Anthropic-backed startup aims to give Europe an AI edge against consulting giants - Luxembourg Times",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQblB4LTVkSmZJMkpCNXQtcXJiTFk2aGR3aEMxUzF1Snpmbm5NdHp5dHhobXFoczUwN1VsVDJpc0YyRWxZdjRQdjYtNEh1NWY0b1lYajBtYmZqU1ZOTnFnNktkT2lHY3p0RHBjcjlReFhVYmRrMjEtRFJhQml1ZnRZaU45TkxYcDRKemk4cURscjhBX1o3SEJWUzlHb1l2TkpfMjNyMnVOMHRLeHdWaHhnLXl2UE9GUzRfcTI2Zmt2LXJ0NFc3WVpBZWhaaEg0VkdjZnY1UXlB?oc=5",
-      "published": "Tue, 24 Nov 2026 18:33"
+      "title": "Madrid’s Orbio raises €18.09 million Series A to scale AI workforce platform for frontline teams - EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZHNDdGFhR2hlX1ViWmJ5T3dlVmlBVE9nZUpUWVlyeW1kRjk3Rmhiem02dHA0TEVjN05sNHMwYlotM3hhQl9sMElIY0VkRXFIcmpaWF9yQU5BcUswTElWUTNYSGpkbmk4X2w0QmM0SGFTaFpNSFI5QVhtNUpsWkVCNG8yZTNmRm5TWnNha0pMS01Zd20tRTZtOUpGUUxubnM5ajBYWFdhT250dGJJUHZSRmZVYXdzOUx0UnFfbWYyVTRidFdZTzlWVkc4NXI?oc=5",
+      "published": "Mon, 15 Jun 2026 07:00"
     },
     {
       "source": "NL / DE / IE Hiring & Funding",
       "region": "Europe / Visa",
-      "title": "Madrid’s Talky raises €1.5 million to teach AI the unwritten rules of accounting - EU-Startups",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY3VnYktoenR1RktaZGZvQktmdGpXengtVkZyMnRCZkc3S2xPblJoOG5HQWRzNjZjdFY1OEMxOV9pV09nNHdLaWNSRzdUN3RVYzlRekhaMV9Bc19YWGthRmUzNWc5LU41TVRBaGY1WHhRM2hiWFVVQnFNSWs3ZnNHbEJvVERUQ2F1THgyVEliZXZkQUVpUk9BUlBudTQ1Y2NvcWtFblJ1WS1IdTRvaDk5TjcxTXNnUW8?oc=5",
-      "published": "Fri, 30 Oct 2026 07:00"
+      "title": "Peec, one of Berlin’s rising startups, more than doubled annualized revenue in months to $10M, sources say - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdk9YNVJWaklKZU5vSUVpVHhSNXBqNjhKaXR5YklYMUFILVZlc29xWDZHcUVCWFRsRmQyUzZOSDNUSF91UENkTGRBQUxIWmUxUDdaUk9rdDZtLXBnejhYWUJGMUNKRVpvN0lDWmN1eGdxN3hraGVvXzJCVVJsYVZVUW1VYmFOTlZGaVVHRnhIWTE2RGFiZWZZMGVZNFUyUVpKenBTMkdiOWYyVS1kVHR5Q0dVaG1Zamc1cHZLS2xyOGZBNVhIZE1tN3lLckdUNnhyWGc?oc=5",
+      "published": "Sat, 23 May 2026 07:00"
     },
     {
       "source": "NL / DE / IE Hiring & Funding",
@@ -21101,16 +21111,9 @@
     {
       "source": "NL / DE / IE Hiring & Funding",
       "region": "Europe / Visa",
-      "title": "Berlin-based Integral raises €18 million to deliver AI-run accounting, tax and payroll services to SMEs - EU-Startups",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnFISGFBcFVvMjlmNlV5WGVpblUwZnczSzNJTEswZ2xCSzhWN2NhX0F0LV9YaW9jMk9QMTdPSGFKUUhEbHoySGo0VHNxY3ZtenFuakNzQ1hxR3Q4U1VkbzFud09takFjSy1VanpKV1ZIMExJUGQ0MmQ5VG5LaVRGQmtjLThtdmdkVmFqbTFld1VEajR3T1I4aGY4ZFZWQ044Z2pybVo2d0FzTGNhMFB1b1J2eFNlam80cERoVWc4cXZseWt6M2RtVjNxbS0xaFpvRGk4V1JR?oc=5",
-      "published": "Wed, 16 Sep 2026 07:00"
-    },
-    {
-      "source": "NL / DE / IE Hiring & Funding",
-      "region": "Europe / Visa",
-      "title": "Dubsof raises $6.5m to double Dublin team - Think Business",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbE1UcHFIMF9zalhpT3gyM2FSM2NwS0pYWXhnZFR3dld4YnFpRVRWcmI5eEYwcWJEMVJCeWVQa21ZSklrUS1WQms3VjZIWlppMUJOcEVjb2tKc1RWN2lUS1E2R016ZTRuYVVnRURsbERRcWNNUnNpeVR6ZURXSndJYVdJWUNWTFgxTlE?oc=5",
-      "published": "Tue, 13 Oct 2026 07:00"
+      "title": "Anthropic-backed startup aims to give Europe an AI edge against consulting giants - Luxembourg Times",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQblB4LTVkSmZJMkpCNXQtcXJiTFk2aGR3aEMxUzF1Snpmbm5NdHp5dHhobXFoczUwN1VsVDJpc0YyRWxZdjRQdjYtNEh1NWY0b1lYajBtYmZqU1ZOTnFnNktkT2lHY3p0RHBjcjlReFhVYmRrMjEtRFJhQml1ZnRZaU45TkxYcDRKemk4cURscjhBX1o3SEJWUzlHb1l2TkpfMjNyMnVOMHRLeHdWaHhnLXl2UE9GUzRfcTI2Zmt2LXJ0NFc3WVpBZWhaaEg0VkdjZnY1UXlB?oc=5",
+      "published": "Tue, 24 Nov 2026 18:33"
     },
     {
       "source": "NL / DE / IE Hiring & Funding",
@@ -21122,6 +21125,13 @@
     {
       "source": "NL / DE / IE Hiring & Funding",
       "region": "Europe / Visa",
+      "title": "Madrid’s Talky raises €1.5 million to teach AI the unwritten rules of accounting - EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY3VnYktoenR1RktaZGZvQktmdGpXengtVkZyMnRCZkc3S2xPblJoOG5HQWRzNjZjdFY1OEMxOV9pV09nNHdLaWNSRzdUN3RVYzlRekhaMV9Bc19YWGthRmUzNWc5LU41TVRBaGY1WHhRM2hiWFVVQnFNSWs3ZnNHbEJvVERUQ2F1THgyVEliZXZkQUVpUk9BUlBudTQ1Y2NvcWtFblJ1WS1IdTRvaDk5TjcxTXNnUW8?oc=5",
+      "published": "Fri, 30 Oct 2026 07:00"
+    },
+    {
+      "source": "NL / DE / IE Hiring & Funding",
+      "region": "Europe / Visa",
       "title": "Legal-tech Newcode raises Series A, bringing total funding to €17m - Silicon Republic",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUQ1cFN6TnZ4V05GRUtvVHhHaHd6eHVsQVRmN0pKZGZ3NHhQRVBNRUlQcThISmVXUENYZm1zQzJJOUN4Sm1TWWd4Y2ZHeUNxd3NNeEc3M3FZV0pud3FBbzVBYk43RG1Fd19pZFpRblVqWkhCUEtlTGlIU0VEZDRkQy1YMVFzVW5wR01RZDVoaEpOUE9QS0JGSTBDZFlleTlBdHNTM1NjdVFxQQ?oc=5",
       "published": "Tue, 25 Aug 2026 07:00"
@@ -21129,9 +21139,9 @@
     {
       "source": "NL / DE / IE Hiring & Funding",
       "region": "Europe / Visa",
-      "title": "Wonderful launches India operations, plans to hire 1,000 engineers locally - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUUVFRHhiTlRpVzFCcm0xT0xITGItNlVQVFEyTW95dm9KcnpCaURBbUxrTkdNaERVWmVEYlFpZmF6M3ZzVTBrc3pJSXZnZDhLaWJ2a19PS0dvdV9mbzhzaC04OWRIUGVfVDJBNFByRUNURjhOeWRhWlFzaGtNTzB4S18zRmtBVmk3Mk9ZeG1rVkJtOWp4dkdiQkF5TTlxQWZrS2ZJNk1sWWphdE1lYi1MamtsazJTN3Y5YzQ0NHRTQTJOQkQzbkVnTko2aEtwdDJnSmpESFpEb2k4Z9IB3wFBVV95cUxOeGxhampRRTVFcjkwb0Z1Z05IR0VNS0Z3ZmpIb2ZBcm5oSkpaY0dENkJYSFRDOTVqeXdTRmRFT2ZwVG5Gc0xER0dNbE5kRFJGTUx6REJTRU1BOEk3OGVxNGl6a3YxU0djWlpJamxBMy1DZnVaTjJYN0ItQ0xFM1phTmFhaWFSTmd4bUpaZkFKdTBDYWtIbDdXcy03WHZXbDdXUXdmTjBUSFJGTFZCZ3ZfbGJobi1GMHJWT1lVY3JzUm1lcG1FYVJjekNnZThZSlNScTZBYlN3MVJPTWV1WFNR?oc=5",
-      "published": "Fri, 07 Aug 2026 07:00"
+      "title": "Berlin-based Integral raises €18 million to deliver AI-run accounting, tax and payroll services to SMEs - EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnFISGFBcFVvMjlmNlV5WGVpblUwZnczSzNJTEswZ2xCSzhWN2NhX0F0LV9YaW9jMk9QMTdPSGFKUUhEbHoySGo0VHNxY3ZtenFuakNzQ1hxR3Q4U1VkbzFud09takFjSy1VanpKV1ZIMExJUGQ0MmQ5VG5LaVRGQmtjLThtdmdkVmFqbTFld1VEajR3T1I4aGY4ZFZWQ044Z2pybVo2d0FzTGNhMFB1b1J2eFNlam80cERoVWc4cXZseWt6M2RtVjNxbS0xaFpvRGk4V1JR?oc=5",
+      "published": "Wed, 16 Sep 2026 07:00"
     }
   ]
 }

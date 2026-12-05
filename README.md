@@ -9,7 +9,7 @@ Unlike generic job boards or raw scrapers, this radar scans **YC 2023–2027 sta
 ## Live Snapshot
 
 <!-- RADAR_STATS:START -->
-- **Last Auto-Sync:** `2026-12-05T05:54:17Z`
+- **Last Auto-Sync:** `2026-12-05T15:10:44Z`
 - **Raw Startup Roles Scanned:** `5061` roles across `872` startups
 - **Career Santi Qualified Roles (≥3.5/5):** `45` roles (**7** Apply Immediately ≥4.5/5 • **38** Good Match ≥4.0/5 • **45** EU / India / Worldwide)
 - **Matched Tracks:** BizOps, Strategy & Ops (`19`), Solutions & Deployment (`16`), Data, Growth & Analytics (`5`), Founder's Assoc & CoS (`3`), Climate, EV & Industrial (`2`)
