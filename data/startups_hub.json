@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T20:17:11Z",
-  "as_of_date": "2026-12-04",
-  "total_startups": 871,
-  "raw_jobs_scanned": 5054,
+  "generated_at": "2026-12-05T05:54:17Z",
+  "as_of_date": "2026-12-05",
+  "total_startups": 872,
+  "raw_jobs_scanned": 5061,
   "total_jobs": 45,
   "apply_now_count": 7,
   "good_fit_count": 38,
@@ -38,7 +38,7 @@
     "uk_gov_count": 123775
   },
   "link_health": {
-    "checked_at": "2026-12-04T20:17:11Z",
+    "checked_at": "2026-12-05T05:54:17Z",
     "total_urls": 109,
     "summary": {
       "ok": 109,
@@ -254,7 +254,7 @@
       "Source URL": "https://elevenlabs.io",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Voice AI startup ElevenLabs reportedly seeking new funding at $33B valuation - SiliconANGLE",
+      "Visa Evidence": "News (+): ElevenLabs in Early Talks for Funding at $33 Billion Value - Bloomberg.com",
       "Matched Roles": "2",
       "link_status": "ok"
     },
@@ -338,7 +338,7 @@
       "Source URL": "https://pleo.io",
       "Visa Verdict": "Sponsorship Risk (Layoffs/Freeze in News)",
       "Can Sponsor": "Caution",
-      "Visa Evidence": "Registry: UK Licensed Skilled Worker Sponsor | News (+): Photon-IV Awarded CSA Funding for pLEO Satellite IoT Technology - Canadian Defence Review | News (!): Pleo layoffs follow its finance AI agent launch by a day - The Next Web",
+      "Visa Evidence": "Registry: UK Licensed Skilled Worker Sponsor | News (+): Embat Launches Global Banking Product and Appoints Pleo’s Álvaro Dexeus to Lead Expansion - FF  | News (!): Pleo layoffs follow its finance AI agent launch by a day - The Next Web",
       "Matched Roles": "1",
       "link_status": "ok"
     },
@@ -485,7 +485,7 @@
       "Source URL": "https://datadoghq.com",
       "Visa Verdict": "Confirmed Past Sponsor (NL IND Recognized Sponsor & UK Licensed Skilled Worker Sponsor)",
       "Can Sponsor": "Yes (Verified)",
-      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Datadog's Global Expansion Accelerates: Can It Drive More Revenues? - Yahoo Finance",
+      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Upwind raises $400M after walking away from Datadog acquisition offer - TechCrunch",
       "Matched Roles": "1",
       "link_status": "ok"
     },
@@ -527,7 +527,7 @@
       "Source URL": "https://cognition.ai",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Cognition Raises $3B at $78B Valuation - Briefs Finance",
+      "Visa Evidence": "News (+): Cognition Raises Three Billion Dollars - App Developer Magazine",
       "Matched Roles": "1",
       "link_status": "ok"
     },
@@ -8890,27 +8890,6 @@
       "link_status": "ok"
     },
     {
-      "Company": "Miracle",
-      "Company Layer": "Startup",
-      "Batch / Round": "Winter 2023",
-      "Stage": "Early",
-      "VC Backers": "Y Combinator",
-      "Team Size": "7",
-      "Size Tier": "True Founding (1–10)",
-      "Industry": "Healthcare, Drug Discovery and Delivery",
-      "One-Liner": "Accelerate clinical trials with real-time, actionable insights",
-      "ATS Source": "YC Work at a Startup",
-      "Region": "Global / YC",
-      "Website": "http://www.miracleml.com",
-      "Career Link": "https://www.ycombinator.com/companies/miracle#jobs",
-      "Source URL": "https://www.ycombinator.com/companies/miracle",
-      "Visa Verdict": "Uncertain (Seed)",
-      "Can Sponsor": "Uncertain",
-      "Visa Evidence": "Stage: Early",
-      "Matched Roles": "0",
-      "link_status": "unchecked"
-    },
-    {
       "Company": "Minicor",
       "Company Layer": "Startup",
       "Batch / Round": "Spring 2026",
@@ -11228,7 +11207,7 @@
       "VC Backers": "Y Combinator",
       "Team Size": "3",
       "Size Tier": "True Founding (1–10)",
-      "Industry": "B2B",
+      "Industry": "B2B, Human Resources",
       "One-Liner": "The ATS for humans and agents.",
       "ATS Source": "YC Work at a Startup",
       "Region": "Global / YC",
@@ -11709,7 +11688,7 @@
       "Batch / Round": "Spring 2026",
       "Stage": "Early",
       "VC Backers": "Y Combinator",
-      "Team Size": "4",
+      "Team Size": "5",
       "Size Tier": "True Founding (1–10)",
       "Industry": "Healthcare",
       "One-Liner": "AI-native CRO for clinical trial operations",
@@ -13111,6 +13090,27 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Experiential Labs",
+      "Company Layer": "Startup",
+      "Batch / Round": "Summer 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "2",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "B2B, Infrastructure",
+      "One-Liner": "Open source AI gateway that turns your traffic into better models",
+      "ATS Source": "YC Work at a Startup",
+      "Region": "Global / YC",
+      "Website": "https://experientiallabs.ai",
+      "Career Link": "https://www.ycombinator.com/companies/experiential-labs#jobs",
+      "Source URL": "https://www.ycombinator.com/companies/experiential-labs",
+      "Visa Verdict": "Uncertain (Seed)",
+      "Can Sponsor": "Uncertain",
+      "Visa Evidence": "Stage: Early",
+      "Matched Roles": "0",
+      "link_status": "unchecked"
+    },
+    {
       "Company": "Exonic",
       "Company Layer": "Startup",
       "Batch / Round": "Fall 2025",
@@ -14224,6 +14224,27 @@
       "link_status": "ok"
     },
     {
+      "Company": "Decoda Health",
+      "Company Layer": "Startup",
+      "Batch / Round": "Summer 2023",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "19",
+      "Size Tier": "Early Seed (11–30)",
+      "Industry": "Healthcare, Healthcare IT",
+      "One-Liner": "The all-in-one EMR built for med spas and elective care",
+      "ATS Source": "YC Work at a Startup",
+      "Region": "Global / YC",
+      "Website": "https://decodahealth.com/",
+      "Career Link": "https://www.ycombinator.com/companies/decoda-health#jobs",
+      "Source URL": "https://www.ycombinator.com/companies/decoda-health",
+      "Visa Verdict": "Uncertain (Seed)",
+      "Can Sponsor": "Uncertain",
+      "Visa Evidence": "Stage: Early",
+      "Matched Roles": "0",
+      "link_status": "unchecked"
+    },
+    {
       "Company": "Decisional AI",
       "Company Layer": "Startup",
       "Batch / Round": "Summer 2024",
@@ -14607,7 +14628,7 @@
       "Batch / Round": "Winter 2026",
       "Stage": "Early",
       "VC Backers": "Y Combinator",
-      "Team Size": "3",
+      "Team Size": "4",
       "Size Tier": "True Founding (1–10)",
       "Industry": "Fintech, Credit and Lending",
       "One-Liner": "Agentic Mortgage Origination",
@@ -19269,7 +19290,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "Remote / EOR Possible",
       "Can Sponsor": "Likely (Remote/EOR)",
-      "Visa Evidence": "News (+): Voice AI startup ElevenLabs reportedly seeking new funding at $33B valuation - SiliconANGLE",
+      "Visa Evidence": "News (+): ElevenLabs in Early Talks for Funding at $33 Billion Value - Bloomberg.com",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Commercial Ops, ROI Modeling & GTM Strategy",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study",
       "Gaps Mitigation": "Stretch years (2–3 yrs asked vs ~1.5 yrs): Mitigate by highlighting Indo-MIM full-time impact (+20% OTD) + IE Consulting/AI Lab delivery.",
@@ -19363,7 +19384,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Voice AI startup ElevenLabs reportedly seeking new funding at $33B valuation - SiliconANGLE",
+      "Visa Evidence": "News (+): ElevenLabs in Early Talks for Funding at $33 Billion Value - Bloomberg.com",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Commercial Ops, ROI Modeling & GTM Strategy",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study",
       "Gaps Mitigation": "No major gaps detected",
@@ -19739,7 +19760,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Cognition Raises $3B at $78B Valuation - Briefs Finance",
+      "Visa Evidence": "News (+): Cognition Raises Three Billion Dollars - App Developer Magazine",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Commercial Ops, ROI Modeling & GTM Strategy",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study",
       "Gaps Mitigation": "No major gaps detected",
@@ -20303,7 +20324,7 @@
       "Language Reason": "English posting with no local language blocker detected",
       "Visa Verdict": "Sponsorship Risk (Layoffs/Freeze in News)",
       "Can Sponsor": "Caution",
-      "Visa Evidence": "Registry: UK Licensed Skilled Worker Sponsor | News (+): Photon-IV Awarded CSA Funding for pLEO Satellite IoT Technology - Canadian Defence Review | News (!): Pleo layoffs follow its finance AI agent launch by a day - The Next Web",
+      "Visa Evidence": "Registry: UK Licensed Skilled Worker Sponsor | News (+): Embat Launches Global Banking Product and Appoints Pleo’s Álvaro Dexeus to Lead Expansion - FF  | News (!): Pleo layoffs follow its finance AI agent launch by a day - The Next Web",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Commercial Ops, ROI Modeling & GTM Strategy",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study",
       "Gaps Mitigation": "No major gaps detected",
@@ -20397,7 +20418,7 @@
       "Language Reason": "Client-facing / GTM role in Germany, Remote typically expects local fluency",
       "Visa Verdict": "Confirmed Past Sponsor (NL IND Recognized Sponsor & UK Licensed Skilled Worker Sponsor)",
       "Can Sponsor": "Yes (Verified)",
-      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Datadog's Global Expansion Accelerates: Can It Drive More Revenues? - Yahoo Finance",
+      "Visa Evidence": "Registry: NL IND Recognized Sponsor, UK Licensed Skilled Worker Sponsor | News (+): Upwind raises $400M after walking away from Datadog acquisition offer - TechCrunch",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Client-Facing Solutions, Pre-Sales & Discovery",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Client-Facing Solutions, Pre-Sales & Discovery: Owned requirements & RCA across 5+ customers at Indo-MIM (+15% reliability); partnered with execs on client ROI proposals at Xo Pack | Product Discovery, Agile & Financial Modeling: Led AI EdTech MVP in 2-week Jira sprints (100+ user surveys); built 3-statement/DCF models ($10B+ company & Oklo SMR)",
       "Gaps Mitigation": "No major gaps detected",
@@ -20864,6 +20885,16 @@
       "source": "Inc42 India",
       "region": "India",
       "company_hint": "",
+      "amount_label": "$219Mn",
+      "round_stage": "",
+      "title": "From Astrobase To Secret Alchemist  — Indian Startups Raised About $219 Mn This Week",
+      "link": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
+      "published": "Sat, 05 Dec 2026 03:30"
+    },
+    {
+      "source": "Inc42 India",
+      "region": "India",
+      "company_hint": "",
       "amount_label": "$11Mn",
       "round_stage": "",
       "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
@@ -20879,16 +20910,6 @@
       "title": "SUK-M Bags Funding To Develop Nuclear Power For Industrial Users",
       "link": "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users/",
       "published": "Fri, 04 Dec 2026 04:48"
-    },
-    {
-      "source": "Inc42 India",
-      "region": "India",
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "title": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
-      "link": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
-      "published": "Thu, 03 Dec 2026 15:06"
     },
     {
       "source": "TechCrunch Venture",
@@ -20982,16 +21003,16 @@
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "How governments are winning the Tech talent war - EU-Startups",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnUwNG1Gc0Y4YW5wblZZNUlUcjMzakIwMHRpd0JIeTJUZUtlWThPdVZGZmtycGZZYkh0bjJkWi1sS1hDdkpnNWx0Um9Tb1NDaVRzV3l2Z2t4Wk8zY0VOQWh4OER4dUYwSHh3TXF3MzFnX1hSbmo4RDBzcTNsa0FlZEw1SmZ3N25nU0hpVQ?oc=5",
-      "published": "Thu, 01 Oct 2026 07:00"
+      "title": "Expanding to the US? What European founders should prepare first (Sponsored) - EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcW5MeUVESnM4OTluV01sazhiYmVPX0V3LXV5TUxqQUxSTWR3aWU5ZEczbjBIUjdpRlU4YTZWbXd0ekFtLWdIX3VWbFdNVEJSR21oMmRyS0lXY29vRmpjYTY5ZGNVUVE1djc5WmJDVl9uU0VabE9kcEhISW9CckpqQ25ob0pGOUlXdTJGcWJyd01KR0dmcjRnTk9aVHFlMWswZHNncHJZMGxXcDc3cDZ3?oc=5",
+      "published": "Wed, 23 Sep 2026 07:00"
     },
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "Moving to Europe from the USA : Top 10 Relocation Considerations - Get Golden Visa",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zQU9fVGdGaWxZN0RHRlNyOUk2b25TcDJ1Wi1lTmFSaGZJOVczYlVOcGthdFFlajl2RXF5VmtoYTBlQTRmOXIwMmdidkNlNDBmWnRnODJRTnFaSXJTZ0VlSA?oc=5",
-      "published": "Mon, 28 Sep 2026 07:00"
+      "title": "Why Europe's Best Energy Startups Are Leaving - Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGdxQTV0VnlhSzZkU0pUOG9QQTlqcmttZkotQzB3WnNsdHc1Mk1pelJ1M1ZEa3hQWDV2SE43dGJPVlRZaHlRSDFwdGtDNUFpeTg2T29ELVBDZ05WQ3pzZEFvTVZOQjBxTFNQNFlXVUgxWFFFSHhvV3hnSHRZMjNHSE5xcXNIUzRENDhWWktVNUw3ZjVFXzhpd1doelFDclNuNEE5V3FvcW1HQdIBrwFBVV95cUxPZ3plb0xfSlQwcmNBOS1JZHNzMXF3dGhIalQzYi1hMU9Jb0pXcjlWbWtBZkRjS3pfOERieFVzV0lzRXdQNW56bDVNVEZDYTRvNWNzUGFFVmVXb1c4M3A5N1puYnNENkcwVGRKMTY4RGNIdVRfOUo0VGFVWTcwdlBRZEhJOVI0SnZVcVZtU1N5MHJMYmFfeW5rZjVDbm1ZMzhGNlZTQjRjeUJ3Z2tuWWw4?oc=5",
+      "published": "Mon, 13 Apr 2026 07:00"
     },
     {
       "source": "Europe Visa & Expansion News",
@@ -21003,30 +21024,30 @@
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "8 Countries Paying People To Move There In 2026 - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUG9FWnhSR2pQeHE4Z1BnYWt6bW5GQ3pqOVFFUThLTEF3TnRLdnB0Z18zOU5DUGpGUEtMNHNpekhONDJCamhQWXVfVkltTDFWYzVkT1NURDhiVDdiaEJKc3FvVGVXVFRjaWJBNGhMUGpWb1pBY2JpTFRVUV9idU5pcXhDNGFVM1lhQ1J2VTkwZTlLZHRHZGY2cHBMNzJuNVY4QlFj?oc=5",
-      "published": "Sat, 14 Mar 2026 07:00"
+      "title": "European startups: why the continent's \"unicorns\" head to the USA - nss magazine",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10TkhydnM4WVYyZE1Ua040ZENrLW12ekY0eEhsaHY0SGlkVnNKVG9YTElWTHJJVVNIT1gyTktramFfc2V4YW1YR2xaWjN3RHcxZmo3N2hIcmlTRk1fOGk2NEZqM0Mxb2FiaWZQY1dobjBuRVduWkE?oc=5",
+      "published": "Sat, 26 Sep 2026 07:00"
     },
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "Fast-Track International Hiring in the Netherlands - Boundless Immigration",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tVzJFZEgwMl92SUl4SVhRdC1vbk5LaEhTOXVMZlRFUXRqZ096Q0o2TzM2b2FPdW53cFVoLWF4TXdxWUw3bHBqd1dETjdJSndHNUtZbkZ2c2dSWGRobTV1ck9tWi1Ibm13WjI3Sw?oc=5",
-      "published": "Wed, 08 Oct 2025 07:00"
+      "title": "Could Burnham’s New EU Deal Give Britain’s Tech Startups Access To Europe’s Talent? - TechRound",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTJMSjEyTVdlTXdrZkJwcUp3ejlFU2xQVUtRV25zckozNlQzcWJ6SV85X19KWXd1TVNHdU1kdFpsb1F4Snc1N0puRUNlYlJUWWxybzYySmNnTEt1LV9ZUlRoa2UwNGVOX0IzWXVCTWtFTURySFY2Um9nbTlFejNoWnZGaHAtaW9oczh5a0xlMUVEMGJVUS0tdFRLdkdJTXk2a0pzejhVZ0kzdXlBNmZhdFBKaw?oc=5",
+      "published": "Mon, 23 Nov 2026 15:04"
     },
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "The best countries to get a startup visa in 2026 - Expatica",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXdBNGxrc0ZpVkVHZkhjWlBFbHVrZktBZ1RWdVgwRUVocjR0QmFEWUMyUnBoeHJIRmF6ZGlOWVFxNFFNb1VkNktNU2k2TktJUE5oVWNsVWhoVUtXOTZ0MGZiV3M3akRfMExKUENYVEx3bm9YY2VuaFMtd3pCRHFtcV9PQS1adw?oc=5",
-      "published": "Fri, 23 May 2025 07:00"
+      "title": "Countries paying you to move there in 2026 - qz.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtbUxPNXhlZy02UkV2ZmoyM3FXQ2xHVF9DT1VqRzkzNFFiTndQWkxJb3oyLXluWjY2Q2tRbHRHcm1Fck1BTTh3cmFmQ21JZFZZV1dacXRUZ19KRHN1VmpyT2hOZVo?oc=5",
+      "published": "Wed, 02 Sep 2026 07:00"
     },
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "Work Relocation: Why Professionals Are Choosing These 4 Countries? - The Recursive",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQzRuWDAtU0c1X014RWtBa2dNWXRTVTR4bWdGYTBNbTBQbko4dFN3ZGl1am5ubC1fVzNMZUdxRjN6QUxkcTBxTllUdDlvM3A2R2Y3WlVzVEFrcEZoTDltWTVNVlA3bTdLNm5HcE5KMlBXWDFsZDhKSTBwVUZoZWZrU2RZbGhQMG5Kcm4zLWVVXzd5MkZ6S082Q2pUdUh3RGJuSnAwRlplUHhlQmlZ?oc=5",
-      "published": "Thu, 03 Apr 2025 07:00"
+      "title": "Malta Founder Visa in 2026: Routes, Rules and Risks for Non-EU Entrepreneurs - Global Advisory Experts",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN21SUV9iQjRPOEM4RkxJajFUNXFoLTVEQTBaV2l0TEpUUWVzemlfQnVidG1FQTBvbnRuZEM3aVljcmo4c1RFc29uWXF6YXZoT0VoV2VjZ1I0cV9yMU4wUnRmN3ppY0pqcTdidy0xOVN6cnliVk1SRFY5MjFyZkhHQ3BuUHAyNlZvUHp5VWVCZ0R4V3hpT0E?oc=5",
+      "published": "Sun, 22 Nov 2026 06:37"
     },
     {
       "source": "Europe Visa & Expansion News",
@@ -21038,16 +21059,9 @@
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "Estonian hiring and relocation platform Werk raises USD1.3 million - Estonian World",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWJYR3BxU2ZhRTRHQ3pJSDUtTDFZdDMxN3k4M2dSRU5sa0Z2YVJxbHVta0RBcFBLbFVlQ1JzY2dLLTh1aHBGRDRqNGd5OV9saTZfNzUxU3dVVV8wb0VVSHp1aTB1NmtYVzNaMEVBM0I0NHlIV2FoWXp1clIzeWNsRjZrektLQ2tzRlFQdzB4dzJud1J2UnVzUFBrXzMyeTdHeUE0MQ?oc=5",
-      "published": "Thu, 19 May 2022 07:00"
-    },
-    {
-      "source": "NL / DE / IE Hiring & Funding",
-      "region": "Europe / Visa",
-      "title": "Berlin-based Thermosphr raises €9 million to put commercial buildings’ energy management on autopilot - EU-Startups",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUmtaYlpiYUtuZFZWTVhkU3FCTWNGSkFkYVVpSDExREhfcFFfR3Y1V05yQlRuU19HU2F6c052WWg2cjNFUlRYbV90cTZUY3lLd282b1ZpdUZjM1p2WnlsVDBkSmhSRVVlcWlRSDFXSnhJNGpuV2xMVW0wc0lqS1hUVFRkQzN0VmdCOUxMT3Z4djIxX3NpTUFQRVVLNTZPMUtBZXBCRVg0S2l2ZWUtdGVpaFUtSE5FdG1xVklnZjA0S0FUdUhGYklMVm1EYkxOUzhvN1VN?oc=5",
-      "published": "Wed, 02 Dec 2026 07:32"
+      "title": "What Europe can learn from Sweden’s startup success - Startups Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHpGTndPRU9ydlhZWnN3SzFPdnFrNlRsX0VobDNQbnBxVUtnNmN4NVVuSTIyRmx6cW9tNXd2d2ptdXZJQWdISnV4QTFST0lEMTFtYWtReTJzQk1IUmx3REpFX05JOTg5WC1taW1vblpsajBzQXFpMEhUMnpVUnc2RVhwS01RMFE0?oc=5",
+      "published": "Mon, 09 Nov 2026 08:00"
     },
     {
       "source": "NL / DE / IE Hiring & Funding",
@@ -21069,6 +21083,13 @@
       "title": "Anthropic-backed startup aims to give Europe an AI edge against consulting giants - Luxembourg Times",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQblB4LTVkSmZJMkpCNXQtcXJiTFk2aGR3aEMxUzF1Snpmbm5NdHp5dHhobXFoczUwN1VsVDJpc0YyRWxZdjRQdjYtNEh1NWY0b1lYajBtYmZqU1ZOTnFnNktkT2lHY3p0RHBjcjlReFhVYmRrMjEtRFJhQml1ZnRZaU45TkxYcDRKemk4cURscjhBX1o3SEJWUzlHb1l2TkpfMjNyMnVOMHRLeHdWaHhnLXl2UE9GUzRfcTI2Zmt2LXJ0NFc3WVpBZWhaaEg0VkdjZnY1UXlB?oc=5",
       "published": "Tue, 24 Nov 2026 18:33"
+    },
+    {
+      "source": "NL / DE / IE Hiring & Funding",
+      "region": "Europe / Visa",
+      "title": "Madrid’s Talky raises €1.5 million to teach AI the unwritten rules of accounting - EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY3VnYktoenR1RktaZGZvQktmdGpXengtVkZyMnRCZkc3S2xPblJoOG5HQWRzNjZjdFY1OEMxOV9pV09nNHdLaWNSRzdUN3RVYzlRekhaMV9Bc19YWGthRmUzNWc5LU41TVRBaGY1WHhRM2hiWFVVQnFNSWs3ZnNHbEJvVERUQ2F1THgyVEliZXZkQUVpUk9BUlBudTQ1Y2NvcWtFblJ1WS1IdTRvaDk5TjcxTXNnUW8?oc=5",
+      "published": "Fri, 30 Oct 2026 07:00"
     },
     {
       "source": "NL / DE / IE Hiring & Funding",
@@ -21108,9 +21129,9 @@
     {
       "source": "NL / DE / IE Hiring & Funding",
       "region": "Europe / Visa",
-      "title": "Amsterdam's preventive HealthTech Blue Health Intelligence raises €3.4 million to expand across Europe - EU-Startups",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUUlLY2l3aFNlS2tXVDBhZUU4UG4wNUpEVnJVMk8tUDgyeURHRFBDSndWTEFiMG1EUHBJX0NaX1NaTU40eGd6VWN3b0NuaHUzUkJjN1lmX0pyMjhNX2NXWlJ0SkJwQTd3bDAyZC1xS3VaRjRSMlVaVGxBZHpBcXZSNHlFc0hBa1hXdk9RbmxWNGRBX2pudy1OVU53TGhaczd0NmNERDdKVWRhZHF1RVZSOC0yQVZsSEpxLXFROFVEZ2twTl9DbVJaTGI4VXJSVkxFV0RmTmRQSXg1aFk?oc=5",
-      "published": "Wed, 30 Sep 2026 07:00"
+      "title": "Wonderful launches India operations, plans to hire 1,000 engineers locally - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUUVFRHhiTlRpVzFCcm0xT0xITGItNlVQVFEyTW95dm9KcnpCaURBbUxrTkdNaERVWmVEYlFpZmF6M3ZzVTBrc3pJSXZnZDhLaWJ2a19PS0dvdV9mbzhzaC04OWRIUGVfVDJBNFByRUNURjhOeWRhWlFzaGtNTzB4S18zRmtBVmk3Mk9ZeG1rVkJtOWp4dkdiQkF5TTlxQWZrS2ZJNk1sWWphdE1lYi1MamtsazJTN3Y5YzQ0NHRTQTJOQkQzbkVnTko2aEtwdDJnSmpESFpEb2k4Z9IB3wFBVV95cUxOeGxhampRRTVFcjkwb0Z1Z05IR0VNS0Z3ZmpIb2ZBcm5oSkpaY0dENkJYSFRDOTVqeXdTRmRFT2ZwVG5Gc0xER0dNbE5kRFJGTUx6REJTRU1BOEk3OGVxNGl6a3YxU0djWlpJamxBMy1DZnVaTjJYN0ItQ0xFM1phTmFhaWFSTmd4bUpaZkFKdTBDYWtIbDdXcy03WHZXbDdXUXdmTjBUSFJGTFZCZ3ZfbGJobi1GMHJWT1lVY3JzUm1lcG1FYVJjekNnZThZSlNScTZBYlN3MVJPTWV1WFNR?oc=5",
+      "published": "Fri, 07 Aug 2026 07:00"
     }
   ]
 }
