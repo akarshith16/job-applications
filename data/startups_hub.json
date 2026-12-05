@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T15:10:44Z",
+  "generated_at": "2026-12-05T23:48:28Z",
   "as_of_date": "2026-12-05",
   "total_startups": 872,
-  "raw_jobs_scanned": 5061,
+  "raw_jobs_scanned": 5066,
   "total_jobs": 45,
   "apply_now_count": 7,
   "good_fit_count": 38,
@@ -38,10 +38,10 @@
     "uk_gov_count": 123775
   },
   "link_health": {
-    "checked_at": "2026-12-05T15:10:44Z",
-    "total_urls": 109,
+    "checked_at": "2026-12-05T23:48:28Z",
+    "total_urls": 110,
     "summary": {
-      "ok": 109,
+      "ok": 110,
       "protected": 0,
       "broken": 0,
       "unreachable": 0
@@ -170,7 +170,7 @@
       "Source URL": "https://www.sarvam.ai",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Sarvam’s Token Factory Raises India’s AI Inference Stakes - Inc42",
+      "Visa Evidence": "News (+): Sarvam raises $300M Series B - Sarvam AI",
       "Matched Roles": "2",
       "link_status": "ok"
     },
@@ -527,7 +527,7 @@
       "Source URL": "https://cognition.ai",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Cognition Raises Three Billion Dollars - App Developer Magazine",
+      "Visa Evidence": "News (+): Cognition Raises $3B at $78B Valuation - Briefs Finance",
       "Matched Roles": "1",
       "link_status": "ok"
     },
@@ -9683,7 +9683,7 @@
       "Source URL": "https://lovable.dev",
       "Visa Verdict": "Sponsorship Risk (Layoffs/Freeze in News)",
       "Can Sponsor": "Caution",
-      "Visa Evidence": "News (+): Lovable Raises $400M at $13.3B Valuation as Enterprise Use Grows - TechRepublic | News (!): Rocket, an Indian rival to Lovable and Replit, is shutting down - TechCrunch",
+      "Visa Evidence": "News (+): Vibe-coding startup Lovable raises $400 million at $13.3 billion valuation - Reuters | News (!): Rocket, an Indian rival to Lovable and Replit, is shutting down - TechCrunch",
       "Matched Roles": "0",
       "link_status": "ok"
     },
@@ -17719,16 +17719,16 @@
       "Size Tier": "True Founding (1–10)",
       "Industry": "B2B",
       "One-Liner": "AI Native Shopify",
-      "ATS Source": "YC Work at a Startup",
+      "ATS Source": "Ashby (Auto-Discovered)",
       "Region": "Global / YC",
       "Website": "https://amboras.com",
-      "Career Link": "https://www.ycombinator.com/companies/amboras#jobs",
+      "Career Link": "https://jobs.ashbyhq.com/amboras",
       "Source URL": "https://www.ycombinator.com/companies/amboras",
       "Visa Verdict": "Uncertain (Seed)",
       "Can Sponsor": "Uncertain",
       "Visa Evidence": "Stage: Early",
       "Matched Roles": "0",
-      "link_status": "unchecked"
+      "link_status": "ok"
     },
     {
       "Company": "Altur",
@@ -19102,7 +19102,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "No Visa Needed (India)",
       "Can Sponsor": "N/A (India)",
-      "Visa Evidence": "News (+): Sarvam’s Token Factory Raises India’s AI Inference Stakes - Inc42",
+      "Visa Evidence": "News (+): Sarvam raises $300M Series B - Sarvam AI",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Operations, Supply Chain & Process Optimization",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study | Client-Facing Solutions, Pre-Sales & Discovery: Owned requirements & RCA across 5+ customers at Indo-MIM (+15% reliability); partnered with execs on client ROI proposals at Xo Pack",
       "Gaps Mitigation": "No major gaps detected",
@@ -19760,7 +19760,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Cognition Raises Three Billion Dollars - App Developer Magazine",
+      "Visa Evidence": "News (+): Cognition Raises $3B at $78B Valuation - Briefs Finance",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Commercial Ops, ROI Modeling & GTM Strategy",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study",
       "Gaps Mitigation": "No major gaps detected",
@@ -20136,7 +20136,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "No Visa Needed (India)",
       "Can Sponsor": "N/A (India)",
-      "Visa Evidence": "News (+): Sarvam’s Token Factory Raises India’s AI Inference Stakes - Inc42",
+      "Visa Evidence": "News (+): Sarvam raises $300M Series B - Sarvam AI",
       "Matched Skills": "AI & Workflow Automation, Commercial Ops, ROI Modeling & GTM Strategy, Client-Facing Solutions, Pre-Sales & Discovery",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Client-Facing Solutions, Pre-Sales & Discovery: Owned requirements & RCA across 5+ customers at Indo-MIM (+15% reliability); partnered with execs on client ROI proposals at Xo Pack",
       "Gaps Mitigation": "No major gaps detected",
@@ -21006,7 +21006,7 @@
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "Digital Health Jobs at 5 European Startups (Non-Technical) - Digital Boom",
+      "title": "Digital Health Jobs: 5 European Startups Hiring Beyond Engineering - Digital Boom",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDcwdV90VGgwV21LRWU4c0tqVHZ5SmZwMWdrR1BROGZlaTJPenI5c3R4RWVuVFBUNFI3V2dnRGJCWjNXdnhDbllxNk1TSjNlNVpnQmVQeV9OcXd3ODhKNF9qUDA3cXN6c2hlMVJOOEJhV3NPam5SMlZLbkVtYnJkc0Vlc3lTeDBnU01WRXpB?oc=5",
       "published": "Tue, 01 Dec 2026 17:33"
     },
@@ -21062,23 +21062,23 @@
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
+      "title": "Entrepreneurs First crowned a unicorn following $200m fundraise - Sifted",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oNDNIRThMeTk2NTR3WGJKWWhjQVRHX1YwY2FDRWxyR3otZFZMcjZKTUMzYVdvRUpjR2cza09YRlBhNnZBT3p3NVZGMTE0VkptWTgtLVhOTzRxeEZWUlI4bnFSa3VvNURpbDBOdXRONHQyWXNUWGZPUw?oc=5",
+      "published": "Wed, 11 Mar 2026 07:00"
+    },
+    {
+      "source": "Europe Visa & Expansion News",
+      "region": "Europe / Visa",
       "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting - Moneycontrol.com",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMUo2UlBtR1JtQkl1cFV6Mzh4b3VSanFCYUZpbi1ILUIyUzNLNzFnVmNVRGJweDViWVotV1NETlFSWkRVME5EQ0VwYWJQSjlReDZObTdZS1k0el9TWTY5cnhuSW9FdVBtYXN6Z1BuZHlBQzduN3BodzlYOWhqTFJZOERtMm1RMENMMnM3QVVDeUd6M2NDMmhRSGM2eHdRWEhNaUtzeGNZcF9BbDRrcHB2OVRqRVhzLXBXM3hTT1ZtckZNTHpMSUg4dGNQR1NXYkNKMEZ1MU1vaXcxWkRWNUdqekpreFBiS01X0gHuAUFVX3lxTE5MRGFKcjVqVVQ4cVhMb3NJNW9YcDdIbllDOEwzSjMxUkFfZ2w0YWlBejRrVDlGd01ra25naUstbDNlZWRHSnhJMDFMbWc4cUhTT1haaHI5V0k0MGV2X3djeWhfWUx6d2cwcm1EVWY3OGIyVDVjWHpyTk85Y1dTcVhlLUdncERQV1pOb1VLb0FHZTk1WE9QZW5EQ181Ul9xanNjaFEwN21vd0pueVdwVDdmT01zcTAtODhwSURIQ04tMVlJWXdINmRYeEhUaHZSZUY5Z0xxRWhSd2lUZ2RrSENFXzVVSkRjRnZHbDU4Q0E?oc=5",
       "published": "Sun, 08 Nov 2026 08:00"
     },
     {
-      "source": "Europe Visa & Expansion News",
-      "region": "Europe / Visa",
-      "title": "Rs 1.68 crore in Dublin vs Rs 90 lakh in Bengaluru: Which job should he choose? - India Today",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWEtBOENrbWtTY2tZRHdFTkdsbHp5bUZiNnd4UTFCZlJyb0pmLU9wNHpFQTltQjlwXzA1SmxOVVpSbEhiN2pOdzc5UHBuOWg2NTk2TFl1OFhmcFprbmFxNGZURTBacVJrNURVLTNWNXVMeWp1TUhCc2JYWUFmd0UxUzA4cS11UjhxQTVvUzNaVnJvTmQ0c25DNU5GOS1SOUpMS2ZVYnlRNmE4TFR2Y1ExbjVSaXFubmstQzhfeUxrLXgxMWtlanZSc04zeTdjWlRaOUhraFBoclp2bERST19zczVSMTYzbGNVQmFF0gHwAUFVX3lxTFBNaWZ0eFltQy1xVDBERkItUVo1eFJ2alRsYmFWRFNKbWg3T3dyZWZtekkyUjdBWVJhSWlpUWNEWmdPZnItb0tSZHZFQjV3MzRxLXJxS1BxQW8yZ1N2Q2E2cDNObW9XYjkxNDUzVG84dFFaMXViWnlmYTJhSVdycE8tbTEyWGw2V3NEb3RVbkIwbWZkUmRFdlp0MkstaW1YaVYzcTY5U1A4bE5SUzByNjNTRnBUUy1QM1Z1a0FoTDRrS0QyVFNpTW1SQUt6dGpJaWdOTFdmakNKeTJiV1Myd09aYmtyd0xoZS1YMy02Smo2Tg?oc=5",
-      "published": "Fri, 21 Aug 2026 07:00"
-    },
-    {
       "source": "NL / DE / IE Hiring & Funding",
       "region": "Europe / Visa",
-      "title": "Dublin digestive health-tech start-up FoodMarble raises $8.9m - Silicon Republic",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbVlnS2FmMGtFX21VcE1IeUhtTi1IZVc1YW0zMlR6ZFFuU2NmRGhKNGh1cXRyWW5ZWjg5SjhlUGhjTzRQZGxkN2gyRzRmX0x3RGszOVk4ZGg0RnZnbVROUXV2amlZQ3Nzc2szLXpkclg2ZGFQOGpmeUhBcGc1V2Zqbzd2V0VlYTZ3ODZqYnZQQUt5Zlh5T19fUTJ2T1dtWTRFUlNCcA?oc=5",
-      "published": "Wed, 02 Dec 2026 10:06"
+      "title": "Danish podcast platform Podimo raises €31 million and makes fifth acquisition with Berlin’s CampfireFM - EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQekdxeDNabzF5d2Vrdm1iS3NSY3E0WlA5LUlJcUZ6THl6YkNLTUREY19TUDNrTzhlS19jSllRUHlKZTdrQVBQX285UnNLa3owVjc3RUUtcnhwMVpZT2twaFVCQ3pHZTNWQkViX3ZCMWVIWTM2QzdHdUZ1MlJGdGxfRHBuQ1Z1WDJBTkhQTFo2aWdFaDBNYmtCZHJvTU1qcE1qbG1kRUpNSzIzNnpnQkVobzJ5dHdoVHVVZkRfSHMxQTJWVzF1RC1uVnBaM0dQMGtzUzNlMg?oc=5",
+      "published": "Fri, 04 Dec 2026 07:00"
     },
     {
       "source": "NL / DE / IE Hiring & Funding",
@@ -21090,9 +21090,9 @@
     {
       "source": "NL / DE / IE Hiring & Funding",
       "region": "Europe / Visa",
-      "title": "Madrid’s Orbio raises €18.09 million Series A to scale AI workforce platform for frontline teams - EU-Startups",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZHNDdGFhR2hlX1ViWmJ5T3dlVmlBVE9nZUpUWVlyeW1kRjk3Rmhiem02dHA0TEVjN05sNHMwYlotM3hhQl9sMElIY0VkRXFIcmpaWF9yQU5BcUswTElWUTNYSGpkbmk4X2w0QmM0SGFTaFpNSFI5QVhtNUpsWkVCNG8yZTNmRm5TWnNha0pMS01Zd20tRTZtOUpGUUxubnM5ajBYWFdhT250dGJJUHZSRmZVYXdzOUx0UnFfbWYyVTRidFdZTzlWVkc4NXI?oc=5",
-      "published": "Mon, 15 Jun 2026 07:00"
+      "title": "Dublin’s Akara raises $5.5m to accelerate hospital AI tech - Silicon Republic",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSjJYVnItZzRjVEVna1lRdnR1ZEdjdjZZaVRmanIyajhHaWZnY05KMER3aHVlSTVaTTRmU2dFOVdsNDc5aXJBTDFEYS1rTEZvQkY1NnNCLURTV3N2MjBHYU5zTVJza3d4UEdWcjExbjF6NmxTMVJLLXhrRnpOeTVZR0FKaDNvV1dSeTF3aEhQSVdCdzdnNkZiQW9rZUdLUVk?oc=5",
+      "published": "Wed, 11 Nov 2026 08:00"
     },
     {
       "source": "NL / DE / IE Hiring & Funding",
@@ -21125,23 +21125,23 @@
     {
       "source": "NL / DE / IE Hiring & Funding",
       "region": "Europe / Visa",
+      "title": "Madrid’s Orbio raises €18.09 million Series A to scale AI workforce platform for frontline teams - EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZHNDdGFhR2hlX1ViWmJ5T3dlVmlBVE9nZUpUWVlyeW1kRjk3Rmhiem02dHA0TEVjN05sNHMwYlotM3hhQl9sMElIY0VkRXFIcmpaWF9yQU5BcUswTElWUTNYSGpkbmk4X2w0QmM0SGFTaFpNSFI5QVhtNUpsWkVCNG8yZTNmRm5TWnNha0pMS01Zd20tRTZtOUpGUUxubnM5ajBYWFdhT250dGJJUHZSRmZVYXdzOUx0UnFfbWYyVTRidFdZTzlWVkc4NXI?oc=5",
+      "published": "Mon, 15 Jun 2026 07:00"
+    },
+    {
+      "source": "NL / DE / IE Hiring & Funding",
+      "region": "Europe / Visa",
+      "title": "Solidroad raises $25m as demand for QA product sparks fresh hiring - Silicon Republic",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQVFpam5LMGVQMzhoRjloRnBxVW1BVVZFZDl3MFItMG1pN1pBN3dJbkltbjcyc1AwQkpqNzZQbGNxM3FhTjJ5ekttaWJzUGRnN0haSmRFa2RESzFETzU2Z3V2cTVXMFV6aTdIcmh0ZlFuTEZEanNaSGFGUkQwc1BLY25uUXRlczZ5MG9TMDZtVldGYnV6SGhVajNaWW9VOTZjUnF5ZFZkMmFZdWpH?oc=5",
+      "published": "Thu, 16 Apr 2026 07:00"
+    },
+    {
+      "source": "NL / DE / IE Hiring & Funding",
+      "region": "Europe / Visa",
       "title": "Madrid’s Talky raises €1.5 million to teach AI the unwritten rules of accounting - EU-Startups",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY3VnYktoenR1RktaZGZvQktmdGpXengtVkZyMnRCZkc3S2xPblJoOG5HQWRzNjZjdFY1OEMxOV9pV09nNHdLaWNSRzdUN3RVYzlRekhaMV9Bc19YWGthRmUzNWc5LU41TVRBaGY1WHhRM2hiWFVVQnFNSWs3ZnNHbEJvVERUQ2F1THgyVEliZXZkQUVpUk9BUlBudTQ1Y2NvcWtFblJ1WS1IdTRvaDk5TjcxTXNnUW8?oc=5",
       "published": "Fri, 30 Oct 2026 07:00"
-    },
-    {
-      "source": "NL / DE / IE Hiring & Funding",
-      "region": "Europe / Visa",
-      "title": "Legal-tech Newcode raises Series A, bringing total funding to €17m - Silicon Republic",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUQ1cFN6TnZ4V05GRUtvVHhHaHd6eHVsQVRmN0pKZGZ3NHhQRVBNRUlQcThISmVXUENYZm1zQzJJOUN4Sm1TWWd4Y2ZHeUNxd3NNeEc3M3FZV0pud3FBbzVBYk43RG1Fd19pZFpRblVqWkhCUEtlTGlIU0VEZDRkQy1YMVFzVW5wR01RZDVoaEpOUE9QS0JGSTBDZFlleTlBdHNTM1NjdVFxQQ?oc=5",
-      "published": "Tue, 25 Aug 2026 07:00"
-    },
-    {
-      "source": "NL / DE / IE Hiring & Funding",
-      "region": "Europe / Visa",
-      "title": "Berlin-based Integral raises €18 million to deliver AI-run accounting, tax and payroll services to SMEs - EU-Startups",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnFISGFBcFVvMjlmNlV5WGVpblUwZnczSzNJTEswZ2xCSzhWN2NhX0F0LV9YaW9jMk9QMTdPSGFKUUhEbHoySGo0VHNxY3ZtenFuakNzQ1hxR3Q4U1VkbzFud09takFjSy1VanpKV1ZIMExJUGQ0MmQ5VG5LaVRGQmtjLThtdmdkVmFqbTFld1VEajR3T1I4aGY4ZFZWQ044Z2pybVo2d0FzTGNhMFB1b1J2eFNlam80cERoVWc4cXZseWt6M2RtVjNxbS0xaFpvRGk4V1JR?oc=5",
-      "published": "Wed, 16 Sep 2026 07:00"
     }
   ]
 }
