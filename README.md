@@ -9,11 +9,11 @@ Unlike generic job boards or raw scrapers, this radar scans **YC 2023–2027 sta
 ## Live Snapshot
 
 <!-- RADAR_STATS:START -->
-- **Last Auto-Sync:** `2026-12-06T05:40:23Z`
-- **Raw Startup Roles Scanned:** `5070` roles across `871` startups
-- **Career Santi Qualified Roles (≥3.5/5):** `45` roles (**7** Apply Immediately ≥4.5/5 • **38** Good Match ≥4.0/5 • **45** EU / India / Worldwide)
-- **Matched Tracks:** BizOps, Strategy & Ops (`19`), Solutions & Deployment (`16`), Data, Growth & Analytics (`5`), Founder's Assoc & CoS (`3`), Climate, EV & Industrial (`2`)
-- **Geo Fit Breakdown:** Europe / UK / EMEA (`18`), Europe Target (ES/NL/DE/IE) (`13`), India / APAC (`13`), Worldwide / Anywhere (`1`)
+- **Last Auto-Sync:** `2026-12-06T15:11:41Z`
+- **Raw Startup Roles Scanned:** `5068` roles across `871` startups
+- **Career Santi Qualified Roles (≥3.5/5):** `46` roles (**7** Apply Immediately ≥4.5/5 • **38** Good Match ≥4.0/5 • **46** EU / India / Worldwide)
+- **Matched Tracks:** BizOps, Strategy & Ops (`19`), Solutions & Deployment (`16`), Data, Growth & Analytics (`6`), Founder's Assoc & CoS (`3`), Climate, EV & Industrial (`2`)
+- **Geo Fit Breakdown:** Europe / UK / EMEA (`19`), Europe Target (ES/NL/DE/IE) (`13`), India / APAC (`13`), Worldwide / Anywhere (`1`)
 <!-- RADAR_STATS:END -->
 
 ---
@@ -87,5 +87,5 @@ python -m unittest discover -s tests -v
 | **4.28/5** | `Good Match` | **Lightdash** | Analytics Engineering Advocate - Europe | Data, Growth & Analytics | Europe / UK / EMEA (Remote) | 20 | [Apply](https://jobs.ashbyhq.com/Lightdash/309706bc-1081-48b6-89dc-f769bbe17e6d) |
 | **4.26/5** | `Good Match` | **Cognition (Devin)** | Talent Operations Coordinator - UK | BizOps, Strategy & Ops | Europe / UK / EMEA (London) | 45 | [Apply](https://jobs.ashbyhq.com/cognition/978ed15a-d202-4ffa-ab2d-be345cc9ff06) |
 
-*Showing top 30 of 45 Career-Santi qualified startup roles (≥3.5/5).*
+*Showing top 30 of 46 Career-Santi qualified startup roles (≥3.5/5).*
 <!-- RADAR_TABLE:END -->
