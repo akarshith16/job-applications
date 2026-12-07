@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T23:53:33Z",
-  "as_of_date": "2026-12-06",
-  "total_startups": 871,
-  "raw_jobs_scanned": 5069,
+  "generated_at": "2026-12-07T06:01:03Z",
+  "as_of_date": "2026-12-07",
+  "total_startups": 870,
+  "raw_jobs_scanned": 5057,
   "total_jobs": 46,
   "apply_now_count": 7,
   "good_fit_count": 38,
@@ -38,10 +38,10 @@
     "uk_gov_count": 123775
   },
   "link_health": {
-    "checked_at": "2026-12-06T23:53:33Z",
-    "total_urls": 111,
+    "checked_at": "2026-12-07T06:01:03Z",
+    "total_urls": 110,
     "summary": {
-      "ok": 111,
+      "ok": 110,
       "protected": 0,
       "broken": 0,
       "unreachable": 0
@@ -254,7 +254,7 @@
       "Source URL": "https://elevenlabs.io",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): ElevenLabs in Early Talks for Funding at $33 Billion Value - Bloomberg.com",
+      "Visa Evidence": "News (+): ElevenLabs in Early Talks for Funding at $33 Billion Value - Bloomberg",
       "Matched Roles": "2",
       "link_status": "ok"
     },
@@ -443,7 +443,7 @@
       "Source URL": "https://lightdash.com",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Open-source BI startup Lightdash raises $11M and launches its first AI data analyst - SiliconAN",
+      "Visa Evidence": "Stage: Seed / Series A • Team: 20",
       "Matched Roles": "1",
       "link_status": "ok"
     },
@@ -5362,27 +5362,6 @@
       "link_status": "unchecked"
     },
     {
-      "Company": "Robby",
-      "Company Layer": "Startup",
-      "Batch / Round": "Winter 2026",
-      "Stage": "Early",
-      "VC Backers": "Y Combinator",
-      "Team Size": "3",
-      "Size Tier": "True Founding (1–10)",
-      "Industry": "B2B, Productivity",
-      "One-Liner": "AI agents that grow revenue for home services businesses",
-      "ATS Source": "YC Work at a Startup",
-      "Region": "Global / YC",
-      "Website": "https://tryrobby.com",
-      "Career Link": "https://www.ycombinator.com/companies/robby#jobs",
-      "Source URL": "https://www.ycombinator.com/companies/robby",
-      "Visa Verdict": "Uncertain (Seed)",
-      "Can Sponsor": "Uncertain",
-      "Visa Evidence": "Stage: Early",
-      "Matched Roles": "0",
-      "link_status": "unchecked"
-    },
-    {
       "Company": "Roame",
       "Company Layer": "Startup",
       "Batch / Round": "Summer 2023",
@@ -6132,6 +6111,27 @@
       "Website": "https://rainbrand.com",
       "Career Link": "https://www.ycombinator.com/companies/rainbrand#jobs",
       "Source URL": "https://www.ycombinator.com/companies/rainbrand",
+      "Visa Verdict": "Uncertain (Seed)",
+      "Can Sponsor": "Uncertain",
+      "Visa Evidence": "Stage: Early",
+      "Matched Roles": "0",
+      "link_status": "unchecked"
+    },
+    {
+      "Company": "Radical",
+      "Company Layer": "Startup",
+      "Batch / Round": "Winter 2023",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "6",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Industrials, Aviation and Space",
+      "One-Liner": "Building persistent, high-performance infrastructure in the sky",
+      "ATS Source": "YC Work at a Startup",
+      "Region": "Global / YC",
+      "Website": "https://www.radicalaero.com/",
+      "Career Link": "https://www.ycombinator.com/companies/radical#jobs",
+      "Source URL": "https://www.ycombinator.com/companies/radical",
       "Visa Verdict": "Uncertain (Seed)",
       "Can Sponsor": "Uncertain",
       "Visa Evidence": "Stage: Early",
@@ -7924,6 +7924,27 @@
       "link_status": "unchecked"
     },
     {
+      "Company": "Opalite Health",
+      "Company Layer": "Startup",
+      "Batch / Round": "Winter 2026",
+      "Stage": "Early",
+      "VC Backers": "Y Combinator",
+      "Team Size": "3",
+      "Size Tier": "True Founding (1–10)",
+      "Industry": "Healthcare",
+      "One-Liner": "Helping Healthcare Providers Speak Any Language ",
+      "ATS Source": "YC Work at a Startup",
+      "Region": "Global / YC",
+      "Website": "http://opalitehealth.com/",
+      "Career Link": "https://www.ycombinator.com/companies/opalite-health#jobs",
+      "Source URL": "https://www.ycombinator.com/companies/opalite-health",
+      "Visa Verdict": "Uncertain (Seed)",
+      "Can Sponsor": "Uncertain",
+      "Visa Evidence": "Stage: Early",
+      "Matched Roles": "0",
+      "link_status": "unchecked"
+    },
+    {
       "Company": "Ooak Data",
       "Company Layer": "Startup",
       "Batch / Round": "Summer 2026",
@@ -8242,9 +8263,9 @@
       "Company": "Nox Metals",
       "Company Layer": "Startup",
       "Batch / Round": "Summer 2025",
-      "Stage": "Growth",
+      "Stage": "Early",
       "VC Backers": "Y Combinator",
-      "Team Size": "73",
+      "Team Size": "85",
       "Size Tier": "Series A/B (31–100)",
       "Industry": "Industrials, Manufacturing and Robotics",
       "One-Liner": "Supplying America's Industrial Base",
@@ -8255,7 +8276,7 @@
       "Source URL": "https://www.ycombinator.com/companies/nox-metals",
       "Visa Verdict": "Uncertain (Seed)",
       "Can Sponsor": "Uncertain",
-      "Visa Evidence": "Stage: Growth",
+      "Visa Evidence": "Stage: Early",
       "Matched Roles": "0",
       "link_status": "ok"
     },
@@ -11662,27 +11683,6 @@
       "link_status": "unchecked"
     },
     {
-      "Company": "Harbor",
-      "Company Layer": "Startup",
-      "Batch / Round": "Spring 2026",
-      "Stage": "Early",
-      "VC Backers": "Y Combinator",
-      "Team Size": "5",
-      "Size Tier": "True Founding (1–10)",
-      "Industry": "Healthcare",
-      "One-Liner": "AI-native CRO for clinical trial operations",
-      "ATS Source": "YC Work at a Startup",
-      "Region": "Global / YC",
-      "Website": "https://runharbor.com/",
-      "Career Link": "https://www.ycombinator.com/companies/runharbor#jobs",
-      "Source URL": "https://www.ycombinator.com/companies/runharbor",
-      "Visa Verdict": "Uncertain (Seed)",
-      "Can Sponsor": "Uncertain",
-      "Visa Evidence": "Stage: Early",
-      "Matched Roles": "0",
-      "link_status": "unchecked"
-    },
-    {
       "Company": "HappyRobot",
       "Company Layer": "Startup",
       "Batch / Round": "Summer 2023",
@@ -12983,27 +12983,6 @@
       "Visa Evidence": "Stage: Early",
       "Matched Roles": "0",
       "link_status": "unchecked"
-    },
-    {
-      "Company": "Fernstone",
-      "Company Layer": "Startup",
-      "Batch / Round": "Fall 2025",
-      "Stage": "Early",
-      "VC Backers": "Y Combinator",
-      "Team Size": "5",
-      "Size Tier": "True Founding (1–10)",
-      "Industry": "Fintech, Insurance",
-      "One-Liner": "AI-native insurance brokerage. ",
-      "ATS Source": "Ashby (Auto-Discovered)",
-      "Region": "Global / YC",
-      "Website": "https://www.fernstone.com",
-      "Career Link": "https://jobs.ashbyhq.com/fernstone",
-      "Source URL": "https://www.ycombinator.com/companies/fernstone",
-      "Visa Verdict": "Uncertain (Seed)",
-      "Can Sponsor": "Uncertain",
-      "Visa Evidence": "Stage: Early",
-      "Matched Roles": "0",
-      "link_status": "ok"
     },
     {
       "Company": "Fenrock AI",
@@ -19269,7 +19248,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "Remote / EOR Possible",
       "Can Sponsor": "Likely (Remote/EOR)",
-      "Visa Evidence": "News (+): ElevenLabs in Early Talks for Funding at $33 Billion Value - Bloomberg.com",
+      "Visa Evidence": "News (+): ElevenLabs in Early Talks for Funding at $33 Billion Value - Bloomberg",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Commercial Ops, ROI Modeling & GTM Strategy",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study",
       "Gaps Mitigation": "Stretch years (2–3 yrs asked vs ~1.5 yrs): Mitigate by highlighting Indo-MIM full-time impact (+20% OTD) + IE Consulting/AI Lab delivery.",
@@ -19363,7 +19342,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): ElevenLabs in Early Talks for Funding at $33 Billion Value - Bloomberg.com",
+      "Visa Evidence": "News (+): ElevenLabs in Early Talks for Funding at $33 Billion Value - Bloomberg",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Commercial Ops, ROI Modeling & GTM Strategy",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Commercial Ops, ROI Modeling & GTM Strategy: Built ROI models & proposals lifting Xo Pack pitch conversion by 15%; Gibbon GTM ($15B TAM, 155 surveys) & VAYU ($25B carbon, 32% margin) | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study",
       "Gaps Mitigation": "No major gaps detected",
@@ -19692,7 +19671,7 @@
       "Language Reason": "English-speaking market / global remote role",
       "Visa Verdict": "Likely Can Sponsor (Funded / Growth Stage)",
       "Can Sponsor": "Likely",
-      "Visa Evidence": "News (+): Open-source BI startup Lightdash raises $11M and launches its first AI data analyst - SiliconAN",
+      "Visa Evidence": "Stage: Seed / Series A • Team: 20",
       "Matched Skills": "AI & Workflow Automation, Data Analytics & BI (SQL / Python / Excel / Tableau), Operations, Supply Chain & Process Optimization",
       "Matched Evidence": "AI & Workflow Automation: Built AstraZeneca AI Clinical Simulator + Veeva CRM escalation & automated 20+ client reporting pipelines at Xo Pack | Data Analytics & BI (SQL / Python / Excel / Tableau): Analyzed 7,385 vehicle models (Vehicle CO2 Decision Tool), 52-wk MMM regressions (2.4x ROI), & automated 20+ client pipelines | Operations, Supply Chain & Process Optimization: Lifted Indo-MIM on-time delivery 20% across 4 units (+12% efficiency, -8 defects); John Deere $1.2B inventory & 90%+ OTD study | Client-Facing Solutions, Pre-Sales & Discovery: Owned requirements & RCA across 5+ customers at Indo-MIM (+15% reliability); partnered with execs on client ROI proposals at Xo Pack",
       "Gaps Mitigation": "No major gaps detected",
@@ -20504,368 +20483,7 @@
       "salary_min_k": 0
     }
   ],
-  "hn_threads": [
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "chimichangga",
-      "headline": "Let's Support the Country: Who’s Hiring In The Coronavirus Economy. Zoom, 2,400-person video conferencing company has 23",
-      "snippet": "Let's Support the Country: Who’s Hiring In The Coronavirus Economy. Zoom, 2,400-person video conferencing company has 235 open roles in sales, support, marketing, HR, Finance, engineering https://www.forbes.com/sites/alexandrasternlicht/2020/03/20/... Amazon i",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665510",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "coldpie",
-      "headline": "CodeWeavers",
-      "snippet": "CodeWeavers | St Paul, MN, USA | Full Time | REMOTE | Wine, 3D Graphics, and General Open Source Developers | C-language systems programming https://www.codeweavers.com/about/jobs CodeWeavers is hiring skilled C programmers to work on the open source Wine proj",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665560",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "epanastasi",
-      "headline": "ngrok",
-      "snippet": "ngrok | San Francisco & Seattle | ONSITE | Full-time | https://ngrok.com/ I'm the Director of Engineering here at ngrok. Ngrok builds developer tools and infrastructure to bring secure, powerful network tunnels to individual developers and companies alike. Ngr",
-      "email": "frank@ngrok.com",
-      "hn_url": "https://news.ycombinator.com/item?id=22665572",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "vecio",
-      "headline": "Mixin",
-      "snippet": "Mixin | REMOTE | Full Time https://github.com/MixinNetwork Secure digital assets and messages on Mixin We build open source software that always put security, privacy and decentralization at first.",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665610",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "dminor",
-      "headline": "Boulder Care",
-      "snippet": "Boulder Care | Senior Product Manager | Portland OR | Full-time onsite (WFH currently due to covid) | https://boulder.care Come work for Boulder Care! Boulder Care is a digital health platform for treating opioid addiction. We are a well-funded VC-backed compa",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665623",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "frederik_secfi",
-      "headline": "Secfi",
-      "snippet": "Secfi | Software engineer(s) + Operations and Finance | Amsterdam, the Netherlands + San Francisco | EUR 50-150k + equity Secfi is a VC-backed fintech start-up that helps start-ups and employees better manage equity compensation. We do this by providing shareh",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665626",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "dickfickling",
-      "headline": "Dave.com",
-      "snippet": "Dave.com | Senior Full Stack & Front end Engineers | Los Angeles, CA | \"Onsite\" only, relocation available | Full time Dave.com is building products banks won't to improve our customers' financial lives. We've built a mobile app that predicts your \"lowest bala",
-      "email": "dick@dave.com",
-      "hn_url": "https://news.ycombinator.com/item?id=22665630",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "hbcondo714",
-      "headline": "The Pacific Financial Group",
-      "snippet": "The Pacific Financial Group | DevOps Engineer | REMOTE (US based) | Full Time | tpfg.com The Pacific Financial Group Inc. (‘TPFG’) is an innovative, fast growing investment advisory and WealthTech company with $3 Billion in assets under management. My remote t",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665649",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "jacquesc",
-      "headline": "Sequoia Capital",
-      "snippet": "Sequoia Capital | Full Time | Platform Engineer | https://www.sequoiacap.com We're growing our technology team to shape the future of investing. Hiring right now for a Platform Engineer, an Application Engineer, and a Security Analyst. Our stack includes Ruby ",
-      "email": "crocker@sequoiacap.com",
-      "hn_url": "https://news.ycombinator.com/item?id=22665688",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "jchrisa",
-      "headline": "McKinsey & Company",
-      "snippet": "McKinsey & Company | Engineers and Data Scientists | NYC, Bay Area, Atlanta, Waltham | Full-time | Remote for now My team at McKinsey & Company builds software tools for some of the biggest financial services firms in the world. We also do digital business bui",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665701",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "epage",
-      "headline": "Duo Security",
-      "snippet": "Duo Security | Ann Arbor MI, Austin TX, Remote | Full time Duo is not slowing down its hiring during all of this. With our focus on MFA and Zero Trust / Beyond Corp, our products are positioned to help companies transition to remote. We were recently acquired ",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665705",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "Terretta",
-      "headline": "My group at MUFG Americas and UnionBank is looking for modern broadly skilled and security-minded engineers. REMOTE is f",
-      "snippet": "My group at MUFG Americas and UnionBank is looking for modern broadly skilled and security-minded engineers. REMOTE is fine in certain hub areas such as NYC, SF, LA, Charlotte, Tempe, Dallas, etc., where you'd be able to attend team meetings in person from tim",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665739",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "mertens",
-      "headline": "CrazyGames",
-      "snippet": "CrazyGames | https://www.crazygames.com/ | Leuven, Belgium | REMOTE Product Engineer With recent technologies such as WebGL and WebAssembly, the browser has become a powerful gaming platform. High-quality 3D graphics and near-native level performance are becom",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665740",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "repspark",
-      "headline": "RepSpark",
-      "snippet": "RepSpark | Software Developer - New Grad | Irvine, CA | Full-time | ONSITE (currently remote) | https://www.repspark.com RepSpark is a B2B e-commerce platform that provides one simple online platform for retail buyers to place wholesale orders and gives sales ",
-      "email": "hn@repspark.com",
-      "hn_url": "https://news.ycombinator.com/item?id=22665747",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "coderholic",
-      "headline": "IPinfo.io",
-      "snippet": "IPinfo.io | Content Strategy / Marketing / Creator | Remote | Part or Full time IPinfo is an IP address information API and data provider. Our industry leading IP geolocation API handles over 20 billion API requests a month. We're bootstrapped, profitable, and",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665752",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "inglor",
-      "headline": "Testim.io",
-      "snippet": "Testim.io| Multiple Positions| SF, CA / Tel Aviv | Full-time | ONSITE and Remote (dev jobs are mostly on site) | https://testim.io Testim.io is hiring fullstack developers, devops engineers, sales engineers and for a bunch of other ( Testim.io ). We are a well",
-      "email": "benji@testim.io",
-      "hn_url": "https://news.ycombinator.com/item?id=22665754",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "s3nnyy",
-      "headline": "Quatico.com",
-      "snippet": "Quatico.com |Lead (React+Java), Fullstack, Backend (Java), Frontend (React), DevOps | Zurich, Switzerland | SALARY: 90k-130k CHF | ONSITE | Swiss or EU member-states passport-holders only We currently are looking to hire one fullstack (React, Java) senior engi",
-      "email": "iwan.gulenko@quatico.com",
-      "hn_url": "https://news.ycombinator.com/item?id=22665770",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "chadyj",
-      "headline": "TestDome",
-      "snippet": "TestDome | REMOTE | Full Time | Frontend Developer (Vue.js + ASP.NET Core) | https://www.testdome.com At TestDome, we make it easy for companies to screen job applicants with work-sample tests. We are fully remote with a small and dedicated team based around t",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665800",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "raja",
-      "headline": "Validere (YC S16)",
-      "snippet": "Validere (YC S16) | Senior Software Engineers (Full-stack, Backend, Frontend) & Data Engineers | Toronto, ON | Full time Harvard born and Y-Combinator backed, we’re on a mission to transform the global energy industry. Our team comes from different places and ",
-      "email": "careers+hn@validere.com",
-      "hn_url": "https://news.ycombinator.com/item?id=22665801",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "anilgulecha",
-      "headline": "HackerRank",
-      "snippet": "HackerRank | Bangalore, India | Fulltime | Senior/Lead Devops Engineer, Lead SDET, Lead Backend Engineers | ONSITE | www.hackerrank.com HackerRank is a Y Combinator alumnus backed by tier one Silicon Valley VCs. We are a skills-based hiring platform that helps",
-      "email": "anil@hackerrank.com",
-      "hn_url": "https://news.ycombinator.com/item?id=22665806",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "gumby",
-      "headline": "Just as a word of encouragement: I have done all my interviews for the past couple of months remotely (even though I am ",
-      "snippet": "Just as a word of encouragement: I have done all my interviews for the past couple of months remotely (even though I am in Palo Alto!) and got an offer last week. That company currently plans more hiring over the next few months regardless of quarantine. So do",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665812",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "ChrisRackauckas",
-      "headline": "The Julia Lab (MIT)",
-      "snippet": "The Julia Lab (MIT) | DevOps Engineer (+ More) | Onsite or Remote | Full Time | https://julia.mit.edu/ The Julia Lab is a lab in MIT's CSAIL which focuses on the development of software tooling for solving large-scale scientific problems. Named after it's orig",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665817",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "evtothedev",
-      "headline": "ObieCRE (YC S19)",
-      "snippet": "ObieCRE (YC S19) | Product Engineer | Chicago | Full-time | REMOTE currently, ideally ONSITE eventually We're looking for engineer #4 to help build our product, our team, and our company. A small pivot has led to great product-market fit, and we now have acres",
-      "email": "careers@obiecre.com.",
-      "hn_url": "https://news.ycombinator.com/item?id=22665847",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "gdeglin",
-      "headline": "OneSignal",
-      "snippet": "OneSignal | Full Stack and Backend Engineers | San Mateo, CA | Onsite | https://onesignal.com OneSignal helps developers simply implement re-engagement messages in their applications and websites, and we do it by taking care of a lot of the complexity on our s",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665848",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "gsinkin",
-      "headline": "Qualia",
-      "snippet": "Qualia | Full-Stack Software Engineers | San Francisco, CA | Onsite (remote during shelter-in-place) | Full-time, Salary + Options Qualia (qualia.com) is a startup making web applications for real estate professionals. We just raised our series C and we're gro",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665855",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "aeneaswiener",
-      "headline": "Cytora",
-      "snippet": "Cytora | London, United Kingdom | Full Time | ONSITE (WFH currently due to covid) | Golang, JavaScript and Python | https://cytora.com I'm the CTO at Cytora, a small and experienced B2B product team laser focused on bringing technology to transform the commerc",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665902",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "sreeys",
-      "headline": "Yieldstreet",
-      "snippet": "Yieldstreet | NYC | Senior Software Engineer (Frontend, Mobile); Senior Test Engineer; DevOps Engineer We're building the world's most robust alternative investment platform that's disrupting the old-school wealth management industry. We believe that by using ",
-      "email": "sree@yieldstreet.com",
-      "hn_url": "https://news.ycombinator.com/item?id=22665904",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "kfoley",
-      "headline": "Doximity",
-      "snippet": "Doximity | San Francisco, CA | Full Time | REMOTE | Multiple Roles We develop products to connect health care providers and keep them informed of the latest developments in the medical world. One of our products that's gotten a lot of attention during the curr",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665927",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "ivanzhao",
-      "headline": "Notion",
-      "snippet": "Notion | Engineer, Designer, Sales, Marketing, PM, Support | SF | https://www.notion.so | Full-time Onsite == Intro ==================================== Hey there, Notion founder here. At Notion, our goal to create the general purpose work tool for a post-file",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665940",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "pveierland",
-      "headline": "Sevendof",
-      "snippet": "Sevendof | Front-End Engineer + Embedded Software Engineer + Flight Operations Manager | Trondheim, Norway | ONSITE, VISA, Full-time | https://www.sevendof.com/ Sevendof is a startup focused on building the drone infrastructure of the future. We seek to make d",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665950",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "xur17",
-      "headline": "Fold",
-      "snippet": "Fold | San Francisco, CA; Atlanta, GA | Software Engineer | ONSITE & REMOTE | Full-time | $110k-140k with equity We are a cryptocurrency company backed by a number of well-known investors in the space. We have opportunities across our flagship payment product,",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665955",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "z-cam",
-      "headline": "ChargeLab",
-      "snippet": "ChargeLab | Team Lead | Toronto, ON | ONSITE (WFH for now) | FULL-TIME ChargeLab ( https://www.chargelab.co/ ) is the Android of EV charging: we make hardware-agnostic software for managing networks of EV chargers. I'm the founder & CEO. We're hiring a team le",
-      "email": "zak@chargelab.co",
-      "hn_url": "https://news.ycombinator.com/item?id=22665985",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "m0dprobe",
-      "headline": "MessageBird (YC S16)",
-      "snippet": "MessageBird (YC S16) | Amsterdam, Netherlands | ONSITE (usually, not currently) | Full Time | https://messagebird.com MessageBird is a Y Combinator backed communications platform for SMS, Voice and Chat. Serving 15,000 customers globally, we connect businesses",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22665993",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "vivcomma",
-      "headline": "comma.ai",
-      "snippet": "comma.ai | engineers | San Diego | onsite | full-time We have an open source driving agent: https://github.com/commaai/openpilot Unlike most other companies in the self driving car space, we are profitable and have 1000s of daily active users. Search \"openpilo",
-      "email": "givemeajob@comma.ai",
-      "hn_url": "https://news.ycombinator.com/item?id=22665996",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "roshanj",
-      "headline": "Skydio",
-      "snippet": "Skydio | Redwood City, CA | Full-Time | Platform / Backend / Web / Infrastructure / DevOps Software Engineers | ONSITE (wfh for now) We are hiring (3 yrs min experience) engineers for the Platform Software team I lead at Skydio (we build self-flying camera dro",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22666010",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "balousek",
-      "headline": "Carta (formerly eShares)",
-      "snippet": "Carta (formerly eShares) | ONSITE (WFH for now) | Full-time | https://carta.com | NYC - New York, NY Carta is building the network graph of asset ownership. We help 10k+ privately held companies and a growing number of public companies track who owns what. We'",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22666019",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "mosdl",
-      "headline": "Dremio",
-      "snippet": "Dremio | Full Stack and System Engineers | Santa Clara, CA | Onsite (once shelter-in-place ends) | https://www.dremio.com/ We are looking for Full Stack and System engineers. Our stack is Java and React and open source our core technologies (such as Apache Arr",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22666036",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "waschl",
-      "headline": "MBition",
-      "snippet": "MBition | Embedded/Backend/App Software Engineers, Architects, Product Owners, DevOps, various roles | Berlin & Stuttgart, Germany | Full-time | ONSITE (mobile office possible and currently used by everyone due to COVID-19), REMOTE for special cases possible M",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22666053",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "canonical-rec",
-      "headline": "Canonical",
-      "snippet": "Canonical | www.canonical.com | Remote (work from home) | Full Time | Engineer, Project Manager, Design/UX, Product Canonical and Ubuntu are at the forefront of cloud and IoT computing, helping customers master the challenge of operations on hybrid cloud, bare",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22666059",
-      "created_at": "2020-03-23"
-    },
-    {
-      "thread": "Ask HN: Who is hiring right now?",
-      "author": "atoombs",
-      "headline": "Alto Pharmacy",
-      "snippet": "Alto Pharmacy | San Francisco, CA and Denver, CO | Software Engineer | Full Time - Onsite | https://www.alto.com At Alto we are using technology to re-design and re-build the pharmacy from the ground up to offer better patient care and improve people's lives. ",
-      "email": "",
-      "hn_url": "https://news.ycombinator.com/item?id=22666082",
-      "created_at": "2020-03-23"
-    }
-  ],
+  "hn_threads": [],
   "funding_news": [
     {
       "source": "Sifted EU",
@@ -20898,14 +20516,14 @@
       "published": "Thu, 03 Dec 2026 05:00"
     },
     {
-      "source": "Sifted EU",
-      "region": "Europe",
-      "company_hint": "Initiativ",
-      "amount_label": "€4m",
+      "source": "Inc42 India",
+      "region": "India",
+      "company_hint": "",
+      "amount_label": "",
       "round_stage": "",
-      "title": "Initiativ raises €4m to give commodity trading its 'Revolut moment'",
-      "link": "https://sifted.eu/articles/initiativ-e4m-seed/",
-      "published": "Wed, 02 Dec 2026 05:00"
+      "title": "The Microdrama Script In 2026, Weekly Funding Rundown & More",
+      "link": "https://inc42.com/buzz/the-microdrama-script-in-2026-weekly-funding-rundown-more/",
+      "published": "Mon, 07 Dec 2026 02:30"
     },
     {
       "source": "Inc42 India",
@@ -20926,16 +20544,6 @@
       "title": "InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
       "link": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/",
       "published": "Sat, 05 Dec 2026 10:14"
-    },
-    {
-      "source": "Inc42 India",
-      "region": "India",
-      "company_hint": "",
-      "amount_label": "$219Mn",
-      "round_stage": "",
-      "title": "From Astrobase To Secret Alchemist  — Indian Startups Raised About $219 Mn This Week",
-      "link": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
-      "published": "Sat, 05 Dec 2026 03:30"
     },
     {
       "source": "TechCrunch Venture",
@@ -21036,20 +20644,6 @@
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "Europe Faces AI Startup Exodus Amid Regulation, Funding & Skill Gaps - Global Banking & Finance Review",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVk5OXoyakQwSjVhRGdOc3FZcDNkM3lOWnFKMzhCaS1FY1NRMWlRMTNvQjhjYzIzTU90T0ZCVWFxY0s4QWllS2NsbF8zb0NiTlZJU0U1NHh6cGpkLS10UlRUbmJ1UDVCLXM0UnN3cmlkNEpEQ3JPTllMSmg4cjZ5alE2R3B6N2pCOUdfYWU1UzVGaVdMdmhwOGpwMC1uTkU?oc=5",
-      "published": "Wed, 21 Oct 2026 07:00"
-    },
-    {
-      "source": "Europe Visa & Expansion News",
-      "region": "Europe / Visa",
-      "title": "IPR-intensive industries drive Europe’s economy, trade and startup funding - epo.org",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzBRcjQxNHBDbzdIUHJ6NE9PaWl5R281ZFJXeXdPMEV3ZzllRzVzS2Q4UmtrcldXNTNfcDR3RVRnV2lwOG1iUmxlbHRnckpKX24zc1ZKalh4dDdsOWN0b1dLTWtMZE5YN1hydno3eVpEVGxwUXFOaTZWNXRnVFZjZHpNV0gxZTRzREhhWUg3bkViQXRxdHQwUEVxVnJFZTNBdVZFLXpPbjhzZFN3bXgwNThn?oc=5",
-      "published": "Thu, 29 Jan 2026 08:00"
-    },
-    {
-      "source": "Europe Visa & Expansion News",
-      "region": "Europe / Visa",
       "title": "Could Burnham’s New EU Deal Give Britain’s Tech Startups Access To Europe’s Talent? - TechRound",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTJMSjEyTVdlTXdrZkJwcUp3ejlFU2xQVUtRV25zckozNlQzcWJ6SV85X19KWXd1TVNHdU1kdFpsb1F4Snc1N0puRUNlYlJUWWxybzYySmNnTEt1LV9ZUlRoa2UwNGVOX0IzWXVCTWtFTURySFY2Um9nbTlFejNoWnZGaHAtaW9oczh5a0xlMUVEMGJVUS0tdFRLdkdJTXk2a0pzejhVZ0kzdXlBNmZhdFBKaw?oc=5",
       "published": "Mon, 23 Nov 2026 15:04"
@@ -21057,23 +20651,9 @@
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
-      "title": "Countries paying you to move there in 2026 - qz.com",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtbUxPNXhlZy02UkV2ZmoyM3FXQ2xHVF9DT1VqRzkzNFFiTndQWkxJb3oyLXluWjY2Q2tRbHRHcm1Fck1BTTh3cmFmQ21JZFZZV1dacXRUZ19KRHN1VmpyT2hOZVo?oc=5",
-      "published": "Wed, 02 Sep 2026 07:00"
-    },
-    {
-      "source": "Europe Visa & Expansion News",
-      "region": "Europe / Visa",
-      "title": "Malta Founder Visa in 2026: Routes, Rules and Risks for Non-EU Entrepreneurs - Global Advisory Experts",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN21SUV9iQjRPOEM4RkxJajFUNXFoLTVEQTBaV2l0TEpUUWVzemlfQnVidG1FQTBvbnRuZEM3aVljcmo4c1RFc29uWXF6YXZoT0VoV2VjZ1I0cV9yMU4wUnRmN3ppY0pqcTdidy0xOVN6cnliVk1SRFY5MjFyZkhHQ3BuUHAyNlZvUHp5VWVCZ0R4V3hpT0E?oc=5",
-      "published": "Sun, 22 Nov 2026 06:37"
-    },
-    {
-      "source": "Europe Visa & Expansion News",
-      "region": "Europe / Visa",
-      "title": "Only 3-4% of European VC-backed start-ups relocate abroad, study shows - Science|Business",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS0VFcnR6Mms0UzZvT2xObHdkbTN6NF9SZjFFVnJoQVBzZG1uX1VXdGd1R3I0eW5QUjIyN05Cc1NtZlJrR0w1aE0yQXBQc3Ata09aS2k3MHB3NlVLQm9ZcmVBUVlOSWFtNlBmUkIxZEhGaF9KNHM5bkVvSDl4cVZOaGFDZ183eWdKTXdraTRIdkxGU2xSZUFjeWEzNEpJV203cnM0bGdLR2ZHQW85?oc=5",
-      "published": "Thu, 09 Apr 2026 07:00"
+      "title": "Europe Faces AI Startup Exodus Amid Regulation, Funding & Skill Gaps - Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVk5OXoyakQwSjVhRGdOc3FZcDNkM3lOWnFKMzhCaS1FY1NRMWlRMTNvQjhjYzIzTU90T0ZCVWFxY0s4QWllS2NsbF8zb0NiTlZJU0U1NHh6cGpkLS10UlRUbmJ1UDVCLXM0UnN3cmlkNEpEQ3JPTllMSmg4cjZ5alE2R3B6N2pCOUdfYWU1UzVGaVdMdmhwOGpwMC1uTkU?oc=5",
+      "published": "Wed, 21 Oct 2026 07:00"
     },
     {
       "source": "Europe Visa & Expansion News",
@@ -21085,9 +20665,37 @@
     {
       "source": "Europe Visa & Expansion News",
       "region": "Europe / Visa",
+      "title": "Countries paying you to move there in 2026 - qz.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtbUxPNXhlZy02UkV2ZmoyM3FXQ2xHVF9DT1VqRzkzNFFiTndQWkxJb3oyLXluWjY2Q2tRbHRHcm1Fck1BTTh3cmFmQ21JZFZZV1dacXRUZ19KRHN1VmpyT2hOZVo?oc=5",
+      "published": "Wed, 02 Sep 2026 07:00"
+    },
+    {
+      "source": "Europe Visa & Expansion News",
+      "region": "Europe / Visa",
+      "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMUo2UlBtR1JtQkl1cFV6Mzh4b3VSanFCYUZpbi1ILUIyUzNLNzFnVmNVRGJweDViWVotV1NETlFSWkRVME5EQ0VwYWJQSjlReDZObTdZS1k0el9TWTY5cnhuSW9FdVBtYXN6Z1BuZHlBQzduN3BodzlYOWhqTFJZOERtMm1RMENMMnM3QVVDeUd6M2NDMmhRSGM2eHdRWEhNaUtzeGNZcF9BbDRrcHB2OVRqRVhzLXBXM3hTT1ZtckZNTHpMSUg4dGNQR1NXYkNKMEZ1MU1vaXcxWkRWNUdqekpreFBiS01X0gHuAUFVX3lxTE5MRGFKcjVqVVQ4cVhMb3NJNW9YcDdIbllDOEwzSjMxUkFfZ2w0YWlBejRrVDlGd01ra25naUstbDNlZWRHSnhJMDFMbWc4cUhTT1haaHI5V0k0MGV2X3djeWhfWUx6d2cwcm1EVWY3OGIyVDVjWHpyTk85Y1dTcVhlLUdncERQV1pOb1VLb0FHZTk1WE9QZW5EQ181Ul9xanNjaFEwN21vd0pueVdwVDdmT01zcTAtODhwSURIQ04tMVlJWXdINmRYeEhUaHZSZUY5Z0xxRWhSd2lUZ2RrSENFXzVVSkRjRnZHbDU4Q0E?oc=5",
+      "published": "Sun, 08 Nov 2026 08:00"
+    },
+    {
+      "source": "Europe Visa & Expansion News",
+      "region": "Europe / Visa",
+      "title": "Moving to Europe from the USA : Top 10 Relocation Considerations - Get Golden Visa",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zQU9fVGdGaWxZN0RHRlNyOUk2b25TcDJ1Wi1lTmFSaGZJOVczYlVOcGthdFFlajl2RXF5VmtoYTBlQTRmOXIwMmdidkNlNDBmWnRnODJRTnFaSXJTZ0VlSA?oc=5",
+      "published": "Mon, 28 Sep 2026 07:00"
+    },
+    {
+      "source": "Europe Visa & Expansion News",
+      "region": "Europe / Visa",
       "title": "Rs 1.68 crore in Dublin vs Rs 90 lakh in Bengaluru: Which job should he choose? - India Today",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWEtBOENrbWtTY2tZRHdFTkdsbHp5bUZiNnd4UTFCZlJyb0pmLU9wNHpFQTltQjlwXzA1SmxOVVpSbEhiN2pOdzc5UHBuOWg2NTk2TFl1OFhmcFprbmFxNGZURTBacVJrNURVLTNWNXVMeWp1TUhCc2JYWUFmd0UxUzA4cS11UjhxQTVvUzNaVnJvTmQ0c25DNU5GOS1SOUpMS2ZVYnlRNmE4TFR2Y1ExbjVSaXFubmstQzhfeUxrLXgxMWtlanZSc04zeTdjWlRaOUhraFBoclp2bERST19zczVSMTYzbGNVQmFF0gHwAUFVX3lxTFBNaWZ0eFltQy1xVDBERkItUVo1eFJ2alRsYmFWRFNKbWg3T3dyZWZtekkyUjdBWVJhSWlpUWNEWmdPZnItb0tSZHZFQjV3MzRxLXJxS1BxQW8yZ1N2Q2E2cDNObW9XYjkxNDUzVG84dFFaMXViWnlmYTJhSVdycE8tbTEyWGw2V3NEb3RVbkIwbWZkUmRFdlp0MkstaW1YaVYzcTY5U1A4bE5SUzByNjNTRnBUUy1QM1Z1a0FoTDRrS0QyVFNpTW1SQUt6dGpJaWdOTFdmakNKeTJiV1Myd09aYmtyd0xoZS1YMy02Smo2Tg?oc=5",
       "published": "Fri, 21 Aug 2026 07:00"
+    },
+    {
+      "source": "Europe Visa & Expansion News",
+      "region": "Europe / Visa",
+      "title": "Visa Sponsorship Jobs in France | Work Visa Guide - Y-Axis Overseas Careers",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1eHkzbmNBU0Q1VjAweWxRbVJfcGV0R1JsWWFpMWZha2xTdlY4R1lqYXJ1UUZoYUVWemZCR19PUnJTQVdFbDRldzQ4MUdnbndhLURITTFpY003YmVuTXE0bnlhOUZmQVZTMHdFTA?oc=5",
+      "published": "Fri, 28 Aug 2026 07:00"
     },
     {
       "source": "NL / DE / IE Hiring & Funding",
