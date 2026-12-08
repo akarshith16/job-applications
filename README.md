@@ -9,9 +9,9 @@ Unlike generic job boards or raw scrapers, this radar scans **YC 2023–2027 sta
 ## Live Snapshot
 
 <!-- RADAR_STATS:START -->
-- **Last Auto-Sync:** `2026-12-07T19:03:16Z`
-- **Raw Startup Roles Scanned:** `5049` roles across `870` startups
-- **Career Santi Qualified Roles (≥3.5/5):** `45` roles (**6** Apply Immediately ≥4.5/5 • **37** Good Match ≥4.0/5 • **45** EU / India / Worldwide)
+- **Last Auto-Sync:** `2026-12-08T09:42:10Z`
+- **Raw Startup Roles Scanned:** `5067` roles across `867` startups
+- **Career Santi Qualified Roles (≥3.5/5):** `45` roles (**6** Apply Immediately ≥4.5/5 • **38** Good Match ≥4.0/5 • **45** EU / India / Worldwide)
 - **Matched Tracks:** BizOps, Strategy & Ops (`20`), Solutions & Deployment (`15`), Data, Growth & Analytics (`6`), Founder's Assoc & CoS (`2`), Climate, EV & Industrial (`2`)
 - **Geo Fit Breakdown:** Europe / UK / EMEA (`18`), Europe Target (ES/NL/DE/IE) (`13`), India / APAC (`13`), Worldwide / Anywhere (`1`)
 <!-- RADAR_STATS:END -->
@@ -84,8 +84,8 @@ python -m unittest discover -s tests -v
 | **4.31/5** | `Good Match` | **Flexport** | Global Operations Associate | BizOps, Strategy & Ops | Europe Target (ES/NL/DE/IE) (Amsterdam, Netherlands) | 2500 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8378837) |
 | **4.29/5** | `Good Match` | **Celonis** | Analytics Engineer_IC2 | Data, Growth & Analytics | India / APAC (Bangalore, India) | 3000 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8198070003?gh_jid=8198070003) |
 | **4.28/5** | `Good Match` | **Lightdash** | Analytics Engineering Advocate - Europe | Data, Growth & Analytics | Europe / UK / EMEA (Remote) | 20 | [Apply](https://jobs.ashbyhq.com/Lightdash/309706bc-1081-48b6-89dc-f769bbe17e6d) |
+| **4.28/5** | `Good Match` | **Human Archive** | Admin – Bookings & Logistics | BizOps, Strategy & Ops | India / APAC (Gurgaon, India) | 100 | [Apply](https://jobs.ashbyhq.com/humanarchive/90e0d18b-d423-4572-9e43-16e25c359ebd) |
 | **4.26/5** | `Good Match` | **Cognition (Devin)** | Talent Operations Coordinator - UK | BizOps, Strategy & Ops | Europe / UK / EMEA (London) | 45 | [Apply](https://jobs.ashbyhq.com/cognition/978ed15a-d202-4ffa-ab2d-be345cc9ff06) |
-| **4.22/5** | `Good Match` | **Flexport** | Global Operations Associate | BizOps, Strategy & Ops | Europe / UK / EMEA (Antwerpen, Belgium) | 2500 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8207775) |
 
 *Showing top 30 of 45 Career-Santi qualified startup roles (≥3.5/5).*
 <!-- RADAR_TABLE:END -->
