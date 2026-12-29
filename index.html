@@ -814,7 +814,7 @@ document.getElementById("btn-copy-outreach").onclick = () => { navigator.clipboa
 document.getElementById("btn-backup-json").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(getTrack(), null, 2)], { type: "application/json" })); a.download = "akarshith_pipeline_backup.json"; a.click(); };
 document.getElementById("inp-restore-json").onchange = (ev) => { const f = ev.target.files[0]; if (f) f.text().then(t => saveTrack(JSON.parse(t))).catch(() => alert("Invalid JSON")); };
 
-fetch("data/startups_hub.json")
+fetch(`data/startups_hub.json?v=${Date.now()}`, { cache: "no-store" })
   .then(r => r.json())
   .then(d => {
     hub = d;
